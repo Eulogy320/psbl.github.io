@@ -81,22 +81,22 @@ Our research iterates between computational predictions and experimental validat
 
 {% include section.html %}
 
-## Selected projects
+## What our projects encompass
 
-Our current projects are organized around three complementary research directions:
+Across different grants and collaborations, our projects address three broad and connected areas:
 
 <div class="research-projects">
   <article class="project-brief">
-    <h3>1. Nitrogen signaling, leaf growth, and crop traits</h3>
-    <p>We study how nitrate and cytokinin signaling interact to regulate cell proliferation, endoreplication, leaf size, and plant growth. This work combines network modeling, molecular genetics, synthetic biology, and AI-assisted exploration of biological knowledge to improve nitrogen-use efficiency.</p>
+    <h3>Plant signaling, growth, and resource use</h3>
+    <p>We investigate how plants perceive nutrients and coordinate signaling, development, and growth. Our work spans nitrate–hormone interactions, gene regulation, leaf development, nitrogen-use efficiency, and traits relevant to sustainable crop production.</p>
   </article>
   <article class="project-brief">
-    <h3>2. Systems biology, genomics, and predictive tools</h3>
-    <p>We develop integrative frameworks that connect genomic data, mathematical modeling, bioinformatics, and artificial intelligence. These projects extend the systems-biology approach of VirtualPlant and support the discovery of regulatory networks, testable hypotheses, and new tools for plant science.</p>
+    <h3>Integrative biology and predictive tools</h3>
+    <p>We combine systems biology, genomics, molecular genetics, mathematical modeling, bioinformatics, literature mining, and artificial intelligence. These approaches extend the VirtualPlant framework and help transform large biological datasets into models, hypotheses, and experimentally testable predictions.</p>
   </article>
   <article class="project-brief">
-    <h3>3. Biodiversity, ecosystem resilience, and food security</h3>
-    <p>We investigate the biodiversity and resilience of high-Andean ecosystems such as the Salar de La Isla, integrating metagenomics, paleogenomics, hydrogeology, paleoecology, and social information. We also develop climate-resilient crops and food-security strategies for northern Chile.</p>
+    <h3>Environmental resilience and sustainable agriculture</h3>
+    <p>We study how plants, fungi, and ecosystems respond to environmental change, integrating biodiversity, metagenomics, paleogenomics, hydrogeology, paleoecology, and social perspectives. This work supports climate-resilient agriculture, food security, and sustainable management of Chilean ecosystems.</p>
   </article>
 </div>
 
