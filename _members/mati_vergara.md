@@ -3,7 +3,7 @@ name: Matías Vergara
 image: images/members/matiV.webp
 description: Bioinformatician
 status: current
-role: Research Assistant
+role: PhD Student
 order: 25
 aliases: 
   - Mati 2
