@@ -7,7 +7,16 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
-<div class="research-page">
+<span class="research-page-marker" aria-hidden="true"></span>
+
+<section class="research-hero">
+  <div>
+    <p class="research-eyebrow">SYSTEMS BIOLOGY · NUTRIENT SIGNALING · ARABIDOPSIS</p>
+    <h2>How plants sense nitrogen and translate it into growth.</h2>
+    <p>We combine network modeling, molecular genetics, genomics, and bioinformatics to understand nutrient regulation and build predictive models of plant responses.</p>
+  </div>
+  <img src="{{ '/images/hero-arabidopsis.png' | relative_url }}" alt="Arabidopsis thaliana with roots and signaling networks" loading="eager">
+</section>
 
 ## Systems Biology to Understand Nutrient Regulation in *Arabidopsis*
 
@@ -78,5 +87,3 @@ VirtualPlant provides a framework for analyzing current and future high-throughp
 Our research iterates between computational predictions and experimental validation. Network models guide the selection of regulatory genes, functional studies test their effects under different nutrient and hormone conditions, and genomic analyses refine the models. This integration allows us to move from large-scale data to experimentally testable mechanisms.
 
 {% include button.html link="publications" text="View publications" icon="fa-solid fa-book-open" flip=true style="bare" %}
-
-</div>
