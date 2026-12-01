@@ -55,8 +55,8 @@
 
 main:has(.research-page-marker) p,
 main:has(.research-page-marker) li {
-  font-size: 1.08rem;
-  line-height: 1.48;
+  font-size: 1.2rem;
+  line-height: 1.46;
 }
 
 main:has(.research-page-marker) li {
@@ -64,12 +64,14 @@ main:has(.research-page-marker) li {
 }
 
 .research-arabidopsis {
-  float: left;
-  width: 118px;
-  height: 360px;
-  margin: 0 28px 14px 0;
+  float: right;
+  width: 164px;
+  height: 370px;
+  margin: -8px 0 10px 28px;
   object-fit: contain;
   object-position: top center;
+  shape-outside: ellipse(48% 50%);
+  filter: drop-shadow(0 14px 16px rgba(17, 24, 39, 0.16));
 }
 
 .research-clear {
@@ -224,9 +226,9 @@ footer .funding-card span {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .research-arabidopsis {
-    width: 82px;
+    width: 104px;
     height: 270px;
-    margin-right: 18px;
+    margin-left: 16px;
   }
   footer .funding-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
