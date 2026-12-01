@@ -52,12 +52,12 @@ nav:
     <div class="contact-visit-heading">
       <p class="eyebrow">VISIT US</p>
       <h2>Find the lab</h2>
-      <p>Department of Molecular Genetics and Microbiology<br>Faculty of Biological Sciences<br>Pontificia Universidad Católica de Chile</p>
+      <p>Pontificia Universidad Católica de Chile<br>Avenida Libertador Bdo O'Higgins 340, Santiago<br>Facultad de Ciencias Biológicas · Edificio 210<br>Laboratorio Dr. Rodrigo Gutiérrez</p>
     </div>
     <div class="contact-map-wrap">
-      <iframe title="Map showing Pontificia Universidad Católica de Chile, San Joaquín campus" src="https://www.google.com/maps?q=Pontificia+Universidad+Cat%C3%B3lica+de+Chile+Campus+San+Joaqu%C3%ADn&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe title="Map showing Pontificia Universidad Católica de Chile, Avenida Libertador Bernardo O'Higgins 340" src="https://www.google.com/maps?q=Pontificia+Universidad+Cat%C3%B3lica+de+Chile+Avenida+Libertador+Bernardo+O%27Higgins+340+Santiago&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
-    <a class="contact-map-link" href="https://maps.app.goo.gl/va6MSXCT2dhtYNNL8" target="_blank" rel="noopener">Open directions in Google Maps <span>↗</span></a>
+    <a class="contact-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Pontificia+Universidad+Cat%C3%B3lica+de+Chile+Avenida+Libertador+Bernardo+O%27Higgins+340+Santiago" target="_blank" rel="noopener">Open directions in Google Maps <span>↗</span></a>
   </aside>
 </section>
 
