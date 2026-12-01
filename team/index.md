@@ -12,6 +12,31 @@ Plant System Biology Laboratory (PSBL) is an interdisciplinary research group fo
 
 {% include section.html %}
 
-{% include list.html data="members" component="portrait" filter="name == 'Rodrigo Gutierrez'" sort="order" %}
-{% include list.html data="members" component="portrait" filter="name != 'Rodrigo Gutierrez'" sort="order" %}
+## Rodrigo Gutierrez
+
+{% include list.html data="members" component="portrait" filter="name == 'Rodrigo Gutierrez'" sort="name" %}
+
+## Lab Manager
+
+{% include list.html data="members" component="portrait" filter="role == 'Lab manager'" sort="name" %}
+
+## Research Associates
+
+{% include list.html data="members" component="portrait" filter="role == 'Research Associate'" sort="name" %}
+
+## Postdoctoral Researchers
+
+{% include list.html data="members" component="portrait" filter="role == 'Postdoctoral Researcher'" sort="name" %}
+
+## PhD Students
+
+{% include list.html data="members" component="portrait" filter="role == 'PhD Student'" sort="name" %}
+
+## Research Assistants
+
+{% include list.html data="members" component="portrait" filter="role == 'Research Assistant'" sort="name" %}
+
+## Undergraduate Students
+
+{% include list.html data="members" component="portrait" filter="role == 'Undergraduate student'" sort="name" %}
 

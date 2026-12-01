@@ -3,7 +3,7 @@ name: Noelia Foresi
 image: images/members/Noelia.webp
 description: Plant molecular biology and biochemistry
 status: current
-role: Research Assistant
+role: Research Associate
 order: 23
 aliases: 
   - Noe 
