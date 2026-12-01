@@ -1,7 +1,8 @@
 p {
   margin: 20px 0;
   text-align: justify;
-  line-height: var(--spacing);
+  font-size: 1.2rem;
+  line-height: 1.46;
 }
 
 /*# sourceMappingURL=paragraph.css.map */
