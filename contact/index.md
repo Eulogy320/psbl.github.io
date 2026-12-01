@@ -5,71 +5,45 @@ nav:
   tooltip: Email, address, and location
 ---
 
-# {% include icon.html icon="fa-regular fa-envelope" %}Contact
+<span class="contact-page-marker" aria-hidden="true"></span>
 
-asdasdf asdadsads.
+<section class="contact-hero">
+  <div class="contact-hero-copy">
+    <p class="eyebrow">PLANT SYSTEMS BIOLOGY LAB · PUC CHILE</p>
+    <h1>Let’s grow ideas together.</h1>
+    <p class="contact-lede">We welcome conversations about plant systems biology, collaborations, student opportunities, and the science behind how plants sense and respond to their environment.</p>
+    <div class="contact-actions">
+      <a class="button" href="mailto:laboratorio.rg@gmail.com">Email the lab</a>
+      <a class="button" href="https://www.instagram.com/psblab_/" target="_blank" rel="noopener">Follow @psblab_</a>
+    </div>
+  </div>
+  <div class="contact-hero-art" aria-hidden="true">
+    <span class="contact-art-label">SIGNAL · NETWORK · GROWTH</span>
+  </div>
+</section>
 
-{%
-  include button.html
-  type="email"
-  text="laboratorio.rg@gmail.com"
-  link="laboratorio.rg@gmail.com"
-%}
-{%
-  include button.html
-  type="phone"
-  text="(555) 867-5309"
-  link="+1-555-867-5309"
-%}
-{%
-  include button.html
-  type="address"
-  tooltip="Our location on Google Maps for easy navigation"
-  link="https://maps.app.goo.gl/va6MSXCT2dhtYNNL8"
-%}
+<section class="contact-grid" aria-label="Contact details">
+  <article class="contact-card contact-card-primary">
+    <span class="contact-card-icon">✉</span>
+    <p class="contact-card-kicker">GENERAL ENQUIRIES</p>
+    <h2>Email the laboratory</h2>
+    <p>For research collaborations, publications, media enquiries, or questions about our work.</p>
+    <a href="mailto:laboratorio.rg@gmail.com">laboratorio.rg@gmail.com <span aria-hidden="true">↗</span></a>
+  </article>
 
-{% include section.html %}
+  <article class="contact-card">
+    <span class="contact-card-icon">⌖</span>
+    <p class="contact-card-kicker">FIND US</p>
+    <h2>Visit the lab</h2>
+    <p>Department of Molecular Genetics and Microbiology<br>Faculty of Biological Sciences<br>Pontificia Universidad Católica de Chile</p>
+    <a href="https://maps.app.goo.gl/va6MSXCT2dhtYNNL8" target="_blank" rel="noopener">Open in Google Maps <span aria-hidden="true">↗</span></a>
+  </article>
+</section>
 
-{% capture col1 %}
-
-{%
-  include figure.html
-  image="images/photo.png"
-  caption="psbl"
-%}
-
-{% endcapture %}
-
-{% capture col2 %}
-
-{%
-  include figure.html
-  image="images/photo.png"
-  caption="psbl"
-%}
-
-{% endcapture %}
-
-{% include cols.html col1=col1 col2=col2 %}
-
-{% include section.html dark=true %}
-
-{% capture col1 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% capture col2 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% capture col3 %}
-Lorem ipsum dolor sit amet  
-consectetur adipiscing elit  
-sed do eiusmod tempor
-{% endcapture %}
-
-{% include cols.html col1=col1 col2=col2 col3=col3 %}
+<section class="contact-note">
+  <div>
+    <p class="eyebrow">OPEN DOOR, OPEN SCIENCE</p>
+    <h2>Interested in joining our work?</h2>
+  </div>
+  <p>Tell us a little about your interests, background, and the questions you would like to explore. We will get back to you as soon as possible.</p>
+</section>
