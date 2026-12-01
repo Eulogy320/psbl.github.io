@@ -26,28 +26,10 @@ nav:
 </div>
 
 <div class="instagram-grid">
-  <a class="instagram-post" href="{{ '/research/' | relative_url }}">
-    <img src="{{ '/images/hero-arabidopsis.png' | relative_url }}" alt="Arabidopsis thaliana and molecular signaling" loading="lazy">
-    <span class="instagram-post-overlay">Research · Arabidopsis</span>
-  </a>
-  <a class="instagram-post" href="{{ '/research/' | relative_url }}">
-    <img src="{{ '/images/virtualplant-header.png' | relative_url }}" alt="Arabidopsis plants in laboratory pots" loading="lazy">
-    <span class="instagram-post-overlay">VirtualPlant · Plants</span>
-  </a>
-  <a class="instagram-post" href="{{ '/team/' | relative_url }}">
-    <img src="{{ '/images/grupal_pic.png' | relative_url }}" alt="PSBL laboratory team" loading="lazy">
-    <span class="instagram-post-overlay">People · PSBL</span>
-  </a>
-  <a class="instagram-post" href="{{ '/research/' | relative_url }}">
-    <img src="{{ '/images/projects-systems-biology.png' | relative_url }}" alt="Systems biology network visualization" loading="lazy">
-    <span class="instagram-post-overlay">Systems biology</span>
-  </a>
-  <a class="instagram-post" href="{{ '/publications/' | relative_url }}">
-    <img src="{{ '/images/arabidopsis-small.png' | relative_url }}" alt="Arabidopsis thaliana plant" loading="lazy">
-    <span class="instagram-post-overlay">Publications · Plant science</span>
-  </a>
-  <a class="instagram-post" href="https://www.instagram.com/psblab_/" target="_blank" rel="noopener">
-    <img src="{{ '/images/logo.png' | relative_url }}" alt="Plant Systems Biology Lab" loading="lazy">
-    <span class="instagram-post-overlay">Follow @psblab_</span>
-  </a>
+  {% for post in site.data.instagram_posts %}
+    <a class="instagram-post" href="{{ post.url }}" target="_blank" rel="noopener" title="{{ post.caption | strip_newlines | escape }}">
+      <img src="{{ '/images/instagram/' | append: post.image | relative_url }}" alt="{{ post.caption | strip_newlines | truncate: 120 | escape }}" loading="lazy">
+      <span class="instagram-post-overlay">{{ post.date | date: "%d %b %Y" }}</span>
+    </a>
+  {% endfor %}
 </div>
