@@ -83,12 +83,9 @@ main:has(.research-page-marker) li {
 }
 
 .project-brief {
-  display: grid;
-  grid-template-columns: minmax(230px, 0.8fr) minmax(0, 1.2fr);
-  gap: 22px;
-  align-items: start;
+  display: block;
   margin: 0 0 14px;
-  padding: 18px 20px;
+  padding: 20px 24px;
   border-left: 3px solid #6dbb45;
   border-radius: 0 12px 12px 0;
   background: rgba(109, 187, 69, 0.07);
@@ -96,27 +93,15 @@ main:has(.research-page-marker) li {
 }
 
 .project-brief h3 {
-  margin: 0 0 6px;
-  font-size: 1.12rem;
-  line-height: 1.2;
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+  line-height: 1.25;
 }
 
 .project-brief p {
   margin: 0 !important;
-  font-size: 0.98rem !important;
-  line-height: 1.4 !important;
-}
-
-.project-brief-lead {
-  color: var(--gray);
-  font-size: 0.9rem !important;
-  font-weight: 600;
-}
-
-.project-brief-funder {
-  color: #5b9f39;
-  font-size: 0.88rem !important;
-  font-weight: 600;
+  font-size: 1.05rem !important;
+  line-height: 1.45 !important;
 }
 
 .home-hero-actions {
@@ -270,10 +255,6 @@ footer .funding-card span {
     width: 104px;
     height: 270px;
     margin-left: 16px;
-  }
-  .project-brief {
-    grid-template-columns: 1fr;
-    gap: 8px;
   }
   footer .funding-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
