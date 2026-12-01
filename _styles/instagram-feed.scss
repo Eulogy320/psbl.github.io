@@ -1,0 +1,38 @@
+---
+---
+
+.instagram-profile,
+.instagram-feed-heading,
+.instagram-grid {
+  width: min(100%, 980px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.instagram-profile { padding: 34px 0 24px; border-bottom: 1px solid var(--light-gray); text-align: left; }
+.instagram-profile-head { display: flex; align-items: center; gap: 42px; max-width: 760px; margin: 0 auto; }
+.instagram-avatar { width: 156px; height: 156px; padding: 18px; border: 1px solid var(--light-gray); border-radius: 50%; object-fit: contain; background: #111827; }
+.instagram-profile-info { flex: 1; }
+.instagram-profile-title { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; }
+.instagram-profile-title h1 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.6rem); text-transform: none; }
+.instagram-follow { padding: 9px 15px; border-radius: 8px; background: #111827; color: #fff !important; font-size: .9rem; text-decoration: none; }
+.instagram-profile-name { margin: 14px 0 4px; font-weight: 600; }
+.instagram-profile-bio { margin: 0 0 5px; font-size: 1rem !important; line-height: 1.4 !important; }
+.instagram-profile-link { color: #4f8e37 !important; font-size: .92rem; font-weight: 600; }
+.instagram-feed-heading { padding: 28px 0 12px; text-align: left; }
+.instagram-feed-heading h2 { margin: 0 0 4px; border: 0; }
+.instagram-feed-heading p { margin: 0; color: var(--gray); font-size: 1rem !important; }
+.instagram-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding-bottom: 52px; }
+.instagram-post { position: relative; display: block; aspect-ratio: 1; overflow: hidden; background: #111827; }
+.instagram-post img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
+.instagram-post:hover img { transform: scale(1.04); }
+.instagram-post-overlay { position: absolute; right: 0; bottom: 0; left: 0; padding: 28px 12px 10px; background: linear-gradient(transparent, rgba(0,0,0,.75)); color: #fff; font-size: .82rem; opacity: 0; transition: opacity .2s ease; }
+.instagram-post:hover .instagram-post-overlay { opacity: 1; }
+
+@media (max-width: 700px) {
+  .instagram-profile-head { align-items: flex-start; gap: 18px; }
+  .instagram-avatar { width: 94px; height: 94px; padding: 10px; }
+  .instagram-profile-title h1 { font-size: 1.7rem; }
+  .instagram-follow { display: block; margin-top: 8px; }
+  .instagram-grid { gap: 2px; }
+}
