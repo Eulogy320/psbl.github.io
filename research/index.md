@@ -7,6 +7,8 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
+<div class="research-page">
+
 ## Systems Biology to Understand Nutrient Regulation in *Arabidopsis*
 
 Our goal is to understand how nitrogen signaling intersects with other signaling networks to control plant growth and development. This is essential to improving nitrogen-use efficiency in plants and the amino acid content of seeds—important issues for health, agriculture, and human nutrition.
@@ -76,3 +78,5 @@ VirtualPlant provides a framework for analyzing current and future high-throughp
 Our research iterates between computational predictions and experimental validation. Network models guide the selection of regulatory genes, functional studies test their effects under different nutrient and hormone conditions, and genomic analyses refine the models. This integration allows us to move from large-scale data to experimentally testable mechanisms.
 
 {% include button.html link="publications" text="View publications" icon="fa-solid fa-book-open" flip=true style="bare" %}
+
+</div>

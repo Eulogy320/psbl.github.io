@@ -33,8 +33,11 @@
 
 .home-hero h1 { max-width: 720px; margin: 0 0 24px; color: #fff; font-size: clamp(2.6rem, 6vw, 5.2rem); }
 .home-hero-copy { grid-column: 1 / -1; }
-.home-hero-lede { max-width: 650px; color: rgba(255, 255, 255, 0.78); font-size: 1.2rem; }
+.home-hero-lede { max-width: 760px; color: rgba(255, 255, 255, 0.78); font-size: 1.32rem; line-height: 1.4; }
 .eyebrow { color: #a7d76b; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em; }
+.research-page p,
+.research-page li { font-size: 1.08rem; line-height: 1.48; }
+.research-page li { margin-bottom: 8px; }
 .home-hero-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 30px; }
 .home-hero .button { margin: 0; }
 .home-hero .button[data-style="bare"] { color: #a7d76b; }
