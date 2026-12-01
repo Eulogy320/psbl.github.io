@@ -1,8 +1,8 @@
 ---
 ---
 
-$logo-big: 125px;
-$logo: 62px;
+$logo-big: 160px;
+$logo: 78px;
 $big-padding: 100px;
 $collapse: 700px;
 $sticky: true;
@@ -13,7 +13,7 @@ header {
   align-items: center;
   flex-wrap: wrap;
   gap: 20px;
-  padding: 20px;
+  padding: 24px 28px;
   box-shadow: var(--shadow);
   background: #ffffff !important;
   color: #111827;
@@ -71,10 +71,12 @@ header a {
 
 .affiliation {
   color: #66737a;
-  font-size: 0.78rem;
+  font-size: 0.92rem;
   line-height: 1.35;
   text-align: left;
 }
+
+.affiliation strong { color: #111827; font-size: 1.04rem; }
 
 .nav-toggle {
   display: none;
