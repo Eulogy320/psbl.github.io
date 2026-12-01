@@ -77,6 +77,16 @@ VirtualPlant provides a framework for analyzing current and future high-throughp
 
 {% include section.html %}
 
+## Selected projects
+
+The projects below summarize the main funded and collaborative lines of work in our laboratory.
+
+<div class="research-projects">
+{% include list.html component="project-brief" data="projects" sort="title" %}
+</div>
+
+{% include section.html %}
+
 ## From networks to mechanisms
 
 Our research iterates between computational predictions and experimental validation. Network models guide the selection of regulatory genes, functional studies test their effects under different nutrient and hormone conditions, and genomic analyses refine the models. This integration allows us to move from large-scale data to experimentally testable mechanisms.
