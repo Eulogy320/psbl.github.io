@@ -15,7 +15,7 @@ nav:
     <h2>How plants sense nitrogen and translate it into growth.</h2>
     <p>We combine network modeling, molecular genetics, genomics, and bioinformatics to understand nutrient regulation and build predictive models of plant responses.</p>
   </div>
-  <img src="{{ '/images/hero-arabidopsis.png' | relative_url }}" alt="Arabidopsis thaliana with roots and signaling networks" loading="eager">
+  <img src="{{ '/images/arabidopsis-small.png' | relative_url }}" alt="Arabidopsis thaliana" loading="eager">
 </section>
 
 ## Systems Biology to Understand Nutrient Regulation in *Arabidopsis*
