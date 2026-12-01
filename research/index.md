@@ -9,16 +9,9 @@ nav:
 
 <span class="research-page-marker" aria-hidden="true"></span>
 
-<section class="research-hero">
-  <div>
-    <p class="research-eyebrow">SYSTEMS BIOLOGY · NUTRIENT SIGNALING · ARABIDOPSIS</p>
-    <h2>How plants sense nitrogen and translate it into growth.</h2>
-    <p>We combine network modeling, molecular genetics, genomics, and bioinformatics to understand nutrient regulation and build predictive models of plant responses.</p>
-  </div>
-  <img src="{{ '/images/arabidopsis-small.png' | relative_url }}" alt="Arabidopsis thaliana" loading="eager">
-</section>
-
 ## Systems Biology to Understand Nutrient Regulation in *Arabidopsis*
+
+<img class="research-arabidopsis" src="{{ '/images/arabidopsis-small.png' | relative_url }}" alt="Arabidopsis thaliana" loading="eager">
 
 Our goal is to understand how nitrogen signaling intersects with other signaling networks to control plant growth and development. This is essential to improving nitrogen-use efficiency in plants and the amino acid content of seeds—important issues for health, agriculture, and human nutrition.
 
@@ -31,6 +24,8 @@ To address these questions, we use an iterative approach that combines:
 3. Genomic analysis for detailed molecular characterization of mutant phenotypes.
 
 The combination of integrative informatics, molecular genetics, and genomics is more effective for unraveling complex cross-talk mechanisms than single-approach studies.
+
+<div class="research-clear"></div>
 
 {% include section.html %}
 
