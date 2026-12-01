@@ -1,6 +1,6 @@
 ---
 name: Laura Delgado
-image: images/members/lauraXD.jpg
+image: images/members/lauraXD.webp
 description: Plant molecular biology; plant nutrition
 status: current
 role: Postdoctoral Researcher

@@ -1,6 +1,6 @@
 ---
 name: Rodrigo Gutierrez 
-image: images/members/profe.jpg
+image: images/members/profe.webp
 description: Plant molecular biology
 status: current
 role: Lab Head

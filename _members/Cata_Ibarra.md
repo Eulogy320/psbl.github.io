@@ -1,6 +1,6 @@
 ---
 name: Catalina Ibarra
-image: images/members/catalina-ibarra.jpg
+image: images/members/catalina-ibarra.webp
 description: Plant molecular biology
 status: current
 role: Research Associate

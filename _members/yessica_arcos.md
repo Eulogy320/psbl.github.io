@@ -1,6 +1,6 @@
 ---
 name: Yessica Arcos 
-image: images/members/yesi.jpg
+image: images/members/yesi.webp
 description: Plant molecular biology
 status: current
 role: Research Assistant

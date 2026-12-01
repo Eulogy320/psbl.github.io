@@ -1,6 +1,6 @@
 ---
 name: Matías Vergara
-image: images/members/matiV.jpg
+image: images/members/matiV.webp
 description: Bioinformatician
 status: current
 role: Research Assistant

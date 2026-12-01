@@ -1,6 +1,6 @@
 ---
 name: Liliana Lamig
-image: images/members/lili.jpg
+image: images/members/lili.webp
 description: Leaf growth and development, Plant hormones, Cell cycle, Cellular biology, Molecular biology
 status: current
 role: Postdoctoral Researcher

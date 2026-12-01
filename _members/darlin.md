@@ -1,6 +1,6 @@
 ---
 name: Darlyn
-image: images/members/Darlyn.jpg
+image: images/members/Darlyn.webp
 description: Plant molecular biology
 status: current
 role: Undergraduate student 

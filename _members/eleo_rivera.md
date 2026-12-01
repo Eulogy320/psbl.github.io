@@ -1,6 +1,6 @@
 ---
 name: Eleodoro Rivera
-image: images/members/eleo.jpg
+image: images/members/eleo.webp
 description: Plant molecular biology
 status: current
 role: Research Associate

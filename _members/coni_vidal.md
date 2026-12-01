@@ -1,6 +1,6 @@
 ---
 name: Constanza Vidal 
-image: images/members/Coni.jpg
+image: images/members/Coni.webp
 description: Plant molecular biology
 status: current
 role: Research Assistant

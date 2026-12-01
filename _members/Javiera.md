@@ -1,6 +1,6 @@
 ---
 name: Javiera Péndola 
-image: images/members/Javi.jpg
+image: images/members/Javi.webp
 description: Plant molecular biology
 status: current
 role: PhD. Student

@@ -1,6 +1,6 @@
 ---
 name: Jorge Del Rosario
-image: images/members/Jorge.jpg
+image: images/members/Jorge.webp
 description: Plant genetic and evolutionary process
 status: current
 role: PhD Student

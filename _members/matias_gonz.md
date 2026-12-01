@@ -1,6 +1,6 @@
 ---
 name: Matías González-Hernández
-image: images/members/matiG1.jpg
+image: images/members/matiG1.webp
 description: Plant molecular biology
 status: current
 role: Phd Student

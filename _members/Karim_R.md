@@ -1,6 +1,6 @@
 ---
-name: Karim Rothkegel 
-image: images/members/Karin.jpg
+name: Karin Rothkegel
+image: images/members/Karin.webp
 description: Plant molecular biology
 status: current
 role: Research Associate

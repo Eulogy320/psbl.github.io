@@ -1,6 +1,6 @@
 ---
 name: Francisco González 
-image: images/members/Fran.jpg
+image: images/members/Fran.webp
 description: Plant molecular biology
 status: current
 role: Postdoctoral Fellow 

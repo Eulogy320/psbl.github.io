@@ -1,6 +1,6 @@
 ---
 name: Valentina Nuñez-Pascual
-image: images/members/vale2.jpg
+image: images/members/vale2.webp
 description: Plant cell biology - Cell wall metabolism - Biomechanics
 status: current
 role: Postdoctoral Researcher

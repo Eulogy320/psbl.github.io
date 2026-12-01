@@ -1,6 +1,6 @@
 ---
 name: Noelia Foresi
-image: images/members/Noelia.jpg
+image: images/members/Noelia.webp
 description: Plant molecular biology and biochemistry
 status: current
 role: Research Assistant
