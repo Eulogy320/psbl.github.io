@@ -75,20 +75,29 @@ We also develop visualization techniques for multivariate biological information
 
 VirtualPlant provides a framework for analyzing current and future high-throughput datasets. Although our main interest is *Arabidopsis thaliana*, the software and methods are designed to be generic and applicable to any organism with a sequenced genome. The tools and methods developed by the group are intended to be freely available to the scientific community.
 
+## From networks to mechanisms
+
+Our research iterates between computational predictions and experimental validation. Network models guide the selection of regulatory genes, functional studies test their effects under different nutrient and hormone conditions, and genomic analyses refine the models. This integration allows us to move from large-scale data to experimentally testable mechanisms.
+
 {% include section.html %}
 
 ## Selected projects
 
-The projects below summarize the main funded and collaborative lines of work in our laboratory.
+Our current projects are organized around three complementary research directions:
 
 <div class="research-projects">
-{% include list.html component="project-brief" data="projects" sort="title" %}
+  <article class="project-brief">
+    <h3>1. Nitrogen signaling, leaf growth, and crop traits</h3>
+    <p>We study how nitrate and cytokinin signaling interact to regulate cell proliferation, endoreplication, leaf size, and plant growth. This work combines network modeling, molecular genetics, synthetic biology, and AI-assisted exploration of biological knowledge to improve nitrogen-use efficiency.</p>
+  </article>
+  <article class="project-brief">
+    <h3>2. Systems biology, genomics, and predictive tools</h3>
+    <p>We develop integrative frameworks that connect genomic data, mathematical modeling, bioinformatics, and artificial intelligence. These projects extend the systems-biology approach of VirtualPlant and support the discovery of regulatory networks, testable hypotheses, and new tools for plant science.</p>
+  </article>
+  <article class="project-brief">
+    <h3>3. Biodiversity, ecosystem resilience, and food security</h3>
+    <p>We investigate the biodiversity and resilience of high-Andean ecosystems such as the Salar de La Isla, integrating metagenomics, paleogenomics, hydrogeology, paleoecology, and social information. We also develop climate-resilient crops and food-security strategies for northern Chile.</p>
+  </article>
 </div>
-
-{% include section.html %}
-
-## From networks to mechanisms
-
-Our research iterates between computational predictions and experimental validation. Network models guide the selection of regulatory genes, functional studies test their effects under different nutrient and hormone conditions, and genomic analyses refine the models. This integration allows us to move from large-scale data to experimentally testable mechanisms.
 
 {% include button.html link="publications" text="View publications" icon="fa-solid fa-book-open" flip=true style="bare" %}
