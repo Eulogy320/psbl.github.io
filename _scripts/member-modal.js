@@ -19,6 +19,7 @@
           '<h2 id="member-modal-name"></h2>' +
           '<p class="member-modal-role"></p>' +
           '<p class="member-modal-affiliation"></p>' +
+          '<p class="member-modal-summary"></p>' +
           '<a class="member-modal-profile" href="#">View full profile <span aria-hidden="true">→</span></a>' +
         '</div>' +
       '</section>';
@@ -29,6 +30,7 @@
     var name = modal.querySelector('#member-modal-name');
     var role = modal.querySelector('.member-modal-role');
     var affiliation = modal.querySelector('.member-modal-affiliation');
+    var summary = modal.querySelector('.member-modal-summary');
     var profile = modal.querySelector('.member-modal-profile');
     var gif = modal.querySelector('.member-modal-gif');
 
@@ -46,6 +48,8 @@
       name.textContent = card.dataset.memberName || 'PSBL member';
       role.textContent = card.dataset.memberRole || 'Plant Systems Biology Lab';
       affiliation.textContent = card.dataset.memberAffiliation || 'Plant Systems Biology Laboratory';
+      summary.textContent = card.dataset.memberDescription || '';
+      summary.hidden = !card.dataset.memberDescription;
       profile.href = card.dataset.memberUrl || '#';
       gif.style.backgroundImage = card.dataset.memberGif ? "url('" + card.dataset.memberGif + "')" : '';
       gif.classList.toggle('is-visible', Boolean(card.dataset.memberGif));

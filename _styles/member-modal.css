@@ -149,6 +149,18 @@ body.member-modal-open {
   color: var(--gray);
 }
 
+.member-modal-summary {
+  max-width: 360px;
+  margin: 14px 0 0;
+  color: var(--gray);
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.member-modal-bioinfo .member-modal-summary {
+  color: rgba(232, 255, 248, 0.78);
+}
+
 .member-modal-profile {
   display: inline-flex;
   gap: 8px;
