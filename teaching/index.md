@@ -1,7 +1,7 @@
 ---
 title: Teaching
 nav:
-  order: 6
+  order: 7
   tooltip: Courses and teaching materials
 ---
 

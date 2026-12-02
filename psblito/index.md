@@ -1,7 +1,7 @@
 ---
 title: AGENT IA
 nav:
-  order: 2
+  order: 6
   tooltip: AI literature radar
 ---
 
