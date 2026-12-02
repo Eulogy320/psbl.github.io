@@ -55,6 +55,7 @@
       if (!memberGif && card.dataset.memberName === 'Matías González-Hernández') memberGif = '/psbl.github.io/images/members/matiG1.gif';
       gif.style.backgroundImage = memberGif ? "url('" + memberGif + "')" : '';
       gif.classList.toggle('is-visible', Boolean(memberGif));
+      modal.classList.toggle('member-modal-has-gif', Boolean(memberGif));
       var bioinformaticsMember = card.dataset.memberTheme === 'bioinformatics' || card.dataset.memberName === 'Matías Vergara';
       modal.classList.toggle('member-modal-bioinfo', bioinformaticsMember);
       modal.classList.add('is-open');

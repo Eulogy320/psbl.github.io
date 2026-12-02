@@ -67,6 +67,7 @@ body.member-modal-open { overflow: hidden; }
   transition: opacity .3s ease;
 }
 .member-modal-gif.is-visible { opacity: .18; }
+.member-modal-has-gif .member-modal-gif.is-visible { opacity: .62; mix-blend-mode: normal; }
 
 .member-modal-image {
   position: relative;
