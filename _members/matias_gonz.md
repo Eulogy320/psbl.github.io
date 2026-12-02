@@ -15,5 +15,3 @@ links:
   github: https://github.com/Eulogy320
   linkedin: 
 ---
-
-BLablabla bla bla 

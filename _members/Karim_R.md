@@ -15,5 +15,3 @@ links:
   github: 
   linkedin: 
 ---
-
-asdf asdasd
