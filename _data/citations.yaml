@@ -18,6 +18,7 @@
   publisher: Scientific publication
   date: '2026-06-05'
   link: https://doi.org/10.1002/ece3.73758
+  image: papers/doi-10.1002_ece3.73758.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -40,6 +41,7 @@
   publisher: Scientific publication
   date: '2026-01-13'
   link: https://doi.org/10.1093/jxb/erag005
+  image: papers/doi-10.1093_jxb_erag005.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -56,6 +58,7 @@
   publisher: Scientific publication
   date: '2026-03-01'
   link: https://doi.org/10.1016/j.xpro.2026.104350
+  image: papers/doi-10.1016_j.xpro.2026.104350.png
   date_precision: month
   date_source: Crossref published
   type: paper
