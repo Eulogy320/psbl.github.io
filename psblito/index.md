@@ -17,51 +17,123 @@ This first pilot digest was generated with the local Qwen3 4B model served by `l
 
 The latest PubMed search returned **8 papers**. PSBLito has completed **6 analyses** and has **2 records waiting for a retry**. New runs will keep the analyzed records visible here instead of replacing the archive.
 
-- **New records:** 8
-- **Analyzed:** 6
-- **Pending retry:** 2
+| New records | Analyzed | Pending retry |
+|:---:|:---:|:---:|
+| **8** | **6** | **2** |
 
 ## Analyzed papers
 
-### Iron–sulfur nanonutrition alleviates iron deficiency in plants
+Each paper opens as a full research card. The summary is based on the PubMed abstract and separates evidence from interpretation.
 
-[Wang et al., *ACS Nano* (2026)](https://pubmed.ncbi.nlm.nih.gov/43117266/)
+<details class="psblito-paper" open>
+<summary><strong>Iron–sulfur nanonutrition alleviates iron deficiency in plants</strong> · Wang et al. · <em>ACS Nano</em> (2026)</summary>
 
-Using *Arabidopsis* and tomato, the study evaluates FeS₂ nanoparticles as a combined iron–sulfur nutrient source. The abstract reports recovery of growth, chlorophyll, photosynthetic performance, and redox balance, together with transcriptomic changes in iron acquisition, sulfur metabolism, and redox pathways.
+[Open the PubMed record](https://pubmed.ncbi.nlm.nih.gov/43117266/)
 
-**PSBL connection:** a useful example of how nutrient delivery can perturb several regulatory and metabolic layers at once.
+**Question.** Can FeS₂ nanoparticles provide coordinated iron–sulfur nutrition and alleviate iron deficiency in plants?
 
-### The BAM gene family and cold tolerance in soybean
+**Summary.** Using *Arabidopsis thaliana* and tomato, the study evaluates FeS₂ nanoparticles as a sustained source of Fe and S. The abstract reports recovery of growth, chlorophyll, photosynthetic performance, and redox balance, together with changes in iron acquisition, sulfur metabolism, and redox-related transcriptional programs.
 
-[Liu et al., *Frontiers in Plant Science* (2026)](https://pubmed.ncbi.nlm.nih.gov/43115526/)
+**Methodology.** Comparative nutrient treatments with FeS₂ nanoparticles, EDTA-Fe, and soluble Fe/S sources; physiological and photosynthetic measurements; transcriptomic profiling; and multi-level safety tests including earthworm and zebrafish models.
 
-The authors identify 20 soybean *GmBAM* genes and characterize *GmBAM3* under low-temperature stress. Heterologous expression in *Arabidopsis* is reported to improve seed-germination tolerance to cold.
+**Key findings.**
 
-**PSBL connection:** a compact example of comparative genomics, candidate-gene selection, and functional validation across species.
+- Growth, chlorophyll, photosynthesis, and redox balance improved under Fe deficiency.
+- Transcriptomic responses involved iron acquisition, sulfur metabolism, and redox pathways.
+- The abstract reports no detectable phototoxicity toward photosystem II and limited acute toxicity in the tested models.
 
-### Auxin signaling and nitrogen acquisition across plant species
+**Why it matters for PSBL.** It is a clear example of how a nutrient intervention can affect several regulatory and metabolic layers at once.
 
-[Xu et al., *Journal of Genetics and Genomics* (2026)](https://pubmed.ncbi.nlm.nih.gov/43110414/)
+**Caveat.** The public note is abstract-based; the detailed nanoparticle mechanism and full experimental design require reading the paper.
+</details>
 
-This review discusses crosstalk between auxin and nitrogen acquisition in *Arabidopsis*, rice, and soybean, including root architecture, nitrate transporters, and nodulation. It highlights hormone and nitrogen signals as interacting inputs rather than isolated pathways.
+<details class="psblito-paper">
+<summary><strong>The BAM gene family and cold tolerance in soybean</strong> · Liu et al. · <em>Frontiers in Plant Science</em> (2026)</summary>
 
-**PSBL connection:** directly relevant to the lab’s interest in hormone–nitrogen network interactions and nitrogen-use efficiency.
+[Open the PubMed record](https://pubmed.ncbi.nlm.nih.gov/43115526/)
 
-### SnRK2 phosphorylation of HSFA6b in drought tolerance
+**Question.** Which soybean BAM genes respond to low temperature, and does *GmBAM3* contribute to cold tolerance?
 
-[Chen et al., *The New Phytologist* (2026)](https://pubmed.ncbi.nlm.nih.gov/43108417/)
+**Summary.** The authors identify 20 *GmBAM* genes and prioritize *GmBAM3* as a candidate involved in cold stress. Heterologous expression in *Arabidopsis* is reported to improve seed-germination tolerance to low temperature.
 
-The study reports that SnRK2.2 and SnRK2.3 phosphorylate HSFA6b, affecting its stability, nuclear accumulation, transcriptional activity, and drought-response output in *Arabidopsis*.
+**Methodology.** Genome-wide identification, phylogenetic and synteny analysis, GO enrichment, promoter cis-element analysis, qRT-PCR after cold treatment, protein-interaction and localization predictions, and overexpression in *Arabidopsis*.
 
-**PSBL connection:** illustrates how post-translational regulation can connect environmental signals to gene-network activity.
+**Key findings.**
 
-### Transcriptome responses to alkaline bicarbonate stress
+- The 20 genes are distributed across 12 soybean chromosomes and form four subgroups.
+- *GmBAM3* is reported to localize to chloroplasts and increase expression early during cold stress.
+- Overexpression improved cold tolerance during seed germination in *Arabidopsis*.
 
-[Gamarra Reinoso et al., *Data in Brief* (2026)](https://pubmed.ncbi.nlm.nih.gov/43105740/)
+**Why it matters for PSBL.** It connects comparative genomics, candidate-gene selection, and functional validation across species.
 
-The dataset describes transcriptomic responses of hydroponically grown *Arabidopsis* to alkaline bicarbonate stress, including altered nitrate, phosphate, and sulfate transporter expression and changes in photosynthesis- and cell-wall-related processes.
+**Caveat.** The cross-species phenotype supports a candidate function, but does not by itself establish the complete native soybean mechanism.
+</details>
 
-**PSBL connection:** provides a potential data source for comparing nutrient-transporter regulation across environmental conditions.
+<details class="psblito-paper">
+<summary><strong>Auxin signaling and nitrogen acquisition across plant species</strong> · Xu et al. · <em>Journal of Genetics and Genomics</em> (2026)</summary>
+
+[Open the PubMed record](https://pubmed.ncbi.nlm.nih.gov/43110414/)
+
+**Question.** How do auxin signaling and nitrogen acquisition interact in *Arabidopsis*, rice, and soybean?
+
+**Summary.** This review frames auxin and nitrogen as interacting signals that coordinate root architecture, nitrate transport, and nodulation. It also discusses crosstalk with cytokinin, gibberellin, and ethylene.
+
+**Methodology.** Literature review of recent molecular, genetic, physiological, and genomic evidence; no new experimental method is described in the abstract.
+
+**Key findings.**
+
+- Auxin transport and signaling affect root architecture and nitrate-transporter expression.
+- Hormone–nitrogen crosstalk can be synergistic or antagonistic depending on context.
+- Transcription factors integrate hormonal and nitrogen inputs with direct acquisition and symbiotic fixation.
+
+**Why it matters for PSBL.** This is directly aligned with the lab’s interest in hormone–nitrogen network interactions and nitrogen-use efficiency.
+
+**Caveat.** As a review, it organizes existing evidence rather than providing a new causal experiment.
+</details>
+
+<details class="psblito-paper">
+<summary><strong>SnRK2 phosphorylation of HSFA6b in drought tolerance</strong> · Chen et al. · <em>The New Phytologist</em> (2026)</summary>
+
+[Open the PubMed record](https://pubmed.ncbi.nlm.nih.gov/43108417/)
+
+**Question.** How does ABA signaling regulate HSFA6b during drought responses beyond its classical role in heat stress?
+
+**Summary.** The study reports that SnRK2.2 and SnRK2.3 phosphorylate HSFA6b at Ser154. This modification is associated with protein stability, nuclear accumulation, transcriptional activity, and drought-response output in *Arabidopsis*.
+
+**Methodology.** Kinase–substrate analysis, phosphorylation-site characterization, protein stability and localization assays, transcriptional readouts, and genetic rescue using a phosphomimetic HSFA6b version.
+
+**Key findings.**
+
+- HSFA6b is described as a direct substrate of SnRK2.2 and SnRK2.3.
+- Phosphorylation promotes nuclear accumulation and transcriptional activity.
+- The phosphomimetic version partially rescues drought sensitivity in *snrk2.2/2.3* mutants.
+
+**Why it matters for PSBL.** It shows how post-translational regulation can connect environmental signals to gene-network activity.
+
+**Caveat.** The note does not assess whether this module is also directly connected to nitrogen signaling.
+</details>
+
+<details class="psblito-paper">
+<summary><strong>Transcriptome responses to alkaline bicarbonate stress</strong> · Gamarra Reinoso et al. · <em>Data in Brief</em> (2026)</summary>
+
+[Open the PubMed record](https://pubmed.ncbi.nlm.nih.gov/43105740/)
+
+**Question.** How does alkaline bicarbonate stress alter the *Arabidopsis* transcriptome and nutrient-transporter genes?
+
+**Summary.** The dataset describes hydroponically grown *Arabidopsis* under alkaline bicarbonate stress. It reports altered expression of nitrate, phosphate, and sulfate transporters, together with changes in photosynthesis- and cell-wall-related processes.
+
+**Methodology.** Hydroponic bicarbonate treatment, transcriptome analysis, and functional-enrichment analysis using GO and KEGG frameworks.
+
+**Key findings.**
+
+- Photosynthetic functions were inhibited in leaves, while immune and cell-wall processes increased in roots.
+- Nitrate transporters including *NRT2.1* and *NRT2.5* were altered.
+- Several phosphate and sulfate transporters also changed, providing a multi-nutrient stress response dataset.
+
+**Why it matters for PSBL.** The data could support comparisons of nutrient-transporter regulation across environmental conditions.
+
+**Caveat.** A transcript change is not equivalent to transporter activity or nutrient flux; those require independent validation.
+</details>
 
 ## Pending retry
 
