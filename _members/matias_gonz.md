@@ -5,7 +5,8 @@ profile_gif: images/members/matiG1.gif
 description: Plant molecular biology
 modal_description: Biologist and bioinformatician, holding a Master's degree in Biochemistry and Bioinformatics, and currently doing a PhD in Biological Sciences at Pontificia Universidad Católica de Chile. My research focuses on plant growth, development, and tissue regeneration in Arabidopsis thaliana, integrating molecular biology, tissue culture, image analysis, bioinformatics, and mathematical modeling.
 status: current
-role: PhD Candidate
+role: PhD Student
+profile_role: PhD Candidate
 order: 12
 aliases: 
   - Mati 1 
