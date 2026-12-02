@@ -1,5 +1,6 @@
 ---
 title: Teaching
+redirect_to: http://virtualplant.bio.puc.cl/cgi-bin/Lab/teaching.cgi
 nav:
   order: 7
   tooltip: Courses and teaching materials
