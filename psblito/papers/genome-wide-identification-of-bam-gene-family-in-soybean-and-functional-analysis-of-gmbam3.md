@@ -14,20 +14,20 @@ psblito_date: "2026-12-02"
 DOI: 10.3389/fpls.2026.1936024 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43115526/)
 
 **Scientific question:**  
-How does the soybean β-amylase (BAM) gene family contribute to low-temperature stress responses, and which specific members play a key role in regulating starch metabolism and stress tolerance?
+How does the soybean β-amylase (BAM) gene family contribute to low-temperature stress responses, and which specific members are most involved in early transcriptional regulation and stress tolerance?
 
 **Summary:**  
-This study conducted a genome-wide identification and functional analysis of the soybean BAM gene family, identifying 20 GmBAM genes distributed across 12 chromosomes. Phylogenetic and synteny analyses revealed evolutionary relationships and expansion mechanisms, with GmBAM3 emerging as a key candidate in low-temperature stress response. Expression profiling and subcellular localization showed that GmBAM3 is upregulated early during cold stress and localizes to chloroplasts. Overexpression in Arabidopsis enhanced cold tolerance during germination, indicating a functional role in stress adaptation.
+This study conducted a genome-wide identification and functional analysis of the soybean BAM gene family, identifying 20 GmBAM genes distributed across 12 chromosomes. Phylogenetic and synteny analyses revealed evolutionary relationships and expansion mechanisms, while GO and promoter cis-element analyses linked these genes to abiotic stress and starch metabolism. Among the candidates, GmBAM3 was found to be strongly upregulated under low-temperature stress and localized to chloroplasts. Overexpression of GmBAM3 in Arabidopsis enhanced cold tolerance during seed germination, suggesting a key role in low-temperature response.
 
 **Methodology:**  
-The researchers performed a genome-wide screening of soybean (Glycine max) to identify BAM genes using bioinformatics tools. Phylogenetic classification, synteny analysis, and promoter cis-element prediction were used to assess evolutionary relationships and regulatory potential. Seedlings were exposed to low-temperature stress at the V2 growth stage, and qRT-PCR was used to measure gene expression. Protein-protein interaction predictions and functional validation via overexpression in Arabidopsis were employed to assess biological relevance. Subcellular localization of GmBAM3 was determined using fluorescence microscopy.
+The researchers performed a genome-wide screening of the soybean (Glycine max) genome to identify BAM genes using sequence homology and domain analysis. Phylogenetic classification, synteny analysis, and duplication event inference were used to understand gene family evolution. Gene expression was assessed via qRT-PCR in soybean seedlings at the V2 stage under low-temperature stress. Promoter cis-element analysis was conducted to identify stress-responsive regulatory motifs. Subcellular localization of GmBAM3 was determined using fluorescence microscopy. Functional validation was achieved through overexpression of GmBAM3 in Arabidopsis thaliana and evaluation of cold tolerance.
 
 **Key findings:**  
 - A total of 20 GmBAM genes were identified across 12 soybean chromosomes, with some forming gene clusters.  
 - Phylogenetic analysis grouped the genes into four subfamilies, with GmBAM3 and GmBAM7 closely related to the cold-tolerant Arabidopsis gene At2g32290.  
-- Synteny analysis revealed 14 syntenic gene pairs, suggesting duplication and fragment replication as key drivers of family expansion.  
-- GmBAM3 was significantly upregulated at 8 hours post-low-temperature stress, reaching ~5-fold increase over control.  
-- GmBAM3 localizes to chloroplasts and overexpression in Arabidopsis improves seed germination under cold stress.
+- Synteny analysis revealed 14 syntenic gene pairs, suggesting conserved genomic regions and potential duplication-driven expansion.  
+- GmBAM3 was significantly upregulated at 8 hours after low-temperature exposure, reaching ~5-fold increase compared to control.  
+- GmBAM3 is localized to chloroplasts and overexpression in Arabidopsis improves seed germination under cold stress.
 
 **Why it matters for PSBL:**  
-This study provides a comprehensive resource for the soybean BAM gene family, identifying GmBAM3 as a strong candidate for low-temperature stress response. The integration of genomic, transcriptomic,
+This study provides a comprehensive resource for understanding the genetic basis of cold stress

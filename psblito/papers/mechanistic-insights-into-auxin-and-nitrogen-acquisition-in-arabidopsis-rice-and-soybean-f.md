@@ -17,17 +17,17 @@ DOI: 10.1016/j.jgg.2026.11.012 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43110
 How does auxin signaling interact with nitrogen acquisition pathways in Arabidopsis, rice, and soybean to regulate root architecture, nitrate transport, and nodule formation, and what are the molecular mechanisms underlying these interactions in the context of sustainable agriculture?
 
 **Summary:**  
-This review synthesizes recent advances in understanding the crosstalk between auxin and nitrogen metabolism across key model and crop species. It highlights how auxin signaling influences root development, nitrate transporter expression, and nodule formation in legumes, while also examining interactions with other phytohormones. The study emphasizes the role of hub transcription factors in integrating hormonal and nitrogen signals to optimize nitrogen use efficiency (NUE). These insights provide a molecular framework for breeding crops with enhanced nitrogen acquisition and utilization.
+This review synthesizes recent advances in understanding the crosstalk between auxin and nitrogen metabolism across three key model crops—Arabidopsis, rice, and soybean. It highlights how auxin signaling influences root development, nitrate transporter expression, and nodule formation in legumes, while also examining interactions with other phytohormones. The study emphasizes the role of hub transcription factors in integrating hormonal and nitrogen signals to optimize nitrogen use efficiency (NUE). These mechanistic insights provide a foundation for developing crops with enhanced nitrogen acquisition and utilization.
 
 **Methodology:**  
-The authors conducted a comprehensive literature review of studies on auxin-nitrogen crosstalk in *Arabidopsis*, rice, and soybean, focusing on molecular mechanisms, gene expression patterns, and hormonal interactions. They analyzed data from genetic, physiological, and transcriptomic studies to identify key signaling pathways and transcriptional regulators involved in nitrogen uptake and root development. The review integrates findings across species to identify conserved and species-specific mechanisms of auxin-nitrogen regulation.
+The authors conducted a comprehensive literature review of recent studies (up to 2026) on auxin-nitrogen crosstalk in Arabidopsis, rice, and soybean. They analyzed molecular pathways involving auxin transport, signaling components (e.g., TIR1, AUX/IAA, ARF), and transcriptional regulators that respond to nitrogen availability. The review integrates data on root architecture, nodule development, and transporter expression under varying nitrogen conditions. Hormone interactions (cytokinin, gibberellin, ethylene) and transcriptional networks are evaluated to identify key regulatory hubs.
 
 **Key findings:**  
-- Auxin signaling regulates root architecture and nitrate transporter expression in cereals like rice, enhancing nitrogen uptake efficiency.  
-- In soybean, auxin is essential for nodule organogenesis and the establishment of symbiotic nitrogen fixation in rhizobia-infected roots.  
-- Auxin interacts antagonistically with cytokinin and ethylene in modulating root development and nitrogen uptake, while synergizing with gibberellin in certain contexts.  
-- Hub transcription factors such as ARF, MYB, and NIN integrate auxin and nitrogen signals to balance direct uptake with symbiotic fixation.  
-- Dynamic feedback loops between auxin and nitrogen status fine-tune root system development and nutrient acquisition in response to environmental cues.
+- Auxin regulates root architecture and nitrate transporter expression (e.g., NRT2.1) in rice, enhancing nitrogen uptake efficiency.  
+- In soybean, auxin signaling is essential for nodule organogenesis and maintenance of symbiotic nitrogen fixation via rhizobia.  
+- Auxin interacts antagonistically with cytokinin in root development, while synergistic crosstalk with ethylene and gibberellin modulates nitrogen response.  
+- Hub transcription factors such as MYB, bHLH, and ARF integrate auxin and nitrogen signals to balance direct uptake with symbiotic fixation.  
+- Dynamic feedback loops between auxin and nitrogen status allow plants to adapt root and nodule development to environmental nitrogen availability.
 
 **Why it matters for PSBL:**  
-This work provides a foundational understanding of the molecular mechanisms linking plant hormones and nitrogen metabolism, which is critical for PSBL’s mission of developing sustainable agricultural practices. By identifying key regulatory nodes (e.g., auxin-responsive transcription factors), PSBL can prioritize molecular breeding targets to improve nitrogen use efficiency in crops without increasing fertilizer inputs. The cross-species insights enable translational applications across cereals and legumes,
+This work provides a mechanistic framework for understanding how hormonal regulation governs nitrogen acquisition, which is critical for PSBL’s mission of developing sustainable crop systems. By identifying key regulatory nodes (e.g
