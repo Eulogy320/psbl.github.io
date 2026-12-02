@@ -21,6 +21,7 @@
     data-member-role="{{ member.profile_role | default: member.role | default: type.role | escape }}"
     data-member-affiliation="{{ member.affiliation | escape }}"
     data-member-description="{{ member.description | escape }}"
+    data-member-modal-description="{{ member.modal_description | default: member.description | escape }}"
     data-member-theme="{{ member.theme | escape }}"
     data-member-gif="{{ member.profile_gif | relative_url | escape }}"
     data-member-image="{{ member.image | relative_url | escape }}"
