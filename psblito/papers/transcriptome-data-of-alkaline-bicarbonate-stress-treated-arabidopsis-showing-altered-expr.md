@@ -14,17 +14,17 @@ psblito_date: "2026-12-02"
 DOI: 10.1016/j.dib.2026.113422 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43105740/)
 
 **Scientific question:**  
-How does alkaline bicarbonate stress in Arabidopsis thaliana affect the expression of genes involved in nutrient transport, particularly nitrate, phosphate, and sulphate transporters, and what are the underlying mechanisms that may contribute to plant resilience under such stress?
+How does alkaline bicarbonate stress in Arabidopsis thaliana affect the expression of genes involved in nutrient transport, particularly for nitrate, phosphate, and sulphate, and what are the underlying mechanisms that may contribute to plant resilience under such stress?
 
 **Summary:**  
-This study presents transcriptome data from Arabidopsis thaliana exposed to alkaline bicarbonate stress, revealing significant changes in the expression of nutrient transporter genes. While photosynthetic functions are suppressed in leaves, roots show upregulated cell wall formation and immune responses. Notably, key phosphate transporters such as PHT1;3, PHT1;1, and PHT1;2 are significantly upregulated, alongside increased expression of nitrate transporters like NRT2.1 and NRT2.5. Some sulphate transporters show moderate increases or decreases, suggesting a complex regulatory response. These findings suggest that enhanced nutrient uptake may serve as a protective mechanism against bicarbonate-induced stress.
+This study presents transcriptome data from Arabidopsis thaliana exposed to alkaline bicarbonate stress, revealing significant changes in the expression of nutrient transporter genes. While photosynthetic functions are suppressed in leaves, roots show upregulated cell wall formation and immune responses. Notably, phosphate transporter genes such as PHT1;3, PHT1;1, and PHT1;2 are strongly upregulated, alongside several nitrate transporters, suggesting enhanced nutrient uptake as a protective mechanism. Some sulphate transporters show altered expression, indicating a complex regulatory response. These findings highlight potential adaptive strategies plants use to counteract nutrient deficiencies caused by alkaline bicarbonate stress.
 
 **Methodology:**  
-The researchers conducted hydroponic treatments of Arabidopsis thaliana (Columbia accession) with alkaline bicarbonate stress and collected root and leaf samples. RNA was extracted and sequenced to generate transcriptome profiles. Differential gene expression analysis was performed to identify differentially expressed genes (DEGs) between control and treated plants. Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway enrichment analyses were used to interpret biological functions and pathways affected by the treatment.
+The researchers conducted hydroponic alkaline bicarbonate stress treatments on Arabidopsis thaliana (Columbia accession) and collected root and leaf samples. RNA was extracted and sequenced to generate transcriptome profiles. Differential gene expression analysis was performed to identify significantly altered genes. Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway enrichment analyses were used to interpret functional categories of differentially expressed genes (DEGs). Known stress-responsive genes, such as Exclusively Bicarbonate Sensitive 1, were validated in the dataset.
 
 **Key findings:**  
-- The inorganic phosphate transporter PHT1;3 showed the highest fold-change (around 170) in bicarbonate-treated roots, indicating a strong upregulation.  
-- Expression of multiple nitrate and phosphate transporters (e.g., PHT1;1, PHT1;2, PHT1;9, NRT2.1, NRT2.5) increased significantly in roots under stress.  
-- Some sulphate transporters (e.g., SULTR3;4, SULTR4;2) showed moderate upregulation, while others (e.g., SULTR3;3, SULTR4;1) were downregulated.  
-- Functional enrichment confirmed inhibition of photosynthesis in leaves and activation of cell wall and immune-related processes in roots.  
-- The presence of the known bicarbonate-sensitive gene *Exclusively Bicarbonate S
+- The inorganic phosphate transporter PHT1;3 showed the highest fold-change (approximately 170) in bicarbonate-treated roots, indicating a strong upregulation.  
+- Multiple nitrate and phosphate transporters (e.g., PHT1;1, PHT1;2, PHT1;9, NRT2.1, NRT2.5) were significantly upregulated in roots, suggesting enhanced nutrient uptake.  
+- Sulphate transporters exhibited variable responses: SULTR3;4 and SULTR4;2 were moderately upregulated, while SULTR3;3 and SULTR4;1 were downregulated.  
+- Functional enrichment analyses confirmed inhibition of photosynthesis in leaves and upregulation of cell wall biosynthesis and immune-related pathways in roots.  
+- The upregulation of nutrient transporters may

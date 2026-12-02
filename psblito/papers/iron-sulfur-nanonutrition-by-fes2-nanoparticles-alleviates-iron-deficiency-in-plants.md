@@ -17,17 +17,17 @@ DOI: 10.1021/acsnano.6c07805 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/4311726
 How can iron (Fe) deficiency in plants be effectively and safely alleviated using a novel nanonutrition platform that delivers both iron and sulfur in a coordinated manner?
 
 **Summary:**  
-This study demonstrates that pyrite-type FeS₂ nanoparticles effectively alleviate iron deficiency in plants by restoring growth, chlorophyll levels, photosynthesis, and redox balance. Unlike conventional Fe or S sources, FeS₂ provides sustained release of Fe and S, preferentially associating with root surfaces and near-membrane regions. Transcriptomic analysis reveals that FeS₂ uniquely reprograms plant metabolism to normalize Fe acquisition, sulfur assimilation, and redox pathways—offering a recovery state distinct from that achieved with EDTA-Fe. Importantly, FeS₂ shows no phototoxicity to photosystem II and passes multilevel biosafety assessments in earthworm and zebrafish models.
+This study demonstrates that pyrite-type FeS₂ nanoparticles effectively alleviate iron deficiency in plants by restoring growth, chlorophyll levels, photosynthesis, and redox balance. Unlike conventional Fe or S sources, FeS₂ provides sustained release of Fe and S, preferentially localizing at root surfaces and near membranes. Transcriptomic analysis reveals a coordinated recovery of Fe acquisition, sulfur metabolism, and redox pathways, distinct from the effects of EDTA-Fe. The nanoparticles show no phototoxicity to photosystem II and pass multilevel biosafety assessments in earthworm and zebrafish models.
 
 **Methodology:**  
-The researchers evaluated FeS₂ nanoparticles in Arabidopsis thaliana and tomato plants under Fe-deficient conditions, comparing them to soluble Fe, soluble S, and EDTA-Fe. Plant growth, chlorophyll content, photosynthetic performance, and redox status were measured. Nutrient dissection experiments assessed recovery of Fe-responsive and sulfur-assimilation pathways. Transcriptomic profiling was used to analyze gene expression changes associated with Fe deficiency and recovery. Biosafety was evaluated through assessments of photosystem II function, acute toxicity in earthworms, and zebrafish models.
+The researchers evaluated FeS₂ nanoparticles in Arabidopsis thaliana and tomato plants under Fe-deficient conditions, comparing them to EDTA-Fe, soluble Fe, and soluble S sources. Plant growth, chlorophyll content, photosynthetic performance, and redox status were measured. Nutrient dissection experiments assessed recovery of Fe-responsive and sulfur-assimilation pathways. Transcriptomic profiling was used to analyze gene expression changes associated with Fe deficiency and recovery. Biosafety was evaluated through phototoxicity assays on photosystem II and acute toxicity tests in earthworms and zebrafish.
 
 **Key findings:**  
-- FeS₂ nanoparticles restore plant growth, chlorophyll accumulation, and photosynthetic performance more effectively than soluble Fe, S, or EDTA-Fe.  
-- FeS₂ shows sustained release of Fe and S, with preferential localization at root surfaces and near-membrane regions, enhancing nutrient availability.  
-- Transcriptomic data reveal coordinated normalization of Fe acquisition, sulfur metabolism, and redox pathways, indicating a distinct physiological recovery state.  
-- FeS₂ does not induce phototoxicity to photosystem II, preserving photosynthetic integrity.  
-- Multilevel biosafety assessments show no significant impairment of PSII photochemistry or acute toxicity in earthworms and zebrafish.
+- FeS₂ nanoparticles restored plant growth, chlorophyll accumulation, and photosynthetic function more effectively than soluble Fe, S, or Fe+S sources.  
+- FeS₂ exhibited sustained release of Fe and S, with preferential accumulation at root surfaces and near-membrane regions, enhancing localized nutrient delivery.  
+- Transcriptomic data showed coordinated normalization of Fe acquisition, sulfur metabolism, and redox pathways, indicating a distinct physiological recovery state.  
+- FeS₂ did not induce phototoxicity to photosystem II, suggesting safe interaction with photosynthetic machinery.  
+- Multilevel biosafety assessments revealed no significant impairment of PSII photochemistry and limited acute toxicity in earthworm and zebrafish models.
 
 **Why it matters for PSBL:**  
-This work provides a foundational model for mineral nanonutrition platforms that integrate nutrient delivery with physiological restoration, aligning with PSBL’s focus on sustainable, plant-based solutions for
+This work presents a novel mineral-based nanonutrition platform that aligns with PSBL’s mission of developing sustainable, biocompatible, and targeted delivery systems for plant nutrients. The ability of FeS₂ to deliver both Fe and S in

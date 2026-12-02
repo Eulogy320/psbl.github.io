@@ -17,19 +17,19 @@ DOI: 10.1111/nph.71790 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43108417/)
 How does abscisic acid (ABA) signaling regulate heat shock transcription factor HSFA6b during drought stress, and what molecular mechanisms underlie its activation in promoting drought tolerance?
 
 **Summary:**  
-This study reveals that HSFA6b, an ABA-inducible heat shock factor in Arabidopsis, is directly phosphorylated by the ABA-activated kinases SnRK2.2 and SnRK6.3 at serine 154. This phosphorylation enhances HSFA6b’s stability, promotes its nuclear accumulation, and boosts its transcriptional activity, leading to the activation of key drought-responsive genes such as DREB2A and APX2. The findings demonstrate that the SnRK2.2/2.3–HSFA6b pathway is essential for effective drought tolerance, with phospho-mimetic HSFA6b rescuing drought sensitivity in mutant plants.
+This study reveals that HSFA6b, an Arabidopsis heat shock factor, is directly phosphorylated by ABA-activated kinases SnRK2.2 and SnRK2.3 at serine 154. This phosphorylation enhances HSFA6b’s stability, promotes its nuclear accumulation, and boosts its transcriptional activity, leading to the activation of drought-responsive genes like DREB2A and APX2. The findings demonstrate that the SnRK2.2/2.3–HSFA6b axis is a key phosphorylation-dependent pathway in ABA-mediated drought tolerance, with phospho-mimetic HSFA6b rescuing drought sensitivity in mutant plants.
 
 **Methodology:**  
-- ABA and drought stress were applied to Arabidopsis plants to assess HSFA6b expression and activity.  
-- In vitro kinase assays were used to confirm direct phosphorylation of HSFA6b by SnRK2.2 and SnRK2.3.  
-- Phospho-specific antibodies and immunoblotting were employed to detect phosphorylation at Ser154.  
-- Subcellular localization was analyzed via fluorescence microscopy to assess nuclear accumulation.  
-- Transcriptional activity was measured through reporter gene assays (e.g., DREB2A promoter-driven GUS).  
-- Genetic complementation experiments were performed using phospho-mimetic (S154D) and phospho-deficient (S154A) HSFA6b mutants in snrk2.2/2.3 double mutant backgrounds.
+- Identified HSFA6b as an ABA-inducible HSF member in Arabidopsis using transcriptomic and stress-response assays.  
+- Performed in vitro kinase assays to confirm direct phosphorylation of HSFA6b by SnRK2.2 and SnRK2.3.  
+- Used phospho-specific antibodies and immunoblotting to detect phosphorylation at Ser154 under drought and ABA conditions.  
+- Conducted subcellular localization studies to assess nuclear accumulation of wild-type and phospho-mutant HSFA6b.  
+- Evaluated transcriptional activity via reporter gene assays (e.g., DREB2A promoter-driven GUS).  
+- Performed genetic complementation experiments in snrk2.2/2.3 mutant plants to assess functional rescue by phospho-mimetic HSFA6b.
 
 **Key findings:**  
 - HSFA6b is a direct substrate of SnRK2.2 and SnRK2.3 kinases activated by ABA and drought.  
-- Phosphorylation at Ser154 stabilizes HSFA6b protein and enhances its nuclear translocation.  
-- Phosphorylated HSFA6b exhibits increased transcriptional activity, driving expression of stress-responsive genes like DREB2A and APX2.  
-- Phospho-mimetic HSFA6b (S154D) partially rescues the drought sensitivity of snrk2.2/2.3 mutants.  
-- This
+- Phosphorylation at Ser154 enhances HSFA6b protein stability and promotes its nuclear translocation.  
+- Phosphorylation increases HSFA6b’s transcriptional activity, leading to upregulation of stress-responsive genes such as DREB2A and APX2.  
+- Phospho-mimetic HSFA6b partially rescues the drought-sensitive phenotype of snrk2.2/2.3 mutants.  
+- This pathway integrates
