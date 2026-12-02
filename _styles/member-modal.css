@@ -75,6 +75,11 @@ body.member-modal-open {
   opacity: 0.18;
 }
 
+.member-modal-has-gif .member-modal-gif.is-visible {
+  opacity: 0.62;
+  mix-blend-mode: normal;
+}
+
 .member-modal-image {
   position: relative;
   z-index: 1;
