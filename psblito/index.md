@@ -1,15 +1,15 @@
 ---
-title: PSBLito
+title: AGENT IA
 nav:
   order: 2
-  tooltip: Local literature radar
+  tooltip: AI literature radar
 ---
 
-# {% include icon.html icon="fa-solid fa-satellite-dish" %}PSBLito
+# {% include icon.html icon="fa-solid fa-satellite-dish" %}AGENT IA
 
-## Local literature radar for plant systems biology
+## PSBLito · local literature radar for plant systems biology
 
-PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
+PSBLito is the PSBL laboratory's local AI agent. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
 **Last updated:** 2026-12-02 · **Archive:** 9 papers · **Analyzed:** 9 · **Pending:** 0
 
