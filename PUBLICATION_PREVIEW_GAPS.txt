@@ -1,7 +1,7 @@
 PSBL PUBLICATION PREVIEW GAPS
 Generated: 2026-12-02
 
-Audit result: 132 publications total; 68 currently have a valid first-page preview; 64 still need a verified preview.
+Audit result: 132 publications total; 68 currently have a valid first-page preview; 63 still need a verified preview in the current gap list.
 The audit checked the citation IDs, preview override map, and that every referenced image exists in the repository.
 Only unambiguous matches were assigned. Each remaining line contains the current citation metadata for manual PDF matching:
 year | first author | DOI/identifier | current citation title.
@@ -15,7 +15,6 @@ Notes:
 2020 | Ariel Herrera-Vásquez | doi:10.1093/jxb/eraa534 | Herrera-Vásquez A, Fonseca A, Moyano T, Ugalde J, Lamig L, Seguel A, Gutiérrez RA, Salinas P, Vidal E, and Holuigue L (2020). TGA class II transcription factors are essential to restrict oxidative stress in response to UV-B stress in Arabidopsis. J Exp Bot. 2021 Feb 27;72(5).
 2021 | Tomás C. Moyano | doi:10.1007/978-1-0716-1534-8_3 | Moyano TC, Gutiérrez RA, and Alvarez JM (2020). Genomic Footprinting Analyses from DNase-seq data to Construct Gene Regulatory Networks. Methods Mol Biol. 2021;2328:25-46
 2020 | Gabriela Carrasco‐Puga | doi:10.1111/ecog.05100 | Carrasco-Puga G, Díaz FP, Soto DC, Hernández-Castro C, Contreras-López O, Maldonado A, Latorre C and Gutiérrez RA (2020). Revealing hidden plant diversity in arid environments. Ecography. 44: 98–111
-2019 | Pascal Falter-Braun | doi:10.1016/j.molp.2019.05.005 | Falter-Braun P, Brady S, Gutiérrez RA, Coruzzi GM, Krouk G (2019). iPlant Systems Biology (iPSB): An International Network Hub in the Plant Community. Mol. Plant 12, 727-730. [Editorial]
 2018 | Orlando Contreras-López | doi:10.1007/978-1-4939-7747-5_21 | Contreras-López O, Moyano TC, Soto DC, Gutiérrez RA (2018). Step-by-Step Construction of Gene Co-expression Networks from High-Throughput Arabidopsis RNA Sequencing Data. Methods Mol Biol 1761, 275-301.
 2017 | Joanna Friesner | doi:10.1104/pp.17.01490 | Friesner J, Assmann SM, Bastow R, Bailey-Serres J, Beynon J, Brendel V, Buell CR, Bucksch A, Busch W, Demura T, Dinneny JR, Doherty CJ, Eveland AL, Falter-Braun P, Gehan MA, Gonzales M, Grotewold E, Gutiérrez RA, Kramer U, Krouk G, Ma S, Markelz RJC, Megraw M, Meyers BC, Murray JAH, Provart NJ, Rhee S, Smith R, Spalding EP, Taylor C, Teal TK, Torii KU, Town C, Vaughn M, Vierstra R, Ware D, Wilkins O, Williams C, Brady SM. (2017). The next generation of training for Arabidopsis researchers: Bioinformatics and quantitative biology. Plant Physiol. 175, 1499-1509
 2017 | Javier Canales | doi:10.1111/tpj.13656 | Canales JC, Contreras-López O, Álvarez JM, Gutiérrez RA (2017). Nitrate induction of root hair density is mediated by TGA1/TGA4 and CPC transcription factors in Arabidopsis thaliana. Plant J. 92, 305-316
