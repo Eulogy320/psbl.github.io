@@ -29,4 +29,11 @@
 .tool-card a:hover span { transform: translate(3px, -3px); }
 .tool-links { display: flex; flex-wrap: wrap; gap: 10px 18px; margin-top: auto; }
 .tool-links a { margin-top: 0; }
+.tools-official { display: grid; gap: 18px; }
+.tools-official article { padding: 26px 28px; border: 1px solid rgba(16, 75, 89, .14); border-left: 4px solid #6dbb45; border-radius: 16px; background: var(--background); box-shadow: var(--shadow); }
+.tools-official h2 { margin: 0 0 13px; font-size: 1.32rem; }
+.tools-official p { color: var(--gray); line-height: 1.65; }
+.tools-official a { color: var(--primary); font-weight: 700; text-decoration: none; }
+.tools-official a span { display: inline-block; transition: transform .2s ease; }
+.tools-official a:hover span { transform: translate(3px, -3px); }
 @media (max-width: 700px) { .tools-grid { grid-template-columns: 1fr; } .tools-intro { align-items: flex-start; } }
