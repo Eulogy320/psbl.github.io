@@ -12,7 +12,11 @@ nav:
     <p class="eyebrow">SEND A NOTE</p>
     <h2>What can we help with?</h2>
     <p class="contact-form-lede">A few details help us send your message to the right person.</p>
-    <form id="psbl-contact-form" class="contact-form">
+    <form id="psbl-contact-form" class="contact-form" action="https://formsubmit.co/laboratorio.rg@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="[PSBL Website] New contact form message">
+      <input type="hidden" name="_next" value="https://eulogy320.github.io/psbl.github.io/contact/?sent=1">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
       <div class="contact-form-row">
         <label>Name <span>*</span><input name="name" type="text" autocomplete="name" required></label>
         <label>Email <span>*</span><input name="email" type="email" autocomplete="email" required></label>
@@ -80,16 +84,12 @@ nav:
     const updateFields = () => conditional.forEach((field) => { field.hidden = field.dataset.reason !== reason.value; });
     reason.addEventListener('change', updateFields);
     updateFields();
-    form.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const data = new FormData(form);
-      const subject = `[PSBL website] ${reason.options[reason.selectedIndex].text}`;
-      const lines = [`Name: ${data.get('name')}`, `Email: ${data.get('email')}`, `Topic: ${reason.options[reason.selectedIndex].text}`];
-      if (data.get('institution')) lines.push(`Institution: ${data.get('institution')}`);
-      if (data.get('career_stage')) lines.push(`Career stage: ${data.get('career_stage')}`);
-      if (data.get('deadline')) lines.push(`Deadline: ${data.get('deadline')}`);
-      lines.push('', data.get('message'));
-      window.location.href = `mailto:laboratorio.rg@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\\n'))}`;
-    });
+    const sent = new URLSearchParams(window.location.search).get('sent');
+    if (sent === '1') {
+      const notice = document.createElement('p');
+      notice.className = 'contact-form-note contact-form-success';
+      notice.textContent = 'Thanks — your message was sent to the PSBL laboratory.';
+      form.prepend(notice);
+    }
   })();
 </script>
