@@ -18,6 +18,7 @@
   publisher: Scientific publication
   date: '2026-06-05'
   link: https://doi.org/10.1002/ece3.73758
+  image: images/papers/rg-archive/rg-006.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -56,6 +57,7 @@
   publisher: Scientific publication
   date: '2026-03-01'
   link: https://doi.org/10.1016/j.xpro.2026.104350
+  image: images/papers/rg-archive/rg-071.png
   date_precision: month
   date_source: Crossref published
   type: paper
@@ -114,6 +116,7 @@
   publisher: Scientific publication
   date: '2025-10-30'
   link: https://doi.org/10.1111/tpj.70547
+  image: images/papers/rg-archive/rg-005.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -172,6 +175,7 @@
   publisher: Scientific publication
   date: '2024-12-13'
   link: https://doi.org/10.1111/geb.13936
+  image: images/papers/rg-archive/rg-039.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -251,6 +255,7 @@
   publisher: Scientific publication
   date: '2025-05-20'
   link: https://doi.org/10.1146/annurev-arplant-083123-053039
+  image: images/papers/rg-archive/rg-002.png
   date_precision: day
   date_source: Crossref published
   type: paper
@@ -287,6 +292,7 @@
   publisher: Scientific publication
   date: '2025-04-01'
   link: https://doi.org/10.1016/j.tplants.2024.11.001
+  image: images/papers/rg-archive/rg-007.png
   date_precision: month
   date_source: Crossref published
   type: paper
@@ -400,6 +406,7 @@
   publisher: Scientific publication
   date: '2024-01-25'
   link: https://doi.org/10.1371/journal.pone.0297081
+  image: images/papers/rg-archive/rg-057.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -420,6 +427,7 @@
   publisher: Scientific publication
   date: '2024-07-01'
   link: https://doi.org/10.1111/pce.15018
+  image: images/papers/rg-archive/rg-069.png
   date_precision: month
   date_source: Crossref published-online
   type: paper
@@ -442,6 +450,7 @@
   publisher: Scientific publication
   date: '2024-06-30'
   link: https://doi.org/10.3390/ijms25137245
+  image: images/papers/rg-archive/rg-061.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -464,6 +473,7 @@
   publisher: Scientific publication
   date: '2024-02-14'
   link: https://doi.org/10.1093/plcell/koae038
+  image: images/papers/rg-archive/rg-064.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -516,6 +526,7 @@
   publisher: Scientific publication
   date: '2023-09-19'
   link: https://doi.org/10.1073/pnas.2304513120
+  image: images/papers/rg-archive/rg-048.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -547,6 +558,7 @@
   publisher: Scientific publication
   date: '2023-11-20'
   link: https://doi.org/10.1111/nph.19415
+  image: images/papers/rg-archive/rg-052.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -824,6 +836,7 @@
   publisher: Scientific publication
   date: '2022-01-19'
   link: https://doi.org/10.1073/pnas.2107879119
+  image: images/papers/rg-archive/rg-028.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -874,6 +887,7 @@
   publisher: Scientific publication
   date: '2022-05-01'
   link: https://doi.org/10.1016/j.cub.2022.03.022
+  image: images/papers/rg-archive/rg-041.png
   date_precision: month
   date_source: Crossref published
   type: paper
@@ -895,6 +909,7 @@
   publisher: Scientific publication
   date: '2022-03-31'
   link: https://doi.org/10.1111/nph.18080
+  image: images/papers/rg-archive/rg-026.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -1018,6 +1033,7 @@
   publisher: Scientific publication
   date: '2021-10-01'
   link: https://doi.org/10.1016/j.pneurobio.2021.102122
+  image: images/papers/rg-archive/rg-067.png
   date_precision: month
   date_source: Crossref published
   type: paper
@@ -1069,6 +1085,7 @@
   publisher: Scientific publication
   date: '2021-06-21'
   link: https://doi.org/10.1002/9781119312994.apr0758
+  image: images/papers/rg-archive/rg-021.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -1132,6 +1149,7 @@
   publisher: Scientific publication
   date: '2019-10-30'
   link: https://doi.org/10.1101/822197
+  image: images/papers/rg-archive/rg-068.png
   date_precision: day
   date_source: Crossref published
   type: paper
@@ -1176,6 +1194,7 @@
   publisher: Scientific publication
   date: '2021-11-01'
   link: https://doi.org/10.1073/pnas.2101177118
+  image: images/papers/rg-archive/rg-049.png
   date_precision: month
   date_source: Crossref published-online
   type: paper
@@ -1259,6 +1278,7 @@
   publisher: Scientific publication
   date: '2020-03-13'
   link: https://doi.org/10.1105/tpc.19.00748
+  image: images/papers/rg-archive/rg-033.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -1278,6 +1298,7 @@
   publisher: Scientific publication
   date: '2020-06-01'
   link: https://doi.org/10.1016/j.cub.2020.03.036
+  image: images/papers/rg-archive/rg-070.png
   date_precision: month
   date_source: Crossref published
   type: paper
@@ -1296,6 +1317,7 @@
   publisher: Scientific publication
   date: '2020-05-15'
   link: https://doi.org/10.1073/pnas.1918619117
+  image: images/papers/rg-archive/rg-037.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -1316,6 +1338,7 @@
   publisher: Scientific publication
   date: '2019-11-15'
   link: https://doi.org/10.1093/pcp/pcz199
+  image: images/papers/rg-archive/rg-010.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -1396,6 +1419,7 @@
   publisher: Scientific publication
   date: '2019-12-01'
   link: https://doi.org/10.1016/j.quascirev.2019.106031
+  image: images/papers/rg-archive/rg-055.png
   date_precision: month
   date_source: Crossref published
   type: paper
@@ -1422,6 +1446,7 @@
   publisher: Scientific publication
   date: '2019-12-01'
   link: https://doi.org/10.1016/j.molp.2019.09.002
+  image: images/papers/rg-archive/rg-050.png
   date_precision: month
   date_source: Crossref published
   type: paper
@@ -1438,6 +1463,7 @@
   publisher: Scientific publication
   date: '2019-12-01'
   link: https://doi.org/10.1016/j.pbi.2019.10.001
+  image: images/papers/rg-archive/rg-036.png
   date_precision: month
   date_source: Crossref published
   type: paper
@@ -1522,6 +1548,7 @@
   publisher: Scientific publication
   date: '2019-02-25'
   link: https://doi.org/10.1111/gcb.14583
+  image: images/papers/rg-archive/rg-043.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -1539,6 +1566,7 @@
   publisher: Scientific publication
   date: '2019-06-21'
   link: https://doi.org/10.1080/25729861.2019.1611992
+  image: images/papers/rg-archive/rg-059.png
   date_precision: day
   date_source: Crossref published-online
   type: paper
@@ -1732,6 +1760,7 @@
   publisher: Scientific publication
   date: '2019-02-01'
   link: https://doi.org/10.1016/j.pbi.2018.10.004
+  image: images/papers/rg-archive/rg-042.png
   date_precision: month
   date_source: Crossref published
   type: paper
@@ -2253,6 +2282,7 @@
   publisher: Scientific publication
   date: '2015-10-01'
   link: https://doi.org/10.1016/j.pbi.2015.06.010
+  image: images/papers/rg-archive/rg-023.png
   date_precision: month
   date_source: Crossref published
   type: paper
