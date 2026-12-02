@@ -101,3 +101,13 @@ Across different grants and collaborations, our projects address three broad and
 </div>
 
 {% include button.html link="publications" text="View publications" icon="fa-solid fa-book-open" flip=true style="bare" %}
+
+{% include section.html %}
+
+## PSBLito · recent literature
+
+PSBLito is our local literature radar. It searches recent PubMed records related to *Arabidopsis*, nitrogen, nitrate, nutrient signaling, and plant growth, then organizes the abstracts into concise research notes using a local model running on the laboratory infrastructure.
+
+The notes are evidence-limited: they summarize the abstract, identify the question and methods, and clearly mark what cannot be concluded without reading the full paper.
+
+{% include button.html link="research/psblito" text="Read the latest PSBLito notes" icon="fa-solid fa-satellite-dish" flip=true style="bare" %}
