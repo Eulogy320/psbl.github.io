@@ -16,6 +16,12 @@
     {% endif %}
     class="portrait"
     data-style="{{ include.style }}"
+    data-member-modal="true"
+    data-member-name="{{ member.name | escape }}"
+    data-member-role="{{ member.role | default: type.role | escape }}"
+    data-member-affiliation="{{ member.affiliation | escape }}"
+    data-member-image="{{ member.image | relative_url | escape }}"
+    data-member-url="{{ member.url | relative_url | escape }}"
     aria-label="{{ member.name | default: "member link" | regex_strip }}"
   >
     {% if type %}
