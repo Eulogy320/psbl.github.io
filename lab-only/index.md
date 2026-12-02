@@ -1,5 +1,6 @@
 ---
 title: Lab Only
+redirect_to: http://virtualplant.bio.puc.cl/cgi-bin/Lab/labOnly.cgi
 nav:
   order: 8
   tooltip: Private laboratory resources
