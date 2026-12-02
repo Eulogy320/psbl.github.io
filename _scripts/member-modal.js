@@ -1,0 +1,78 @@
+(function () {
+  function initMemberModal() {
+    var portraits = document.querySelectorAll('[data-member-modal="true"]');
+    if (!portraits.length || document.querySelector('.member-modal')) return;
+
+    var modal = document.createElement('div');
+    modal.className = 'member-modal';
+    modal.setAttribute('aria-hidden', 'true');
+    modal.innerHTML = '' +
+      '<div class="member-modal-backdrop" data-member-close></div>' +
+      '<section class="member-modal-card" role="dialog" aria-modal="true" aria-labelledby="member-modal-name">' +
+        '<button class="member-modal-close" type="button" data-member-close aria-label="Close profile">×</button>' +
+        '<div class="member-modal-orbit" aria-hidden="true"><span></span><span></span><span></span></div>' +
+        '<div class="member-modal-code" aria-hidden="true"><code>ATG CGT AAG TGG</code><code>python · networks.py</code><code>GATTACA · 010101</code></div>' +
+        '<img class="member-modal-image" alt="" />' +
+        '<div class="member-modal-copy">' +
+          '<p class="member-modal-kicker">PSBL · LAB MEMBER</p>' +
+          '<h2 id="member-modal-name"></h2>' +
+          '<p class="member-modal-role"></p>' +
+          '<p class="member-modal-affiliation"></p>' +
+          '<a class="member-modal-profile" href="#">View full profile <span aria-hidden="true">→</span></a>' +
+        '</div>' +
+      '</section>';
+    document.body.appendChild(modal);
+
+    var lastFocused;
+    var image = modal.querySelector('.member-modal-image');
+    var name = modal.querySelector('#member-modal-name');
+    var role = modal.querySelector('.member-modal-role');
+    var affiliation = modal.querySelector('.member-modal-affiliation');
+    var profile = modal.querySelector('.member-modal-profile');
+
+    function close() {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('member-modal-open');
+      if (lastFocused) lastFocused.focus();
+    }
+
+    function open(card) {
+      lastFocused = card;
+      image.src = card.dataset.memberImage || '';
+      image.alt = card.dataset.memberName || 'Lab member';
+      name.textContent = card.dataset.memberName || 'PSBL member';
+      role.textContent = card.dataset.memberRole || 'Plant Systems Biology Lab';
+      affiliation.textContent = card.dataset.memberAffiliation || 'Plant Systems Biology Laboratory';
+      profile.href = card.dataset.memberUrl || '#';
+      modal.classList.toggle('member-modal-bioinfo', /mat[ií]as|mati/i.test(card.dataset.memberName || '') && /vergara/i.test(card.dataset.memberName || ''));
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('member-modal-open');
+      modal.querySelector('.member-modal-close').focus();
+    }
+
+    portraits.forEach(function (card) {
+      card.addEventListener('click', function (event) {
+        event.preventDefault();
+        open(card);
+      });
+      card.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          open(card);
+        }
+      });
+      card.setAttribute('aria-haspopup', 'dialog');
+    });
+    modal.addEventListener('click', function (event) {
+      if (event.target.hasAttribute('data-member-close')) close();
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && modal.classList.contains('is-open')) close();
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initMemberModal);
+  else initMemberModal();
+})();
