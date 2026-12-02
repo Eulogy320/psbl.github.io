@@ -3,7 +3,7 @@ name: Matías González-Hernández
 image: images/members/matiG1.webp
 description: Plant molecular biology
 status: current
-role: PhD candidate
+role: PhD Student
 order: 12
 aliases: 
   - Mati 1 
