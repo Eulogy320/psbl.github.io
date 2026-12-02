@@ -3,7 +3,7 @@ name: Jorge Del Rosario
 image: images/members/Jorge.webp
 description: Plant genetic and evolutionary process
 status: current
-role: PhD Student
+role: PhD Candidate
 order: 11
 aliases: 
   - Abisinio
