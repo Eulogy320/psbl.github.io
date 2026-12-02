@@ -18,7 +18,7 @@
     data-style="{{ include.style }}"
     data-member-modal="true"
     data-member-name="{{ member.name | escape }}"
-    data-member-role="{{ member.role | default: type.role | escape }}"
+    data-member-role="{{ member.profile_role | default: member.role | default: type.role | escape }}"
     data-member-affiliation="{{ member.affiliation | escape }}"
     data-member-description="{{ member.description | escape }}"
     data-member-theme="{{ member.theme | escape }}"
@@ -47,7 +47,7 @@
 
     {% if member.role or type %}
       <span class="portrait-description">
-        {{ member.role | default: type.role }}
+        {{ member.profile_role | default: member.role | default: type.role }}
       </span>
     {% endif %}
 
