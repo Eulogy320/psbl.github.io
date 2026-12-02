@@ -1,5 +1,5 @@
 ---
-title: PSBLito
+title: AGENT IA
 nav:
   order: 2
   tooltip: Local literature radar
@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-02 · **Archive:** 10 papers · **Analyzed:** 10 · **Pending:** 0
+**Last updated:** 2026-12-02 · **Archive:** 11 papers · **Analyzed:** 11 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Comprehensive analysis of WUSCHEL-related homeobox family in Chosenia arbutifolia (Pall.) A. Skv.: characterization, structure, evolutionary insights, and expression profiles.](papers/comprehensive-analysis-of-wuschel-related-homeobox-family-in-chosenia-arbutifolia-pall-a-s)
+### [Functional Characterization of Auxin-Responsive Genes MhSAUR1 and MhSAUR5 in Promoting Plant Growth.](papers/functional-characterization-of-auxin-responsive-genes-mhsaur1-and-mhsaur5-in-promoting-pla)
 
-**Analyzed** · BMC genomics (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43107905/)
+**Analyzed** · Plants (Basel, Switzerland) (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43092186/)
 
 ## Complete archive
 
@@ -26,6 +26,8 @@ Every analyzed paper remains available on its own page.
 - [An auxin receptor CmaTIR1/AFB5 underlying a major fruit number QTL interacts with CmaNPF3.1 in Cucurbita maxima.](papers/an-auxin-receptor-cmatir1-afb5-underlying-a-major-fruit-number-qtl-interacts-with-cmanpf3-)
 
 - [ATP and ethylene correlate with reduced pollen bioenergetics and accelerated stigma senescence under phosphorus starvation.](papers/atp-and-ethylene-correlate-with-reduced-pollen-bioenergetics-and-accelerated-stigma-senesc)
+
+- [Comprehensive analysis of WUSCHEL-related homeobox family in Chosenia arbutifolia (Pall.) A. Skv.: characterization, structure, evolutionary insights, and expression profiles.](papers/comprehensive-analysis-of-wuschel-related-homeobox-family-in-chosenia-arbutifolia-pall-a-s)
 
 - [Genome-wide identification of BAM gene family in soybean and functional analysis of GmBAM3 under low-temperature stress.](papers/genome-wide-identification-of-bam-gene-family-in-soybean-and-functional-analysis-of-gmbam3)
 
