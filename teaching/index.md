@@ -7,43 +7,27 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-chalkboard-user" %}Teaching
 
-## Learning systems biology from molecules to ecosystems
+## Private teaching portal
 
-The laboratory contributes to the training of scientists who can connect molecular mechanisms, genomic data, quantitative models, and organismal phenotypes. These materials are preserved from the VirtualPlant teaching infrastructure and remain available through their original links.
+The original BIO325C Systems Biology course, lectures, calendar, programme, and papers remain on the VirtualPlant server behind the laboratory's existing authentication. This public site does not copy or expose those protected materials.
 
 <div class="teaching-hero">
   <div class="teaching-hero-mark">BIO<br><span>325C</span></div>
   <div>
-    <p class="teaching-kicker">OPTIONAL COURSE · PONTIFICIA UNIVERSIDAD CATÓLICA DE CHILE</p>
+    <p class="teaching-kicker">PRIVATE AREA · BIO325C</p>
     <h2>Systems Biology</h2>
-    <p>This course introduces systems biology as an integrative way to study living systems, from molecular biology to ecology. Students work with genomics and other omics data, learn basic computational tools, and develop holistic models of biological processes.</p>
+    <p>Access the original VirtualPlant teaching space with the laboratory account. The protected area contains the course programme, calendar, lectures, and papers.</p>
+    <a class="teaching-private-link" href="http://virtualplant.bio.puc.cl/cgi-bin/Lab/teaching.cgi" target="_blank" rel="noopener">Open private teaching portal <span>↗</span></a>
   </div>
 </div>
 
 <div class="teaching-grid">
-  <article class="teaching-card teaching-card-primary">
-    <p class="teaching-kicker">COURSE MATERIAL</p>
-    <h3>Course programme</h3>
-    <p>Topics, learning objectives, and the structure of BIO325C.</p>
-    <a href="http://virtualplant.bio.puc.cl/teaching/programa.pdf" target="_blank" rel="noopener">Open programme <span>↗</span></a>
-  </article>
-
-  <article class="teaching-card">
-    <p class="teaching-kicker">COURSE MATERIAL</p>
-    <h3>Course calendar</h3>
-    <p>Schedule and dates for the teaching activities.</p>
-    <a href="http://virtualplant.bio.puc.cl/teaching/Calendario.pdf" target="_blank" rel="noopener">Open calendar <span>↗</span></a>
-  </article>
-
-  <article class="teaching-card">
-    <p class="teaching-kicker">VIRTUALPLANT</p>
-    <h3>Teaching resources</h3>
-    <p>Additional material and practical resources maintained in the original VirtualPlant teaching space.</p>
-    <a href="http://virtualplant.bio.puc.cl/teaching/" target="_blank" rel="noopener">Visit teaching space <span>↗</span></a>
-  </article>
+  <article class="teaching-card teaching-card-primary"><p class="teaching-kicker">PROTECTED CONTENT</p><h3>Course materials</h3><p>Programme, calendar, lectures, and papers are served by the authenticated VirtualPlant portal.</p></article>
+  <article class="teaching-card"><p class="teaching-kicker">ORIGINAL SERVER</p><h3>Access control</h3><p>Authentication remains managed by the existing Teaching user database on the laboratory server.</p></article>
+  <article class="teaching-card"><p class="teaching-kicker">SYSTEMS BIOLOGY</p><h3>Private course space</h3><p>The content remains the original course material, presented through the protected VirtualPlant address.</p></article>
 </div>
 
 <div class="teaching-note">
-  <strong>What students take away</strong>
-  <span>How to move from large-scale biological data to interpretable networks, testable hypotheses, and quantitative explanations.</span>
+  <strong>Private access</strong>
+  <span>Use your laboratory account after opening the private portal. No credentials are stored in the public GitHub repository.</span>
 </div>

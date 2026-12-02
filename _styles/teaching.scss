@@ -28,6 +28,14 @@
 .teaching-card a { align-self: flex-start; margin-top: auto; color: var(--primary); font-weight: 700; text-decoration: none; }
 .teaching-card a span { display: inline-block; transition: transform .2s ease; }
 .teaching-card a:hover span { transform: translate(3px, -3px); }
+.teaching-private-link { display: inline-block; margin-top: 16px; color: #a7d76b; font-weight: 800; text-decoration: none; }
+.teaching-private-link span { display: inline-block; transition: transform .2s ease; }
+.teaching-private-link:hover span { transform: translate(3px, -3px); }
 .teaching-note { display: flex; gap: 18px; align-items: baseline; margin-top: 26px; padding: 18px 20px; border-left: 4px solid #6dbb45; background: rgba(109, 187, 69, .08); }
 .teaching-note span { color: var(--gray); line-height: 1.5; }
 @media (max-width: 760px) { .teaching-grid { grid-template-columns: 1fr; } .teaching-hero { grid-template-columns: 1fr; } .teaching-note { display: block; } .teaching-note span { display: block; margin-top: 7px; } }
+.private-portal { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 24px; align-items: center; margin-top: 28px; padding: 28px; border: 1px solid rgba(109, 187, 69, .28); border-radius: 22px; background: linear-gradient(120deg, rgba(17, 24, 39, .98), rgba(16, 75, 89, .94)); color: #fff; box-shadow: var(--shadow); }
+.private-portal-icon { display: grid; place-items: center; width: 88px; height: 88px; border: 1px solid rgba(167, 215, 107, .55); border-radius: 22px; color: #a7d76b; font-size: 2.5rem; font-weight: 900; }
+.private-portal h2 { margin: 0 0 10px; }
+.private-portal p:not(.teaching-kicker) { color: rgba(255, 255, 255, .78); line-height: 1.6; }
+@media (max-width: 650px) { .private-portal { grid-template-columns: 1fr; } }

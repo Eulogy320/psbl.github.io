@@ -7,7 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-people-group" %}PSBLitos
 
-## Formación de Capital Humano
+## Human Capital Formation
 
 People who have trained, worked, and grown through the laboratory led by Professor Rodrigo Gutiérrez.
 
@@ -40,7 +40,7 @@ People who have trained, worked, and grown through the laboratory led by Profess
 
 ## Alumni
 
-### Postdoctoral fellows and researchers
+<div class="people-history alumni-history"><section><h2>Postdoctoral fellows and researchers <span>23</span></h2>
 
 <div class="alumni-list">
 <p><b>2024</b> · Viviana Araus <span>Researcher, Centro de Energía UChile–Fraunhofer</span></p>
@@ -66,8 +66,9 @@ People who have trained, worked, and grown through the laboratory led by Profess
 <p><b>2010</b> · Elena Vidal <span>Associate Professor, UMayor</span></p>
 <p><b>2009</b> · Alexander Vergara <span>Postdoctoral position</span></p>
 </div>
+</section></div>
 
-### Doctoral alumni
+<div class="people-history alumni-history"><section><h2>Doctoral alumni <span>18</span></h2>
 
 <div class="alumni-list">
 <p><b>2025</b> · Jonathan Morales <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
@@ -89,8 +90,9 @@ People who have trained, worked, and grown through the laboratory led by Profess
 <p><b>2010</b> · Elena Vidal <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
 <p><b>2009</b> · Alexander Vergara <span>Universidad de Chile · Co-advisor</span></p>
 </div>
+</section></div>
 
-### Undergraduate alumni
+<div class="people-history alumni-history"><section><h2>Undergraduate alumni <span>19</span></h2>
 
 <div class="alumni-list">
 <p><b>2024</b> · Santiago Marin <span>Biochemistry</span></p>
@@ -113,3 +115,4 @@ People who have trained, worked, and grown through the laboratory led by Profess
 <p><b>2008</b> · Viviana Araus <span>Biology</span></p>
 <p><b>2007</b> · Karem Tamayo <span>Biology</span></p>
 </div>
+</section></div>
