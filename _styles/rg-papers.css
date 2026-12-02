@@ -30,6 +30,21 @@
   line-height: 1.35;
 }
 
+.rg-paper-grid-featured {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 920px;
+}
+
+.rg-paper-grid-featured .rg-paper-card p {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.rg-paper-grid-featured .rg-paper-card a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
 @media (max-width: 900px) {
   .rg-paper-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
