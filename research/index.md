@@ -110,4 +110,4 @@ PSBLito is our local literature radar. It searches recent PubMed records related
 
 The notes are evidence-limited: they summarize the abstract, identify the question and methods, and clearly mark what cannot be concluded without reading the full paper.
 
-{% include button.html link="psblito" text="Read the latest PSBLito notes" icon="fa-solid fa-satellite-dish" flip=true style="bare" %}
+{% include button.html link="/psblito" text="Read the latest PSBLito notes" icon="fa-solid fa-satellite-dish" flip=true style="bare" %}

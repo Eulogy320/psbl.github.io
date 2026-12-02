@@ -90,4 +90,4 @@ Each search keeps the PubMed identifier, title, DOI, abstract-derived note, stat
 3. Ask the local model for a structured Spanish note without allowing unsupported claims.
 4. Review the output before it is added to the public site.
 
-{% include button.html link="../" text="Back to research" icon="fa-solid fa-arrow-left" style="bare" %}
+{% include button.html link="research" text="Back to research" icon="fa-solid fa-arrow-left" style="bare" %}
