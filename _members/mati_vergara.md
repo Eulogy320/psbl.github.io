@@ -3,7 +3,7 @@ name: Matías Vergara
 image: images/members/matiV.webp
 description: Bioinformatician
 modal_description: Bioinformatician specialized in single-cell data analysis and functional genomics, with strong experience in RNA-seq, scRNA-seq, and multi-omics integration. My work focuses on extracting biologically meaningful patterns from high-dimensional data by combining statistical modeling, machine learning, and reproducible computational pipelines.
-profile_role: Civil Engineer in Bioinformatics
+profile_role: Research Assistant
 theme: bioinformatics
 status: current
 role: Research Assistant
