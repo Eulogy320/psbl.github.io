@@ -53,7 +53,8 @@
       profile.href = card.dataset.memberUrl || '#';
       gif.style.backgroundImage = card.dataset.memberGif ? "url('" + card.dataset.memberGif + "')" : '';
       gif.classList.toggle('is-visible', Boolean(card.dataset.memberGif));
-      modal.classList.toggle('member-modal-bioinfo', card.dataset.memberTheme === 'bioinformatics');
+      var bioinformaticsMember = card.dataset.memberTheme === 'bioinformatics' || card.dataset.memberName === 'Matías Vergara';
+      modal.classList.toggle('member-modal-bioinfo', bioinformaticsMember);
       modal.classList.add('is-open');
       modal.setAttribute('aria-hidden', 'false');
       document.body.classList.add('member-modal-open');
