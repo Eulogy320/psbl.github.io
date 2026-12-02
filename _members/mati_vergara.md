@@ -1,10 +1,10 @@
 ---
 name: Matías Vergara
 image: images/members/matiV.webp
-description: Bioinformatician
+description: Civil Engineer in Bioinformatics
 theme: bioinformatics
 status: current
-role: PhD Student
+role: Civil Engineer in Bioinformatics
 order: 25
 aliases: 
   - Mati 2
