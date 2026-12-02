@@ -68,6 +68,13 @@
     modal.addEventListener('click', function (event) {
       if (event.target.hasAttribute('data-member-close')) close();
     });
+    profile.addEventListener('click', function (event) {
+      if (!modal.classList.contains('member-modal-bioinfo')) return;
+      event.preventDefault();
+      var destination = profile.href;
+      modal.classList.add('member-modal-launch');
+      window.setTimeout(function () { window.location.href = destination; }, 720);
+    });
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape' && modal.classList.contains('is-open')) close();
     });
