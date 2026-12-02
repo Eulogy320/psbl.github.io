@@ -53,6 +53,9 @@
 }
 
 .alumni-list p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 9px;
   margin: 0;
   padding: 9px 0;
   border-bottom: 1px solid rgba(16, 75, 89, 0.1);
@@ -66,6 +69,10 @@
 
 .alumni-list b {
   color: var(--primary);
+}
+
+.alumni-list span {
+  color: var(--gray);
 }
 
 .alumni-list-compact {
