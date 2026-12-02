@@ -2,6 +2,7 @@
 name: Matías Vergara
 image: images/members/matiV.webp
 description: Bioinformatician
+theme: bioinformatics
 status: current
 role: PhD Student
 order: 25

@@ -45,7 +45,7 @@
       role.textContent = card.dataset.memberRole || 'Plant Systems Biology Lab';
       affiliation.textContent = card.dataset.memberAffiliation || 'Plant Systems Biology Laboratory';
       profile.href = card.dataset.memberUrl || '#';
-      modal.classList.toggle('member-modal-bioinfo', /mat[ií]as|mati/i.test(card.dataset.memberName || '') && /vergara/i.test(card.dataset.memberName || ''));
+      modal.classList.toggle('member-modal-bioinfo', card.dataset.memberTheme === 'bioinformatics');
       modal.classList.add('is-open');
       modal.setAttribute('aria-hidden', 'false');
       document.body.classList.add('member-modal-open');
