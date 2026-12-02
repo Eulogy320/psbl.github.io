@@ -79,6 +79,19 @@
   margin-bottom: 24px;
 }
 
+.alumni-history {
+  display: block;
+  margin: 24px 0 30px;
+}
+
+.alumni-history section {
+  padding: 24px;
+}
+
+.alumni-history .alumni-list {
+  margin-top: 16px;
+}
+
 @media (max-width: 700px) {
   .people-history {
     grid-template-columns: 1fr;
