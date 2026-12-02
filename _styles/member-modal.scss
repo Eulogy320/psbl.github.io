@@ -92,6 +92,8 @@ body.member-modal-open { overflow: hidden; }
 .member-modal-copy h2 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.4rem); }
 .member-modal-role { margin: 0; font-weight: 700; }
 .member-modal-affiliation { margin-top: 6px; color: var(--gray); }
+.member-modal-summary { max-width: 360px; margin: 14px 0 0; color: var(--gray); font-size: .93rem; line-height: 1.55; }
+.member-modal-bioinfo .member-modal-summary { color: rgba(232, 255, 248, .78); }
 .member-modal-profile { display: inline-flex; gap: 8px; margin-top: 18px; font-weight: 700; }
 
 .member-modal-code { display: none; }
