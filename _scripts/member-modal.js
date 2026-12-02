@@ -10,6 +10,7 @@
       '<div class="member-modal-backdrop" data-member-close></div>' +
       '<section class="member-modal-card" role="dialog" aria-modal="true" aria-labelledby="member-modal-name">' +
         '<button class="member-modal-close" type="button" data-member-close aria-label="Close profile">×</button>' +
+          '<div class="member-modal-gif" aria-hidden="true"></div>' +
         '<div class="member-modal-orbit" aria-hidden="true"><span></span><span></span><span></span></div>' +
         '<div class="member-modal-code" aria-hidden="true"><code>ATG CGT AAG TGG</code><code>python · networks.py</code><code>GATTACA · 010101</code></div>' +
         '<img class="member-modal-image" alt="" />' +
@@ -29,6 +30,7 @@
     var role = modal.querySelector('.member-modal-role');
     var affiliation = modal.querySelector('.member-modal-affiliation');
     var profile = modal.querySelector('.member-modal-profile');
+    var gif = modal.querySelector('.member-modal-gif');
 
     function close() {
       modal.classList.remove('is-open');
@@ -45,6 +47,8 @@
       role.textContent = card.dataset.memberRole || 'Plant Systems Biology Lab';
       affiliation.textContent = card.dataset.memberAffiliation || 'Plant Systems Biology Laboratory';
       profile.href = card.dataset.memberUrl || '#';
+      gif.style.backgroundImage = card.dataset.memberGif ? "url('" + card.dataset.memberGif + "')" : '';
+      gif.classList.toggle('is-visible', Boolean(card.dataset.memberGif));
       modal.classList.toggle('member-modal-bioinfo', card.dataset.memberTheme === 'bioinformatics');
       modal.classList.add('is-open');
       modal.setAttribute('aria-hidden', 'false');

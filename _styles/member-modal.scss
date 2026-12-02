@@ -55,6 +55,19 @@ body.member-modal-open { overflow: hidden; }
   cursor: pointer;
 }
 
+.member-modal-gif {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-position: center;
+  background-size: cover;
+  opacity: 0;
+  mix-blend-mode: screen;
+  pointer-events: none;
+  transition: opacity .3s ease;
+}
+.member-modal-gif.is-visible { opacity: .22; }
+
 .member-modal-image {
   position: relative;
   z-index: 1;
