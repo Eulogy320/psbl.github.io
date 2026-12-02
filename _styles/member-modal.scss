@@ -101,14 +101,19 @@ body.member-modal-open { overflow: hidden; }
 .member-modal-profile { display: inline-flex; gap: 8px; margin-top: 18px; font-weight: 700; }
 
 .member-modal-code { display: none; }
-.member-modal-bioinfo .member-modal-card { background-image: url("../images/matias-bioinformatics-emblem.png"), radial-gradient(circle at 12% 15%, rgba(43, 211, 161, .18), transparent 32%), linear-gradient(135deg, #071b26, #102f3b); background-position: 112% 50%, center, center; background-repeat: no-repeat; background-size: 430px auto, auto, auto; color: #e8fff8; }
+.member-modal-bioinfo .member-modal-card { background-image: linear-gradient(rgba(3, 12, 20, .48), rgba(3, 12, 20, .58)), url("../images/matias-bioinformatics-emblem.png"), radial-gradient(circle at 12% 15%, rgba(43, 211, 161, .12), transparent 32%), linear-gradient(135deg, #050d14, #0a202b); background-position: center, 112% 50%, center, center; background-repeat: no-repeat; background-size: auto, 430px auto, auto, auto; color: #e8fff8; }
 .member-modal-bioinfo .member-modal-card::before,
 .member-modal-bioinfo .member-modal-card::after { content: ''; position: absolute; width: 130px; height: 230px; border: 2px solid rgba(67, 231, 182, .7); border-left-color: transparent; border-right-color: transparent; border-radius: 50%; opacity: .45; pointer-events: none; }
 .member-modal-bioinfo .member-modal-card::before { right: -28px; top: -35px; transform: rotate(35deg); }
 .member-modal-bioinfo .member-modal-card::after { right: 34px; bottom: -90px; transform: rotate(35deg); }
 .member-modal-bioinfo .member-modal-orbit { border-color: #45e6b5; }
 .member-modal-bioinfo .member-modal-orbit span { background: #45e6b5; border-color: #45e6b5; }
-.member-modal-bioinfo .member-modal-kicker { color: #45e6b5; }
+.member-modal-bioinfo .member-modal-kicker { color: #45e6b5; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.member-modal-bioinfo .member-modal-copy h2 { color: #f4fbff; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: -.04em; text-shadow: 0 0 18px rgba(69, 230, 181, .22); }
+.member-modal-bioinfo .member-modal-role { color: #b8ff62; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.member-modal-bioinfo .member-modal-summary { color: #c9d7df; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .82rem; }
+.member-modal-bioinfo .member-modal-summary::before { content: '> '; color: #ffd866; }
+.member-modal-bioinfo .member-modal-profile { color: #61dafb; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 .member-modal-bioinfo .member-modal-code { position: absolute; right: 18px; bottom: 18px; z-index: 0; display: grid; gap: 7px; opacity: .55; transform: rotate(-8deg); }
 .member-modal-bioinfo .member-modal-code code { color: #75f5c6; font: 600 .68rem/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; animation: code-flicker 3s ease-in-out infinite alternate; }
 .member-modal-bioinfo .member-modal-code code:nth-child(2) { animation-delay: .8s; }
