@@ -3257,3 +3257,80 @@
   type: book
   plugin: sources.py
   file: sources.yaml
+- id: doi:10.1016/j.soilbio.2024.109662
+  title: "Dussarrat T, Latorre C, Barros Santos MC, Aguado-Norese C, Prigent S, Díaz FP, Rolin D, González M, Müller C, Gutiérrez RA, Pétriacq P. Rhizochemistry and soil bacterial community are tailored to natural stress gradients. Soil Biology and Biochemistry. 2025;202:109662. doi: 10.1016/j.soilbio.2024.109662."
+  authors:
+  - Thomas Dussarrat
+  - Claudio Latorre
+  - Millena C. Barros Santos
+  - Constanza Aguado-Norese
+  - Sylvain Prigent
+  - Francisca P. Díaz
+  - Dominique Rolin
+  - Mauricio González
+  - Caroline Müller
+  - Rodrigo A. Gutiérrez
+  - Pierre Pétriacq
+  publisher: Scientific publication
+  date: '2025-03-01'
+  date_precision: month
+  date_source: Drive PDF archive and Crossref
+  link: https://doi.org/10.1016/j.soilbio.2024.109662
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1038/s41431-019-0501-7
+  title: "Pérez-Palma E, Bustos BI, Lal D, Buch S, Azócar L, Toliat MR, Lieb W, Franke A, Hinz S, Burmeister G, von Shönfels W, Schafmayer C, Ahnert P, Völzke H, Völker U, Homuth G, Lerch MM, Puschel K, Gutiérrez RA, Hampe J, Nürnberg P, Miquel JF, De Ferrari GV. Copy number variants in lipid metabolism genes are associated with gallstones disease in men. European Journal of Human Genetics. 2019;28(2):264-273. doi: 10.1038/s41431-019-0501-7."
+  authors:
+  - Eduardo Pérez-Palma
+  - Bernabé I. Bustos
+  - Dennis Lal
+  - Stephan Buch
+  - Lorena Azócar
+  - Mohammad Reza Toliat
+  - Wolfgang Lieb
+  - Andre Franke
+  - Sebastian Hinz
+  - Greta Burmeister
+  - Witigo von Shönfels
+  - Clemens Schafmayer
+  - Peter Ahnert
+  - Henry Völzke
+  - Uwe Völker
+  - Georg Homuth
+  - Markus M. Lerch
+  - Klaus Puschel
+  - Rodrigo A. Gutiérrez
+  - Jochen Hampe
+  - Peter Nürnberg
+  - Juan Francisco Miquel
+  - Giancarlo V. De Ferrari
+  publisher: Scientific publication
+  date: '2019-09-04'
+  date_precision: day
+  date_source: Drive PDF archive and Crossref
+  link: https://doi.org/10.1038/s41431-019-0501-7
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1530/rep-20-0190
+  title: "Zúñiga LM, Andrade JC, Fábrega-Guerén F, Orihuela PA, Velásquez EV, Vidal EA, Gutiérrez RA, Morales P, Gómez-Silva B, Croxatto HB. Mating induces early transcriptional response in the rat endosalpinx: the role of TNF and RA. Reproduction. 2021;161(1):43-59. doi: 10.1530/REP-20-0190."
+  authors:
+  - Lidia M. Zúñiga
+  - Juan-Carlos Andrade
+  - Francisca Fábrega-Guerén
+  - Pedro A. Orihuela
+  - Ethel V. Velásquez
+  - Elena A. Vidal
+  - Rodrigo A. Gutiérrez
+  - Patricio Morales
+  - Benito Gómez-Silva
+  - Horacio B. Croxatto
+  publisher: Scientific publication
+  date: '2021-01-01'
+  date_precision: year
+  date_source: Drive PDF archive and Crossref
+  link: https://doi.org/10.1530/REP-20-0190
+  type: paper
+  plugin: sources.py
+  file: sources.yaml
