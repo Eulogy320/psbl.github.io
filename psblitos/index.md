@@ -22,7 +22,7 @@ People who have trained, worked, and grown through the laboratory led by Profess
   </section>
   <section>
     <h2>Doctoral students <span>5</span></h2>
-    <ul><li>Laura Delgado <small>Molecular Genetics and Microbiology</small></li><li>Liliana Lamig <small>Molecular Genetics and Microbiology</small></li><li>Valentina Núñez <small>Molecular Genetics and Microbiology</small></li><li>Jorge del Rosario <small>Molecular Genetics and Microbiology</small></li><li>Barbara Oehninger <small>Plant Biotechnology</small></li></ul>
+    <ul><li>Laura Delgado <small>Molecular Genetics and Microbiology program</small></li><li>Liliana Lamig <small>Molecular Genetics and Microbiology program</small></li><li>Valentina Núñez <small>Molecular Genetics and Microbiology program</small></li><li>Jorge del Rosario <small>Molecular Genetics and Microbiology program</small></li><li>Barbara Oehninger <small>Plant Biotechnology program</small></li></ul>
   </section>
   <section>
     <h2>Lab manager <span>1</span></h2>
@@ -43,46 +43,73 @@ People who have trained, worked, and grown through the laboratory led by Profess
 ### Postdoctoral fellows and researchers
 
 <div class="alumni-list">
-<p><b>2024</b> Viviana Araus — Researcher, Centro de Energía UChile–Fraunhofer</p>
-<p><b>2023</b> Tomás Moyano — Postdoctoral position, UNAB</p>
-<p><b>2022</b> Grace Armijo — Researcher, CGNA</p>
-<p><b>2022</b> Francisca Díaz — Professor, PUCV</p>
-<p><b>2021</b> Sebastián Moreno — Research associate, Cambridge University</p>
-<p><b>2021</b> Alejandro Fonseca — Postdoctoral position, Swedish University of Agricultural Sciences</p>
-<p><b>2019</b> Soledad Undurraga — Professor, Universidad Mayor</p>
-<p><b>2017</b> Viviana Araus — Postdoctoral position, NYU</p>
-<p><b>2017</b> José Miguel Alvarez — Postdoctoral position, NYU</p>
-<p><b>2017</b> Orlando Contreras-Lopez</p>
-<p><b>2016</b> Susana Cabellos — Executive Director, Millennium Institute iBio</p>
-<p><b>2016</b> Tomás Puelma — Software Engineer, BEE</p>
-<p><b>2016</b> Ricardo Nilo — Researcher, UNAB</p>
-<p><b>2015</b> José O’Brien — Assistant Professor, Pontificia Universidad Católica de Chile</p>
-<p><b>2015</b> Fernan Federici — Assistant Professor, Pontificia Universidad Católica de Chile</p>
-<p><b>2015</b> Javier Canales — Assistant Professor, Universidad Austral de Chile</p>
-<p><b>2015</b> Eleodoro Riveras — Postdoctoral position</p>
-<p><b>2013</b> Tatiana Kraiser — Illumina FAS</p>
-<p><b>2013</b> Diana Gras — Investigadora CONICET, CCTA, Rosario, Argentina</p>
-<p><b>2012</b> Pamela Naulin — Postdoctoral position</p>
-<p><b>2010</b> Elena Vidal — Associate Professor, UMayor</p>
-<p><b>2009</b> Alexander Vergara — Postdoctoral position</p>
+<p><b>2024</b> · Viviana Araus <span>Researcher, Centro de Energía UChile–Fraunhofer</span></p>
+<p><b>2023</b> · Tomás Moyano <span>Postdoctoral position, UNAB</span></p>
+<p><b>2022</b> · Grace Armijo <span>Researcher, CGNA</span></p>
+<p><b>2022</b> · Francisca Díaz <span>Professor, PUCV</span></p>
+<p><b>2021</b> · Sebastián Moreno <span>Research associate, Cambridge University</span></p>
+<p><b>2021</b> · Alejandro Fonseca <span>Postdoctoral position, Swedish University of Agricultural Sciences</span></p>
+<p><b>2019</b> · Soledad Undurraga <span>Professor, Universidad Mayor</span></p>
+<p><b>2017</b> · Viviana Araus <span>Postdoctoral position, NYU</span></p>
+<p><b>2017</b> · José Miguel Alvarez <span>Postdoctoral position, NYU</span></p>
+<p><b>2017</b> · Orlando Contreras-Lopez</p>
+<p><b>2016</b> · Susana Cabellos <span>Executive Director, Millennium Institute iBio</span></p>
+<p><b>2016</b> · Tomás Puelma <span>Software Engineer, BEE</span></p>
+<p><b>2016</b> · Ricardo Nilo <span>Researcher, UNAB</span></p>
+<p><b>2015</b> · José O’Brien <span>Assistant Professor, Pontificia Universidad Católica de Chile</span></p>
+<p><b>2015</b> · Fernan Federici <span>Assistant Professor, Pontificia Universidad Católica de Chile</span></p>
+<p><b>2015</b> · Javier Canales <span>Assistant Professor, Universidad Austral de Chile</span></p>
+<p><b>2015</b> · Eleodoro Riveras <span>Postdoctoral position</span></p>
+<p><b>2013</b> · Tatiana Kraiser <span>Illumina FAS</span></p>
+<p><b>2013</b> · Diana Gras <span>Investigadora CONICET, CCTA, Rosario, Argentina</span></p>
+<p><b>2012</b> · Pamela Naulin <span>Postdoctoral position</span></p>
+<p><b>2010</b> · Elena Vidal <span>Associate Professor, UMayor</span></p>
+<p><b>2009</b> · Alexander Vergara <span>Postdoctoral position</span></p>
 </div>
 
 ### Doctoral alumni
 
-<div class="alumni-list alumni-list-compact">
-<p><b>2025</b> Jonathan Morales · <b>2024</b> Isabel Pochet · <b>2023</b> Susan Hitschfeld · Valentina Zapata</p>
-<p><b>2021</b> Catalina Ibarra · Alejandro Fonseca · <b>2020</b> Sebastián Moreno · Isabel Fredes</p>
-<p><b>2018</b> Tomás Moyano · <b>2017</b> Tomás Puelma · <b>2016</b> Orlando Contreras-Lopez</p>
-<p><b>2015</b> Erika Viviana Araus · <b>2014</b> Eleodoro Riveras · <b>2013</b> Tatiana Kraiser</p>
-<p><b>2013</b> José Miguel Alvarez · <b>2012</b> Pamela Naulin · <b>2010</b> Elena Vidal · <b>2009</b> Alexander Vergara</p>
+<div class="alumni-list">
+<p><b>2025</b> · Jonathan Morales <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2024</b> · Isabel Pochet <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2023</b> · Susan Hitschfeld <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2023</b> · Valentina Zapata <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2021</b> · Catalina Ibarra <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2021</b> · Alejandro Fonseca <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2020</b> · Sebastián Moreno <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2020</b> · Isabel Fredes <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2018</b> · Tomás Moyano <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2017</b> · Tomás Puelma <span>Pontificia Universidad Católica de Chile · Co-advisor</span></p>
+<p><b>2016</b> · Orlando Contreras-Lopez <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2015</b> · Erika Viviana Araus <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2014</b> · Eleodoro Riveras <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2013</b> · Tatiana Kraiser <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2013</b> · José Miguel Alvarez <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2012</b> · Pamela Naulin <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2010</b> · Elena Vidal <span>Pontificia Universidad Católica de Chile · Advisor</span></p>
+<p><b>2009</b> · Alexander Vergara <span>Universidad de Chile · Co-advisor</span></p>
 </div>
 
 ### Undergraduate alumni
 
-<div class="alumni-list alumni-list-compact">
-<p><b>2024</b> Santiago Marin · <b>2023</b> Alvaro Pino · <b>2021</b> Paula Gacitúa</p>
-<p><b>2018</b> Valentina Zapata · María Paz Medina · <b>2017</b> Gabriela Carrasco</p>
-<p><b>2014</b> Juan Simón Alamos · <b>2013</b> Mabel Vidal · Bernardo Pollack</p>
-<p><b>2012</b> Tomás Moyano · <b>2010</b> Eleodoro Riveras · Javiera de la Cruz</p>
-<p><b>2009</b> Pamela Naulin · <b>2008</b> Claudia Valdés · Patricio Del Sol · Beatriz Hamilton · Manuela Garretón · Viviana Araus · <b>2007</b> Karem Tamayo</p>
+<div class="alumni-list">
+<p><b>2024</b> · Santiago Marin <span>Biochemistry</span></p>
+<p><b>2023</b> · Alvaro Pino <span>Biochemistry</span></p>
+<p><b>2021</b> · Paula Gacitúa <span>Biochemistry</span></p>
+<p><b>2018</b> · Valentina Zapata <span>Biochemistry</span></p>
+<p><b>2018</b> · María Paz Medina <span>Biochemistry</span></p>
+<p><b>2017</b> · Gabriela Carrasco <span>Biochemistry</span></p>
+<p><b>2014</b> · Juan Simón Alamos <span>Agronomy</span></p>
+<p><b>2013</b> · Mabel Vidal <span>Bioinformatics Engineering</span></p>
+<p><b>2013</b> · Bernardo Pollack <span>Biochemistry</span></p>
+<p><b>2012</b> · Tomás Moyano <span>Biochemistry</span></p>
+<p><b>2010</b> · Eleodoro Riveras <span>Biochemistry</span></p>
+<p><b>2009</b> · Javiera de la Cruz <span>Biology</span></p>
+<p><b>2009</b> · Pamela Naulin <span>Biochemistry</span></p>
+<p><b>2008</b> · Claudia Valdés <span>Industrial Engineering</span></p>
+<p><b>2008</b> · Patricio Del Sol <span>Civil Engineering, Computer Sciences</span></p>
+<p><b>2008</b> · Beatriz Hamilton <span>Design</span></p>
+<p><b>2008</b> · Manuela Garretón <span>Design · Best thesis award</span></p>
+<p><b>2008</b> · Viviana Araus <span>Biology</span></p>
+<p><b>2007</b> · Karem Tamayo <span>Biology</span></p>
 </div>
