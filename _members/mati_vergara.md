@@ -5,7 +5,7 @@ description: Bioinformatician
 profile_role: Civil Engineer in Bioinformatics
 theme: bioinformatics
 status: current
-role: PhD Student
+role: Research Assistant
 order: 25
 aliases: 
   - Mati 2
