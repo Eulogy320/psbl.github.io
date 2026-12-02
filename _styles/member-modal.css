@@ -72,7 +72,7 @@ body.member-modal-open {
 }
 
 .member-modal-gif.is-visible {
-  opacity: 0.42;
+  opacity: 0.18;
 }
 
 .member-modal-image {
@@ -159,6 +159,24 @@ body.member-modal-open {
 
 .member-modal-bioinfo .member-modal-summary {
   color: rgba(232, 255, 248, 0.78);
+}
+
+.member-modal-bioinfo .member-modal-role {
+  color: #ffffff;
+}
+
+.member-modal-bioinfo .member-modal-affiliation {
+  color: rgba(232, 255, 248, 0.82);
+}
+
+.member-modal-bioinfo .member-modal-profile {
+  color: #a7f7da;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.45);
+}
+
+.member-modal-bioinfo .member-modal-close {
+  color: #ffffff;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.65);
 }
 
 .member-modal-profile {
