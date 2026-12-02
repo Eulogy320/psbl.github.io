@@ -2,7 +2,7 @@
 title: Lab Members
 
 nav:
-  order: 4
+  order: 3
   tooltip: About our team
 ---
 

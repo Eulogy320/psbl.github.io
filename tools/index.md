@@ -1,7 +1,7 @@
 ---
 title: Tools
 nav:
-  order: 6
+  order: 5
   tooltip: Computational tools and protocols
 ---
 

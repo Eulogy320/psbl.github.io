@@ -1,7 +1,7 @@
 ---
 title: Lab Only
 nav:
-  order: 8
+  order: 7
   tooltip: Private laboratory resources
 ---
 
