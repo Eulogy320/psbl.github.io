@@ -11,6 +11,7 @@
       '<section class="member-modal-card" role="dialog" aria-modal="true" aria-labelledby="member-modal-name">' +
         '<button class="member-modal-close" type="button" data-member-close aria-label="Close profile">×</button>' +
           '<div class="member-modal-gif" aria-hidden="true"></div>' +
+        '<img class="member-modal-phanpy" alt="" aria-hidden="true" />' +
         '<div class="member-modal-orbit" aria-hidden="true"><span></span><span></span><span></span></div>' +
         '<div class="member-modal-code" aria-hidden="true"><code>ATG CGT AAG TGG</code><code>python · networks.py</code><code>GATTACA · 010101</code></div>' +
         '<img class="member-modal-image" alt="" />' +
@@ -33,6 +34,7 @@
     var summary = modal.querySelector('.member-modal-summary');
     var profile = modal.querySelector('.member-modal-profile');
     var gif = modal.querySelector('.member-modal-gif');
+    var phanpy = modal.querySelector('.member-modal-phanpy');
 
     function close() {
       modal.classList.remove('is-open');
@@ -56,6 +58,9 @@
       gif.style.backgroundImage = memberGif ? "url('" + memberGif + "')" : '';
       gif.classList.toggle('is-visible', Boolean(memberGif));
       modal.classList.toggle('member-modal-has-gif', Boolean(memberGif));
+      var isMatiasVergara = card.dataset.memberName === 'Matías Vergara';
+      phanpy.src = isMatiasVergara ? '/psbl.github.io/images/phanpy.gif' : '';
+      phanpy.classList.toggle('is-visible', isMatiasVergara);
       var bioinformaticsMember = card.dataset.memberTheme === 'bioinformatics' || card.dataset.memberName === 'Matías Vergara';
       modal.classList.toggle('member-modal-bioinfo', bioinformaticsMember);
       modal.classList.add('is-open');

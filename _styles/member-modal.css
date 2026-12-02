@@ -196,11 +196,27 @@ body.member-modal-open {
 }
 
 .member-modal-bioinfo .member-modal-card {
-  background-image: linear-gradient(rgba(1, 7, 12, 0.99), rgba(1, 7, 12, 0.99)), url("../images/matias-bioinformatics-emblem.png"), radial-gradient(circle at 12% 15%, rgba(43, 211, 161, 0.03), transparent 32%), linear-gradient(135deg, #02070b, #071720);
+  background-image: linear-gradient(rgba(1, 7, 12, 0.7), rgba(1, 7, 12, 0.7)), url("../images/matias-bioinformatics-emblem.png"), radial-gradient(circle at 12% 15%, rgba(43, 211, 161, 0.07), transparent 32%), linear-gradient(135deg, #02070b, #071720);
   background-position: center, 112% 50%, center, center;
   background-repeat: no-repeat;
   background-size: auto, 430px auto, auto, auto;
   color: #e8fff8;
+}
+
+.member-modal-phanpy {
+  position: absolute;
+  right: 24px;
+  bottom: 22px;
+  z-index: 3;
+  display: none;
+  width: 92px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.45));
+  pointer-events: none;
+}
+
+.member-modal-phanpy.is-visible {
+  display: block;
 }
 
 .member-modal-bioinfo .member-modal-card::before,
