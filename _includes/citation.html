@@ -8,6 +8,8 @@
   {% assign citation = include %}
 {% endif %}
 
+{% assign preview_image = citation.image | default: site.data.citation_previews[citation.id] %}
+
 <div class="citation-container">
   <div class="citation">
     {% if include.style == "rich" %}
@@ -19,7 +21,7 @@
         aria-label="{{ citation.title | default: "citation link" | regex_strip }}"
       >
         <img
-          src="{{ citation.image | relative_url | uri_escape }}"
+          src="{{ preview_image | relative_url | uri_escape }}"
           alt="{{ citation.title | default: "citation image" | regex_strip }}"
           loading="lazy"
           {% include fallback.html %}

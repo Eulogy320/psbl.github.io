@@ -42,19 +42,6 @@ This archive is based primarily on Rodrigo Gutiérrez's CV (CV RG). Historical V
   </article>
 </div>
 
-## RG PDF archive · first-page previews
-
-The previews below were generated from the PDF collection supplied by the laboratory.
-
-<div class="rg-paper-grid">
-{% for paper in site.data.rg_papers %}
-  <article class="rg-paper-card">
-    <img src="{{ paper.image | relative_url }}" alt="First page preview: {{ paper.file }}" loading="lazy">
-    <p>{{ paper.file }}</p>
-  </article>
-{% endfor %}
-</div>
-
 ## All publications
 
 {% include search-box.html %}
