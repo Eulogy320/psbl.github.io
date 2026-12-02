@@ -145,7 +145,10 @@ body.member-modal-open {
 }
 
 .member-modal-bioinfo .member-modal-card {
-  background: radial-gradient(circle at 12% 15%, rgba(43, 211, 161, 0.18), transparent 32%), linear-gradient(135deg, #071b26, #102f3b);
+  background-image: url("../images/matias-bioinformatics-emblem.png"), radial-gradient(circle at 12% 15%, rgba(43, 211, 161, 0.18), transparent 32%), linear-gradient(135deg, #071b26, #102f3b);
+  background-position: 112% 50%, center, center;
+  background-repeat: no-repeat;
+  background-size: 430px auto, auto, auto;
   color: #e8fff8;
 }
 
@@ -219,6 +222,18 @@ body.member-modal-open {
   z-index: 2;
 }
 
+.member-modal-launch .member-modal-code code {
+  animation: code-fall 0.72s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.member-modal-launch .member-modal-code code:nth-child(2) {
+  animation-delay: 0.08s;
+}
+
+.member-modal-launch .member-modal-code code:nth-child(3) {
+  animation-delay: 0.16s;
+}
+
 @keyframes code-flicker {
   from {
     opacity: 0.35;
@@ -227,6 +242,12 @@ body.member-modal-open {
   to {
     opacity: 1;
     transform: translateX(-8px);
+  }
+}
+@keyframes code-fall {
+  to {
+    opacity: 0;
+    transform: translate3d(0, 90px, 0) rotate(8deg);
   }
 }
 @keyframes member-orbit {
