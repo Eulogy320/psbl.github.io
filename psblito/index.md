@@ -11,9 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-02 · **Archive:** 8 papers · **Analyzed:** 8 · **Pending:** 0
+**Last updated:** 2026-12-02 · **Archive:** 9 papers · **Analyzed:** 9 · **Pending:** 0
 
 ## Papers from the latest search
+
+### [The polyglutamine repeat length in PIF7 provides a thermosensory output in Arabidopsis.](papers/the-polyglutamine-repeat-length-in-pif7-provides-a-thermosensory-output-in-arabidopsis)
+
+**Analyzed** · Developmental cell (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43118918/)
 
 ### [Iron-Sulfur Nanonutrition by FeS2 Nanoparticles Alleviates Iron Deficiency in Plants.](papers/iron-sulfur-nanonutrition-by-fes2-nanoparticles-alleviates-iron-deficiency-in-plants)
 
@@ -43,12 +47,10 @@ PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed fo
 
 **Analyzed** · iScience (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43105704/)
 
-### [Nitro-fatty acids and protein nitroalkylation in roots across Arabidopsis plant development.](papers/nitro-fatty-acids-and-protein-nitroalkylation-in-roots-across-arabidopsis-plant-developmen)
-
-**Analyzed** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43101200/)
-
 ## Complete archive
 
 Every analyzed paper remains available on its own page.
+
+- [Nitro-fatty acids and protein nitroalkylation in roots across Arabidopsis plant development.](papers/nitro-fatty-acids-and-protein-nitroalkylation-in-roots-across-arabidopsis-plant-developmen)
 
 {% include button.html link="research" text="Back to research" icon="fa-solid fa-arrow-left" style="bare" %}
