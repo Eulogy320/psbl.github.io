@@ -48,8 +48,8 @@
       name.textContent = card.dataset.memberName || 'PSBL member';
       role.textContent = card.dataset.memberRole || 'Plant Systems Biology Lab';
       affiliation.textContent = card.dataset.memberAffiliation || 'Plant Systems Biology Laboratory';
-      summary.textContent = card.dataset.memberDescription || '';
-      summary.hidden = !card.dataset.memberDescription;
+      summary.textContent = card.dataset.memberModalDescription || card.dataset.memberDescription || '';
+      summary.hidden = !(card.dataset.memberModalDescription || card.dataset.memberDescription);
       profile.href = card.dataset.memberUrl || '#';
       gif.style.backgroundImage = card.dataset.memberGif ? "url('" + card.dataset.memberGif + "')" : '';
       gif.classList.toggle('is-visible', Boolean(card.dataset.memberGif));
