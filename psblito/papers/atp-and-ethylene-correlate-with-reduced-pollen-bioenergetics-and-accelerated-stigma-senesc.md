@@ -13,17 +13,24 @@ psblito_date: "2026-12-02"
 *iScience* · 2026  
 DOI: 10.1016/j.isci.2026.118275 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43105704/)
 
-**Pregunta científica:**  
-¿Cómo influye la deficiencia de fósforo en la bioenergética del polen y en el envejecimiento acelerado de la estigma, y qué papel juega el etileno en estos procesos?
+**Scientific question:**  
+How does phosphorus starvation affect pollen bioenergetics and stigma senescence, and what role does ethylene signaling play in these processes?
 
-**Resumen:**  
-La deficiencia de fósforo está asociada a una disminución del ATP en las flores, un aumento en los niveles de etileno y una reducción en el número de cristae mitocondriales del polen. Esto se correlaciona con una disminución en el número de células papilares vivas en la estigma y en la tasa de llegada de los tubos de polen, lo que finalmente conduce a una reducción en el número de semillas por poda y en la producción de granos. Los resultados sugieren que la deficiencia de fósforo altera la bioenergética del polen y acelera el envejecimiento del estigma mediante un aumento en la señalización del etileno.
+**Summary:**  
+Phosphorus starvation in Arabidopsis leads to reduced ATP levels in flowers, increased ethylene accumulation, and structural damage to pollen mitochondria, including fewer cristae. This is associated with a decline in live stigmatic papilla cells, slower pollen tube growth, and reduced seed set. The study links ATP depletion and ethylene signaling to impaired pollen tube arrival and accelerated stigma senescence, ultimately resulting in lower seed yield.
 
-**Metodología:**  
-Se estudiaron las células de la superficie del polen, los tubos de polen y las mitocondrias internas en plantas de *Arabidopsis thaliana* (tipo wild-type) y mutantes de etileno, bajo condiciones de deficiencia de fósforo. Se midieron niveles de ATP en flores, concentraciones de etileno, número de cristae mitocondriales en el polen, y el número de células papilares vivas en la estigma. Se analizó también la tasa de llegada de los tubos de polen y el número de semillas por poda como indicadores de la productividad reproductiva.
+**Methodology:**  
+Wild-type Arabidopsis plants and ethylene signaling mutants were grown under phosphorus-starvation conditions. Researchers examined pollen surface morphology, pollen tube growth dynamics, mitochondrial structure (via cryo-electron microscopy), and stigmatic papilla cell viability using histological and microscopic techniques. ATP levels in floral tissues were measured biochemically, and ethylene concentrations were quantified in floral tissues. Seed yield and pod fertility were assessed to correlate with observed physiological changes.
 
-**Hallazgos clave:**  
-- La deficiencia de fósforo reduce significativamente el contenido de ATP en las flores.  
-- Se observa un aumento en la concentración de etileno en flores bajo condiciones de deficiencia de fósforo.  
-- El número de cristae mitocondriales en el polen disminuye, indicando una disminución de la bioenergética del polen.  
-- Hay una reducción en el número de células pap
+**Key findings:**  
+- Phosphorus starvation significantly reduces ATP levels in floral tissues, impairing pollen bioenergetics.  
+- Ethylene levels increase in flowers under P-deficiency, suggesting a role in signaling senescence.  
+- Pollen mitochondria exhibit reduced cristae density, indicating compromised energy production.  
+- The number of live stigmatic papilla cells decreases, correlating with accelerated stigma senescence.  
+- Pollen tube arrival rates are slowed, and seed per pod counts drop, directly linking to yield loss.
+
+**Why it matters for PSBL:**  
+This study provides a mechanistic link between phosphorus deficiency, energy metabolism, and ethylene signaling in reproductive development—key insights for understanding crop reproductive failure under nutrient stress. Such knowledge can inform breeding strategies or agronomic practices that enhance pollen viability and stigma longevity under low-phosphorus conditions, improving crop resilience and yield stability.
+
+**Caveats:**  
+The study is limited to Arabidopsis, a model plant, and may not fully translate to crop species with different reproductive biology. The causal relationship between ATP depletion and ethylene accumulation remains partially inferred and not fully proven through direct experimental manipulation. No data on the interaction between ethylene and ATP metabolism in pollen or stigma cells are provided.

@@ -9,46 +9,46 @@ nav:
 
 ## Local literature radar for plant systems biology
 
-PSBLito busca papers recientes en PubMed sobre *Arabidopsis*, nitrato, nitrógeno, señalización, nutrientes y crecimiento vegetal. Cada paper queda publicado como una página independiente con su análisis completo.
+PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Última actualización:** 2026-12-02 · **Archivo:** 8 papers · **Analizados:** 8 · **Pendientes:** 0
+**Last updated:** 2026-12-02 · **Archive:** 8 papers · **Analyzed:** 8 · **Pending:** 0
 
-## Papers de la última búsqueda
+## Papers from the latest search
 
 ### [Iron-Sulfur Nanonutrition by FeS2 Nanoparticles Alleviates Iron Deficiency in Plants.](papers/iron-sulfur-nanonutrition-by-fes2-nanoparticles-alleviates-iron-deficiency-in-plants)
 
-**Analizado** · ACS nano (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43117266/)
+**Analyzed** · ACS nano (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43117266/)
 
 ### [Genome-wide identification of BAM gene family in soybean and functional analysis of GmBAM3 under low-temperature stress.](papers/genome-wide-identification-of-bam-gene-family-in-soybean-and-functional-analysis-of-gmbam3)
 
-**Analizado** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43115526/)
+**Analyzed** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43115526/)
 
 ### [An auxin receptor CmaTIR1/AFB5 underlying a major fruit number QTL interacts with CmaNPF3.1 in Cucurbita maxima.](papers/an-auxin-receptor-cmatir1-afb5-underlying-a-major-fruit-number-qtl-interacts-with-cmanpf3-)
 
-**Analizado** · Molecular horticulture (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43114642/)
+**Analyzed** · Molecular horticulture (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43114642/)
 
 ### [Mechanistic insights into auxin and nitrogen acquisition in Arabidopsis, rice and soybean for sustainable agriculture.](papers/mechanistic-insights-into-auxin-and-nitrogen-acquisition-in-arabidopsis-rice-and-soybean-f)
 
-**Analizado** · Journal of genetics and genomics = Yi chuan xue bao (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43110414/)
+**Analyzed** · Journal of genetics and genomics = Yi chuan xue bao (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43110414/)
 
 ### [Phosphorylation of HSFA6b by SnRK2.2 and SnRK2.3 promotes ABA-mediated drought tolerance in Arabidopsis.](papers/phosphorylation-of-hsfa6b-by-snrk2-2-and-snrk2-3-promotes-aba-mediated-drought-tolerance-i)
 
-**Analizado** · The New phytologist (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43108417/)
+**Analyzed** · The New phytologist (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43108417/)
 
 ### [Transcriptome data of alkaline bicarbonate stress-treated Arabidopsis showing altered expression of nitrate, phosphate and sulphate transporter genes.](papers/transcriptome-data-of-alkaline-bicarbonate-stress-treated-arabidopsis-showing-altered-expr)
 
-**Analizado** · Data in brief (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43105740/)
+**Analyzed** · Data in brief (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43105740/)
 
 ### [ATP and ethylene correlate with reduced pollen bioenergetics and accelerated stigma senescence under phosphorus starvation.](papers/atp-and-ethylene-correlate-with-reduced-pollen-bioenergetics-and-accelerated-stigma-senesc)
 
-**Analizado** · iScience (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43105704/)
+**Analyzed** · iScience (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43105704/)
 
 ### [Nitro-fatty acids and protein nitroalkylation in roots across Arabidopsis plant development.](papers/nitro-fatty-acids-and-protein-nitroalkylation-in-roots-across-arabidopsis-plant-developmen)
 
-**Analizado** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43101200/)
+**Analyzed** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43101200/)
 
-## Archivo completo
+## Complete archive
 
-Cada paper analizado permanece disponible en su propia página.
+Every analyzed paper remains available on its own page.
 
 {% include button.html link="research" text="Back to research" icon="fa-solid fa-arrow-left" style="bare" %}

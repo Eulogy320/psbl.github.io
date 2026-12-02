@@ -13,11 +13,17 @@ psblito_date: "2026-12-02"
 *Molecular horticulture* · 2026  
 DOI: 10.1186/s43897-026-00282-3 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43114642/)
 
-**Pregunta científica:**  
-¿Cómo se regula el número de frutos (FN) en el cultivo de *Cucurbita maxima*, y qué papel juegan los receptores de auxina y transportadores de nutrientes en este proceso?
+**Scientific question:**  
+How do auxin signaling components, specifically TIR1/AFB receptors and nutrient transporters, regulate fruit number in winter squash (*Cucurbita maxima*)?
 
-**Resumen:**  
-El número de frutos por planta es un componente clave de la productividad en cultivos de la familia Cucurbitaceae. Este estudio identifica un QTL principal, Cmafn1.2, asociado con el número de frutos en squash, y narra este QTL a un gen candidato, CmaTIR1/AFB5, que codifica un receptor de auxina. Se demuestra que CmaTIR1/AFB5 interacciona con el transportador CmaNPF3.1, y que esta interacción es más fuerte en la versión del alelo Wuminglv. La expresión de genes relacionados con la respuesta a auxina se incrementa en presencia de auxina, sugiriendo un mecanismo de regulación del establecimiento de frutos mediado por esta interacción proteica.
+**Summary:**  
+This study identifies *CmaTIR1/AFB5* as a major quantitative trait locus (QTL) associated with fruit number in winter squash, demonstrating its role in auxin perception and fruit set. The gene interacts with *CmaNPF3.1*, a putative nutrient transporter, showing stronger interaction in the high-fruited Wuminglv allele. Functional validation through overexpression in model plants confirms enhanced fruit development, while molecular assays reveal allele-specific protein interactions and co-localization. These findings highlight a novel auxin–transporter crosstalk mechanism in cucurbit fruit development.
 
-**Metodología:**  
-Se utilizó un poblado de segregación derivado de una cruz entre dos líneas inbred de calabaza (*Cucurbita maxima*), Agol y Wuminglv, con diferencias en el número de frutos. Se realizó mapeo de QTL en un poblado BC3F2 para delimitar el intervalo genético del QTL Cmafn1.2 a 291 kb. Se identificó CmaTIR1/AFB5 como candidato genético en este intervalo. Se realizó un análisis filogenético en diez especies de cucurbitáceas para evaluar la conservación del gen. Se analizó la región promotora del gen para detectar elementos cis-activos de respuesta hormonal. Se evaluó la expresión del gen mediante tratamiento con ácido indol-3-acético (IAA). Se usaron ensayos de híbrido de hongos (yeast two-hybrid) y complementación de luciferasa para verificar la interacción entre CmaTIR1/AFB5 y CmaNPF3.1. Se analizó la localización perin
+**Methodology:**  
+A QTL mapping analysis was performed in a BC3F2 population derived from a cross between winter squash inbred lines Agol (low fruit number) and Wuminglv (high fruit number). The *Cmafn1.2* QTL was narrowed to a 291 kb region, where *CmaTIR1/AFB5* was identified as a candidate gene. Phylogenetic analysis across ten cucurbit species assessed gene conservation. Promoter analysis predicted hormone-responsive elements, and IAA treatment was used to assess transcriptional regulation. Yeast two-hybrid and luciferase complementation assays tested protein interactions between *CmaTIR1/AFB5* and *CmaNPF3.1*. Co-expression and subcellular localization were evaluated, and expression of auxin-responsive genes was analyzed under exogenous auxin treatment.
+
+**Key findings:**  
+- *CmaTIR1/AFB5*, a TIR1/AFB auxin receptor, is located within a major fruit number QTL (*Cmafn1.2*) and is upregulated by auxin (IAA) treatment.  
+- The gene shows conserved ancestry across cucurbit species, indicating functional importance in the family.  
+- *CmaTIR1/AFB5* physically interacts with *CmaNPF3.1*, with a stronger interaction observed in the Wuminglv (high FN) allele.  
+- The Wuminglv variant of *CmaTIR1/AFB5* co-localizes with *CmaNPF

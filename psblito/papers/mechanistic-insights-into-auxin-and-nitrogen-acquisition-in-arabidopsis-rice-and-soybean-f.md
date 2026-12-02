@@ -13,18 +13,23 @@ psblito_date: "2026-12-02"
 *Journal of genetics and genomics = Yi chuan xue bao* · 2026  
 DOI: 10.1016/j.jgg.2026.11.012 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43110414/)
 
-**Pregunta científica:**  
-¿Cómo se interrelacionan los sistemas de auxina y adquisición de nitrógeno en plantas modelo como Arabidopsis, arroz y soja, y cómo esta crosstalk hormonal puede ser utilizada para mejorar la eficiencia en el uso de nitrógeno en agricultura sostenible?
+**Scientific question:**  
+How does auxin signaling interact with nitrogen acquisition pathways in Arabidopsis, rice, and soybean to regulate root architecture, nitrate transport, and nodule formation, and what are the molecular mechanisms underlying these interactions in the context of sustainable agriculture?
 
-**Resumen:**  
-Este trabajo revisa los mecanismos de interacción entre auxina y adquisición de nitrógeno en Arabidopsis, arroz y soja, destacando el papel de la auxina en la regulación de la arquitectura de las raíces, la expresión de transportadores de nitrato y la formación de nodos en leguminosas. Se analiza cómo la auxina interactúa de forma síncrona o antagonista con otros fitohormonas, como la citocinina, el etileno y el giberelina, para equilibrar la absorción directa de nitrógeno y la fijación simbiótica. Los estudios identifican factores de transcripción centrales que integran señales hormonales y de nitrógeno para optimizar el uso del nitrógeno. Se propone un marco teórico para el desarrollo de cultivos mejorados en eficiencia de uso de nitrógeno mediante el enfoque molecular.
+**Summary:**  
+This review synthesizes recent advances in understanding the crosstalk between auxin and nitrogen metabolism across model and crop species. It highlights how auxin signaling coordinates root development, nitrate transporter expression, and nodule formation in legumes. The study emphasizes the integration of auxin with other phytohormones and the role of key transcription factors in balancing direct nitrogen uptake and symbiotic fixation. These insights provide a molecular foundation for breeding crops with enhanced nitrogen use efficiency (NUE).  
 
-**Metodología:**  
-No indicado en el abstract.
+**Methodology:**  
+The authors conducted a comprehensive literature review of studies on auxin-nitrogen crosstalk in Arabidopsis, rice, and soybean, focusing on molecular mechanisms, gene expression patterns, and hormonal interactions. They analyzed data from genetic, physiological, and transcriptomic studies to identify key signaling pathways and transcriptional regulators involved in nitrogen acquisition. The review integrates findings across species to identify conserved and species-specific mechanisms of auxin-nitrogen regulation.
 
-**Hallazgos clave:**  
-- La auxina regula la arquitectura de las raíces en cereales, favoreciendo la expansión de raíces para mejorar la absorción de nitrógeno.  
-- En leguminosas, la auxina es esencial para la formación y mantenimiento de nodos en raíz inducidos por rhizobios, lo que permite la fijación simbiótica de nitrógeno.  
-- Existe crosstalk positivo entre auxina y citocinina en la regulación de la expresión de transportadores de nitrato.  
-- La interacción antagonista entre auxina y etileno modula el equilibrio entre crecimiento de raíz y formación de nodos.  
-- Transcripciones
+**Key findings:**  
+- Auxin signaling regulates root architecture and nitrate transporter expression in cereals like rice, enhancing nitrogen uptake efficiency.  
+- In soybean, auxin is essential for the development and maintenance of root nodules induced by rhizobia, directly influencing nodule identity and nitrogen fixation capacity.  
+- Auxin interacts antagonistically with cytokinin and ethylene in root development, while synergizing with gibberellin in certain nitrogen-responsive contexts.  
+- Hub transcription factors such as ARF, MYB, and NLP families integrate auxin and nitrogen signals to balance direct uptake and symbiotic fixation.  
+- Dynamic feedback loops between auxin and nitrogen status allow plants to adapt root growth and metabolism to environmental nitrogen availability.
+
+**Why it matters for PSBL:**  
+This work provides a mechanistic framework for understanding how hormonal regulation governs nitrogen acquisition, which is critical for PSBL’s mission of developing sustainable crop systems. By identifying key regulatory nodes (e.g., auxin transporters, transcription factors), PSBL can prioritize molecular targets for breeding or genetic engineering to improve nitrogen use efficiency in diverse crops. The cross-species insights support the development of broadly applicable strategies for sustainable agriculture.
+
+**Caveats

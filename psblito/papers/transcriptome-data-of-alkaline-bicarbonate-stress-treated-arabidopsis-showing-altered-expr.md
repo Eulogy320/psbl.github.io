@@ -13,15 +13,18 @@ psblito_date: "2026-12-02"
 *Data in brief* · 2026  
 DOI: 10.1016/j.dib.2026.113422 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43105740/)
 
-**Pregunta científica:**  
-¿Cómo afecta el estrés alcalino-bicarbonatado en *Arabidopsis thaliana* la expresión de genes de transportadores de nitrato, fósforo y sulfato, y qué mecanismos podrían estar involucrados en la protección contra este estrés?
+**Scientific question:**  
+How does alkaline bicarbonate stress in Arabidopsis thaliana affect the expression of genes involved in nutrient transport, particularly nitrate, phosphate, and sulphate transporters, and what are the underlying mechanisms that may contribute to plant resilience under such stress?
 
-**Resumen:**  
-El presente estudio presenta datos de transcriptoma de *Arabidopsis thaliana* sometida a tratamiento con bicarbonato alcalino en condiciones hidropónicas, que revelan alteraciones significativas en la expresión de genes de transportadores de nitrato, fósforo y sulfato. El análisis funcional muestra una disminución de funciones fotosintéticas en las hojas y una activación de procesos relacionados con la formación de pared celular e inmunidad en las raíces. Se identificó un aumento marcado en la expresión del transportador de fósforo PHT1;3, así como en otros transportadores de nitrato y fósforo, mientras que algunos transportadores de sulfato mostraron cambios moderados en su expresión. Estos hallazgos sugieren que la regulación de la absorción de nutrientes podría ser un mecanismo de defensa contra el estrés alcalino-bicarbonatado.
+**Summary:**  
+This study presents transcriptome data from Arabidopsis thaliana exposed to alkaline bicarbonate stress, revealing significant changes in the expression of nutrient transporter genes. While photosynthetic functions are suppressed in leaves, roots show upregulated cell wall formation and immune responses. Notably, key phosphate transporters such as PHT1;3, PHT1;1, and PHT1;2 are significantly upregulated, alongside increased expression of nitrate transporters like NRT2.1 and NRT2.5. Some sulphate transporters show moderate increases or decreases, suggesting a complex regulatory response. These findings suggest that enhanced nutrient uptake may serve as a protective mechanism against bicarbonate-induced stress.
 
-**Metodología:**  
-Se realizaron tratamientos hidropónicos con bicarbonato alcalino en *Arabidopsis thaliana* (línea Columbia). Se recolectaron muestras de hojas y raíces antes y después del tratamiento. Se obtuvieron datos de transcriptoma mediante secuenciación del RNA (transcriptoma). Se realizaron análisis de riqueza funcional utilizando Gene Ontology (GO) y el Kyoto Encyclopedia of Genes and Genomes (KEGG) para identificar patrones de expresión y funciones asociadas. Se analizaron genes diferencialmente expresados (DEGs) entre plantas controladas y tratadas, con énfasis en transportadores de nutrientes.
+**Methodology:**  
+The researchers conducted hydroponic treatments of Arabidopsis thaliana (Columbia accession) with alkaline bicarbonate stress and collected root and leaf samples. RNA was extracted and sequenced to generate transcriptome profiles. Differential gene expression analysis was performed to identify differentially expressed genes (DEGs) between control and treated plants. Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway enrichment analyses were used to interpret biological functions and pathways affected by the treatment.
 
-**Hallazgos clave:**  
-- Se observó una disminución significativa de funciones fotosintéticas en las hojas debido al estrés alcalino-bicarbonatado.  
-- En las raíces, se detectó una activación de proces
+**Key findings:**  
+- The inorganic phosphate transporter PHT1;3 showed the highest fold-change (around 170) in bicarbonate-treated roots, indicating a strong upregulation.  
+- Expression of multiple nitrate and phosphate transporters (e.g., PHT1;1, PHT1;2, PHT1;9, NRT2.1, NRT2.5) increased significantly in roots under stress.  
+- Some sulphate transporters (e.g., SULTR3;4, SULTR4;2) showed moderate upregulation, while others (e.g., SULTR3;3, SULTR4;1) were downregulated.  
+- Functional enrichment confirmed inhibition of photosynthesis in leaves and activation of cell wall and immune-related processes in roots.  
+- The presence of the known bicarbonate-sensitive gene *Exclusively Bicarbonate S
