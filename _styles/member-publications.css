@@ -14,8 +14,21 @@
 }
 
 .member-publication {
-  padding: 15px 0;
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  column-gap: 16px;
+  padding: 14px 0;
   border-top: 1px solid rgba(16, 75, 89, 0.12);
+}
+
+.member-publication img {
+  grid-row: span 2;
+  width: 92px;
+  height: 126px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 7px;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.16);
 }
 
 .member-publication h3 {
@@ -33,6 +46,29 @@
   margin: 7px 0 0;
   color: var(--gray);
   font-size: 0.9rem;
+}
+
+.member-profile-theme-bioinformatics .member-publications {
+  margin-top: 20px;
+}
+
+.member-profile-theme-bioinformatics .float {
+  margin-bottom: 8px;
+}
+
+.member-profile-theme-bioinformatics .float > div:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 12px;
+  align-items: center;
+}
+
+.member-profile-theme-bioinformatics .float > div:last-child br {
+  display: none;
+}
+
+.member-profile-theme-bioinformatics .float > div:last-child a {
+  margin: 0;
 }
 
 .member-publication p span {
