@@ -196,7 +196,7 @@ body.member-modal-open {
 }
 
 .member-modal-bioinfo .member-modal-card {
-  background-image: linear-gradient(rgba(3, 12, 20, 0.48), rgba(3, 12, 20, 0.58)), url("../images/matias-bioinformatics-emblem.png"), radial-gradient(circle at 12% 15%, rgba(43, 211, 161, 0.12), transparent 32%), linear-gradient(135deg, #050d14, #0a202b);
+  background-image: linear-gradient(rgba(1, 7, 12, 0.68), rgba(1, 7, 12, 0.78)), url("../images/matias-bioinformatics-emblem.png"), radial-gradient(circle at 12% 15%, rgba(43, 211, 161, 0.08), transparent 32%), linear-gradient(135deg, #02070b, #071720);
   background-position: center, 112% 50%, center, center;
   background-repeat: no-repeat;
   background-size: auto, 430px auto, auto, auto;
