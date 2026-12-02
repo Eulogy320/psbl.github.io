@@ -8,7 +8,7 @@
   {% assign citation = include %}
 {% endif %}
 
-{% assign preview_image = citation.image | default: site.data.citation_previews[citation.id] %}
+{% assign preview_image = site.data.citation_previews[citation.id] | default: citation.image %}
 
 <div class="citation-container">
   <div class="citation">
