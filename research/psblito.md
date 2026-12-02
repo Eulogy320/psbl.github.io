@@ -13,7 +13,15 @@ PSBLito searches recent PubMed records connected to *Arabidopsis*, nitrate, nitr
 
 This first pilot digest was generated with the local Qwen3 4B model served by `llama.cpp`. The summaries below are reading aids—not substitutes for the original papers.
 
-## Latest signals
+## Current run
+
+The latest PubMed search returned **8 papers**. PSBLito has completed **6 analyses** and has **2 records waiting for a retry**. New runs will keep the analyzed records visible here instead of replacing the archive.
+
+- **New records:** 8
+- **Analyzed:** 6
+- **Pending retry:** 2
+
+## Analyzed papers
 
 ### Iron–sulfur nanonutrition alleviates iron deficiency in plants
 
@@ -55,11 +63,25 @@ The dataset describes transcriptomic responses of hydroponically grown *Arabidop
 
 **PSBL connection:** provides a potential data source for comparing nutrient-transporter regulation across environmental conditions.
 
+## Pending retry
+
+These records were found by PSBLito but are waiting for a successful local-model pass. They remain visible so the queue is auditable.
+
+### ATP and ethylene under phosphorus starvation
+
+[Zhang et al., *iScience* (2026)](https://pubmed.ncbi.nlm.nih.gov/43105704/)
+
+The record concerns pollen bioenergetics and stigma senescence during phosphorus starvation. PSBLito will add the structured question, methodology, findings, and caveats after the next local retry.
+
 ### Nitro-fatty acids during *Arabidopsis* development
 
 [Aranda-Caño et al., *Frontiers in Plant Science* (2026)](https://pubmed.ncbi.nlm.nih.gov/43101200/)
 
 This paper examines nitro-fatty acids and protein nitroalkylation in roots across plant development. The full PSBLito note is pending a successful local-model retry; the PubMed record is linked for direct reading.
+
+## Archive and update cycle
+
+Each search keeps the PubMed identifier, title, DOI, abstract-derived note, status, and date. When a paper is analyzed successfully, it moves from **Pending retry** to **Analyzed papers** and stays in the archive. This makes the page useful both for current novelty signals and for reviewing what PSBLito has already processed.
 
 ## How PSBLito works
 
