@@ -102,7 +102,7 @@ body.member-modal-open { overflow: hidden; }
 .member-modal-profile { display: inline-flex; gap: 8px; margin-top: 18px; font-weight: 700; }
 
 .member-modal-code { display: none; }
-.member-modal-bioinfo .member-modal-card { background-image: linear-gradient(rgba(3, 12, 20, .48), rgba(3, 12, 20, .58)), url("../images/matias-bioinformatics-emblem.png"), radial-gradient(circle at 12% 15%, rgba(43, 211, 161, .12), transparent 32%), linear-gradient(135deg, #050d14, #0a202b); background-position: center, 112% 50%, center, center; background-repeat: no-repeat; background-size: auto, 430px auto, auto, auto; color: #e8fff8; }
+.member-modal-bioinfo .member-modal-card { background-image: linear-gradient(rgba(1, 7, 12, .68), rgba(1, 7, 12, .78)), url("../images/matias-bioinformatics-emblem.png"), radial-gradient(circle at 12% 15%, rgba(43, 211, 161, .08), transparent 32%), linear-gradient(135deg, #02070b, #071720); background-position: center, 112% 50%, center, center; background-repeat: no-repeat; background-size: auto, 430px auto, auto, auto; color: #e8fff8; }
 .member-modal-bioinfo .member-modal-card::before,
 .member-modal-bioinfo .member-modal-card::after { content: ''; position: absolute; width: 130px; height: 230px; border: 2px solid rgba(67, 231, 182, .7); border-left-color: transparent; border-right-color: transparent; border-radius: 50%; opacity: .45; pointer-events: none; }
 .member-modal-bioinfo .member-modal-card::before { right: -28px; top: -35px; transform: rotate(35deg); }
