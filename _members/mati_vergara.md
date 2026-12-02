@@ -10,10 +10,11 @@ aliases:
 links:
   home-page: 
   email: matvergara19@gmail.com
-  orcid: 
+  orcid: 0009-0008-6526-0432
   gitlab: 
-  github: 
-  linkedin: 
+  github: matvergara19
+  linkedin: matiasvergaraarroyo
+  instagram: lil.vergara._
 ---
 
 Bioinformatician specialized in single-cell data analysis and functional genomics, with strong experience in RNA-seq, scRNA-seq, and multi-omics integration. My work focuses on extracting biologically meaningful patterns from high-dimensional data by combining statistical modeling, machine learning, and reproducible computational pipelines. I have experience in both plant and human genomics, including genome assembly, epigenomics, and cancer-related datasets.
