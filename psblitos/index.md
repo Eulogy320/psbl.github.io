@@ -40,7 +40,7 @@ People who have trained, worked, and grown through the laboratory led by Profess
 
 ## Alumni
 
-<div class="people-history alumni-history"><section><h2>Postdoctoral fellows and researchers <span>23</span></h2>
+<div class="people-history alumni-history"><section><h2>Postdoctoral fellows and researchers <span>25</span></h2>
 
 <div class="alumni-list">
 <p><b>2024</b> · Viviana Araus <span>Researcher, Centro de Energía UChile–Fraunhofer</span></p>
@@ -50,10 +50,12 @@ People who have trained, worked, and grown through the laboratory led by Profess
 <p><b>2021</b> · Sebastián Moreno <span>Research associate, Cambridge University</span></p>
 <p><b>2021</b> · Alejandro Fonseca <span>Postdoctoral position, Swedish University of Agricultural Sciences</span></p>
 <p><b>2019</b> · Soledad Undurraga <span>Professor, Universidad Mayor</span></p>
+<p><b>2018</b> · Daniela Soto <span>Bioinformatician · Graduate student, University of California, Davis</span></p>
 <p><b>2017</b> · Viviana Araus <span>Postdoctoral position, NYU</span></p>
 <p><b>2017</b> · José Miguel Alvarez <span>Postdoctoral position, NYU</span></p>
 <p><b>2017</b> · Orlando Contreras-Lopez</p>
 <p><b>2016</b> · Susana Cabellos <span>Executive Director, Millennium Institute iBio</span></p>
+<p><b>2016</b> · Alejandro Montecinos <span>Bioinformatician · Director, UDECOM, Pontificia Universidad Católica de Chile</span></p>
 <p><b>2016</b> · Tomás Puelma <span>Software Engineer, BEE</span></p>
 <p><b>2016</b> · Ricardo Nilo <span>Researcher, UNAB</span></p>
 <p><b>2015</b> · José O’Brien <span>Assistant Professor, Pontificia Universidad Católica de Chile</span></p>
