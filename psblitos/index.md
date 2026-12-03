@@ -40,9 +40,10 @@ People who have trained, worked, and grown through the laboratory led by Profess
 
 ## Alumni
 
-<div class="people-history alumni-history"><section><h2>Postdoctoral fellows and researchers <span>25</span></h2>
+<div class="people-history alumni-history"><section><h2>Postdoctoral fellows and researchers <span>26</span></h2>
 
 <div class="alumni-list">
+<p>· Carol Moraga</p>
 <p><b>2024</b> · Viviana Araus <span>Researcher, Centro de Energía UChile–Fraunhofer</span></p>
 <p><b>2023</b> · Tomás Moyano <span>Postdoctoral position, UNAB</span></p>
 <p><b>2022</b> · Grace Armijo <span>Researcher, CGNA</span></p>
