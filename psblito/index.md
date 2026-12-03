@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-02 · **Archive:** 12 papers · **Analyzed:** 12 · **Pending:** 0
+**Last updated:** 2026-12-03 · **Archive:** 13 papers · **Analyzed:** 13 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Biochar Enhances Drought Tolerance of Arabidopsis: Potential Links to Plant Water Status and Jasmonic Acid-Related Transcriptional Modulation.](papers/biochar-enhances-drought-tolerance-of-arabidopsis-potential-links-to-plant-water-status-an)
+### [Light-regulated CES associates with the FLC promoter and delays flowering in Arabidopsis.](papers/light-regulated-ces-associates-with-the-flc-promoter-and-delays-flowering-in-arabidopsis)
 
-**Analyzed** · Biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43088762/)
+**Analyzed** · Biochemical and biophysical research communications (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43125883/)
 
 ## Complete archive
 
@@ -26,6 +26,8 @@ Every analyzed paper remains available on its own page.
 - [An auxin receptor CmaTIR1/AFB5 underlying a major fruit number QTL interacts with CmaNPF3.1 in Cucurbita maxima.](papers/an-auxin-receptor-cmatir1-afb5-underlying-a-major-fruit-number-qtl-interacts-with-cmanpf3-)
 
 - [ATP and ethylene correlate with reduced pollen bioenergetics and accelerated stigma senescence under phosphorus starvation.](papers/atp-and-ethylene-correlate-with-reduced-pollen-bioenergetics-and-accelerated-stigma-senesc)
+
+- [Biochar Enhances Drought Tolerance of Arabidopsis: Potential Links to Plant Water Status and Jasmonic Acid-Related Transcriptional Modulation.](papers/biochar-enhances-drought-tolerance-of-arabidopsis-potential-links-to-plant-water-status-an)
 
 - [Comprehensive analysis of WUSCHEL-related homeobox family in Chosenia arbutifolia (Pall.) A. Skv.: characterization, structure, evolutionary insights, and expression profiles.](papers/comprehensive-analysis-of-wuschel-related-homeobox-family-in-chosenia-arbutifolia-pall-a-s)
 
