@@ -40,10 +40,9 @@ People who have trained, worked, and grown through the laboratory led by Profess
 
 ## Alumni
 
-<div class="people-history alumni-history"><section><h2>Postdoctoral fellows and researchers <span>26</span></h2>
+<div class="people-history alumni-history"><section><h2>Postdoctoral fellows and researchers <span>23</span></h2>
 
 <div class="alumni-list">
-<p>· Carol Moraga</p>
 <p><b>2024</b> · Viviana Araus <span>Researcher, Centro de Energía UChile–Fraunhofer</span></p>
 <p><b>2023</b> · Tomás Moyano <span>Postdoctoral position, UNAB</span></p>
 <p><b>2022</b> · Grace Armijo <span>Researcher, CGNA</span></p>
@@ -51,12 +50,10 @@ People who have trained, worked, and grown through the laboratory led by Profess
 <p><b>2021</b> · Sebastián Moreno <span>Research associate, Cambridge University</span></p>
 <p><b>2021</b> · Alejandro Fonseca <span>Postdoctoral position, Swedish University of Agricultural Sciences</span></p>
 <p><b>2019</b> · Soledad Undurraga <span>Professor, Universidad Mayor</span></p>
-<p><b>2018</b> · Daniela Soto <span>Bioinformatician · Graduate student, University of California, Davis</span></p>
 <p><b>2017</b> · Viviana Araus <span>Postdoctoral position, NYU</span></p>
 <p><b>2017</b> · José Miguel Alvarez <span>Postdoctoral position, NYU</span></p>
 <p><b>2017</b> · Orlando Contreras-Lopez</p>
 <p><b>2016</b> · Susana Cabellos <span>Executive Director, Millennium Institute iBio</span></p>
-<p><b>2016</b> · Alejandro Montecinos <span>Bioinformatician · Director, UDECOM, Pontificia Universidad Católica de Chile</span></p>
 <p><b>2016</b> · Tomás Puelma <span>Software Engineer, BEE</span></p>
 <p><b>2016</b> · Ricardo Nilo <span>Researcher, UNAB</span></p>
 <p><b>2015</b> · José O’Brien <span>Assistant Professor, Pontificia Universidad Católica de Chile</span></p>
@@ -68,6 +65,14 @@ People who have trained, worked, and grown through the laboratory led by Profess
 <p><b>2012</b> · Pamela Naulin <span>Postdoctoral position</span></p>
 <p><b>2010</b> · Elena Vidal <span>Associate Professor, UMayor</span></p>
 <p><b>2009</b> · Alexander Vergara <span>Postdoctoral position</span></p>
+</div>
+</section></div>
+
+<div class="people-history alumni-history"><section><h2>Other alumni <span>3</span></h2>
+<div class="alumni-list">
+<p>Carol Moraga <span>Bioinformatician</span></p>
+<p>Daniela Soto <span>Bioinformatician · Graduate student, University of California, Davis</span></p>
+<p>2016 · Alejandro Montecinos <span>Bioinformatician · Director, UDECOM, Pontificia Universidad Católica de Chile</span></p>
 </div>
 </section></div>
 
