@@ -40,7 +40,7 @@ People who have trained, worked, and grown through the laboratory led by Profess
 
 ## Alumni
 
-<div class="people-history alumni-history"><section><h2>Postdoctoral fellows and researchers <span>23</span></h2>
+<div class="people-history alumni-history"><section><h2>Postdoctoral and Other Researchers <span>26</span></h2>
 
 <div class="alumni-list">
 <p><b>2024</b> · Viviana Araus <span>Researcher, Centro de Energía UChile–Fraunhofer</span></p>
@@ -65,14 +65,9 @@ People who have trained, worked, and grown through the laboratory led by Profess
 <p><b>2012</b> · Pamela Naulin <span>Postdoctoral position</span></p>
 <p><b>2010</b> · Elena Vidal <span>Associate Professor, UMayor</span></p>
 <p><b>2009</b> · Alexander Vergara <span>Postdoctoral position</span></p>
-</div>
-</section></div>
-
-<div class="people-history alumni-history"><section><h2>Other alumni <span>3</span></h2>
-<div class="alumni-list">
 <p>Carol Moraga <span>Bioinformatician</span></p>
 <p>Daniela Soto <span>Bioinformatician · Graduate student, University of California, Davis</span></p>
-<p>2016 · Alejandro Montecinos <span>Bioinformatician · Director, UDECOM, Pontificia Universidad Católica de Chile</span></p>
+<p><b>2016</b> · Alejandro Montecinos <span>Bioinformatician · Director, UDECOM, Pontificia Universidad Católica de Chile</span></p>
 </div>
 </section></div>
 
