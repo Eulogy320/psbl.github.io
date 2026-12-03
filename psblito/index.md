@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-03 · **Archive:** 13 papers · **Analyzed:** 13 · **Pending:** 0
+**Last updated:** 2026-12-03 · **Archive:** 14 papers · **Analyzed:** 14 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Light-regulated CES associates with the FLC promoter and delays flowering in Arabidopsis.](papers/light-regulated-ces-associates-with-the-flc-promoter-and-delays-flowering-in-arabidopsis)
+### [Fungal-bacterial cooperation secures plant growth under nitrogen limitation.](papers/fungal-bacterial-cooperation-secures-plant-growth-under-nitrogen-limitation)
 
-**Analyzed** · Biochemical and biophysical research communications (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43125883/)
+**Analyzed** · Nature (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43127056/)
 
 ## Complete archive
 
@@ -36,6 +36,8 @@ Every analyzed paper remains available on its own page.
 - [Genome-wide identification of BAM gene family in soybean and functional analysis of GmBAM3 under low-temperature stress.](papers/genome-wide-identification-of-bam-gene-family-in-soybean-and-functional-analysis-of-gmbam3)
 
 - [Iron-Sulfur Nanonutrition by FeS2 Nanoparticles Alleviates Iron Deficiency in Plants.](papers/iron-sulfur-nanonutrition-by-fes2-nanoparticles-alleviates-iron-deficiency-in-plants)
+
+- [Light-regulated CES associates with the FLC promoter and delays flowering in Arabidopsis.](papers/light-regulated-ces-associates-with-the-flc-promoter-and-delays-flowering-in-arabidopsis)
 
 - [Mechanistic insights into auxin and nitrogen acquisition in Arabidopsis, rice and soybean for sustainable agriculture.](papers/mechanistic-insights-into-auxin-and-nitrogen-acquisition-in-arabidopsis-rice-and-soybean-f)
 
