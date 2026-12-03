@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-03 · **Archive:** 14 papers · **Analyzed:** 14 · **Pending:** 0
+**Last updated:** 2026-12-03 · **Archive:** 15 papers · **Analyzed:** 15 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Fungal-bacterial cooperation secures plant growth under nitrogen limitation.](papers/fungal-bacterial-cooperation-secures-plant-growth-under-nitrogen-limitation)
+### [Genome-wide identification of the B3 superfamily in peach and functional analysis of PpREM72 involvement in petal size regulation.](papers/genome-wide-identification-of-the-b3-superfamily-in-peach-and-functional-analysis-of-pprem)
 
-**Analyzed** · Nature (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43127056/)
+**Analyzed** · Planta (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43130653/)
 
 ## Complete archive
 
@@ -32,6 +32,8 @@ Every analyzed paper remains available on its own page.
 - [Comprehensive analysis of WUSCHEL-related homeobox family in Chosenia arbutifolia (Pall.) A. Skv.: characterization, structure, evolutionary insights, and expression profiles.](papers/comprehensive-analysis-of-wuschel-related-homeobox-family-in-chosenia-arbutifolia-pall-a-s)
 
 - [Functional Characterization of Auxin-Responsive Genes MhSAUR1 and MhSAUR5 in Promoting Plant Growth.](papers/functional-characterization-of-auxin-responsive-genes-mhsaur1-and-mhsaur5-in-promoting-pla)
+
+- [Fungal-bacterial cooperation secures plant growth under nitrogen limitation.](papers/fungal-bacterial-cooperation-secures-plant-growth-under-nitrogen-limitation)
 
 - [Genome-wide identification of BAM gene family in soybean and functional analysis of GmBAM3 under low-temperature stress.](papers/genome-wide-identification-of-bam-gene-family-in-soybean-and-functional-analysis-of-gmbam3)
 
