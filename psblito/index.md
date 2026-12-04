@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-03 · **Archive:** 15 papers · **Analyzed:** 15 · **Pending:** 0
+**Last updated:** 2026-12-04 · **Archive:** 16 papers · **Analyzed:** 16 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Genome-wide identification of the B3 superfamily in peach and functional analysis of PpREM72 involvement in petal size regulation.](papers/genome-wide-identification-of-the-b3-superfamily-in-peach-and-functional-analysis-of-pprem)
+### [RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in Arabidopsis thaliana and Marchantia polymorpha.](papers/rst1-a-conserved-regulator-of-endomembrane-trafficking-modulates-plant-growth-and-developm)
 
-**Analyzed** · Planta (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43130653/)
+**Analyzed** · Development (Cambridge, England) (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43129998/)
 
 ## Complete archive
 
@@ -36,6 +36,8 @@ Every analyzed paper remains available on its own page.
 - [Fungal-bacterial cooperation secures plant growth under nitrogen limitation.](papers/fungal-bacterial-cooperation-secures-plant-growth-under-nitrogen-limitation)
 
 - [Genome-wide identification of BAM gene family in soybean and functional analysis of GmBAM3 under low-temperature stress.](papers/genome-wide-identification-of-bam-gene-family-in-soybean-and-functional-analysis-of-gmbam3)
+
+- [Genome-wide identification of the B3 superfamily in peach and functional analysis of PpREM72 involvement in petal size regulation.](papers/genome-wide-identification-of-the-b3-superfamily-in-peach-and-functional-analysis-of-pprem)
 
 - [Iron-Sulfur Nanonutrition by FeS2 Nanoparticles Alleviates Iron Deficiency in Plants.](papers/iron-sulfur-nanonutrition-by-fes2-nanoparticles-alleviates-iron-deficiency-in-plants)
 
