@@ -35,6 +35,12 @@ layout: default
 </section>
 {% endif %}
 
+{% if page.name == "Matías González-Hernández" or page.name == "Matías Vergara" %}
+<p class="profile-easter-egg" title="PSBL website stewardship">
+  <span aria-hidden="true">⌁</span> PSBL web stewardship: Matías González &amp; Matías Vergara
+</p>
+{% endif %}
+
 {% assign aliases = page.aliases
   | default: page.name
   | default: page.title
