@@ -4,10 +4,10 @@
   bottom: 18px;
   z-index: 2;
   margin: 0;
-  color: color-mix(in srgb, var(--gray) 55%, transparent);
+  color: #d7dedb;
   font-size: 0.48rem;
   letter-spacing: 0.08em;
-  opacity: 0.42;
+  opacity: 0.34;
   text-align: center;
   writing-mode: vertical-rl;
   transform: rotate(180deg);
