@@ -55,6 +55,23 @@ body.member-modal-open { overflow: hidden; }
   cursor: pointer;
 }
 
+.member-modal-credit {
+  position: absolute;
+  top: 50%;
+  left: 7px;
+  z-index: 4;
+  display: none;
+  color: #d7dedb;
+  font-size: .48rem;
+  letter-spacing: .08em;
+  opacity: .34;
+  pointer-events: none;
+  writing-mode: vertical-rl;
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.member-modal-credit.is-visible { display: block; }
+
 .member-modal-gif {
   position: absolute;
   inset: 0;
