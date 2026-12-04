@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-04 · **Archive:** 17 papers · **Analyzed:** 17 · **Pending:** 0
+**Last updated:** 2026-12-04 · **Archive:** 18 papers · **Analyzed:** 18 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [The S-acyltransferase PAT7 regulates ROP6 activity and nanodomain dynamics during auxin signaling.](papers/the-s-acyltransferase-pat7-regulates-rop6-activity-and-nanodomain-dynamics-during-auxin-si)
+### [Abscisic acid signaling is associated with nitrate accumulation and low nitrate responses in grapevine.](papers/abscisic-acid-signaling-is-associated-with-nitrate-accumulation-and-low-nitrate-responses-)
 
-**Analyzed** · The New phytologist (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43133623/)
+**Analyzed** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43128347/)
 
 ## Complete archive
 
@@ -52,6 +52,8 @@ Every analyzed paper remains available on its own page.
 - [RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in Arabidopsis thaliana and Marchantia polymorpha.](papers/rst1-a-conserved-regulator-of-endomembrane-trafficking-modulates-plant-growth-and-developm)
 
 - [The polyglutamine repeat length in PIF7 provides a thermosensory output in Arabidopsis.](papers/the-polyglutamine-repeat-length-in-pif7-provides-a-thermosensory-output-in-arabidopsis)
+
+- [The S-acyltransferase PAT7 regulates ROP6 activity and nanodomain dynamics during auxin signaling.](papers/the-s-acyltransferase-pat7-regulates-rop6-activity-and-nanodomain-dynamics-during-auxin-si)
 
 - [Transcriptome data of alkaline bicarbonate stress-treated Arabidopsis showing altered expression of nitrate, phosphate and sulphate transporter genes.](papers/transcriptome-data-of-alkaline-bicarbonate-stress-treated-arabidopsis-showing-altered-expr)
 
