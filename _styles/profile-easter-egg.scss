@@ -2,11 +2,20 @@
 ---
 
 .profile-easter-egg {
-  clear: both;
-  margin: 22px 0 0;
+  position: fixed;
+  left: 7px;
+  bottom: 18px;
+  z-index: 2;
+  margin: 0;
   color: color-mix(in srgb, var(--gray) 55%, transparent);
-  font-size: .52rem;
+  font-size: .48rem;
   letter-spacing: .08em;
   opacity: .42;
   text-align: center;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+@media (max-width: 600px) {
+  .profile-easter-egg { left: 3px; bottom: 12px; font-size: .42rem; }
 }
