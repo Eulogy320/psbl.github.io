@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-04 · **Archive:** 16 papers · **Analyzed:** 16 · **Pending:** 0
+**Last updated:** 2026-12-04 · **Archive:** 17 papers · **Analyzed:** 17 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in Arabidopsis thaliana and Marchantia polymorpha.](papers/rst1-a-conserved-regulator-of-endomembrane-trafficking-modulates-plant-growth-and-developm)
+### [The S-acyltransferase PAT7 regulates ROP6 activity and nanodomain dynamics during auxin signaling.](papers/the-s-acyltransferase-pat7-regulates-rop6-activity-and-nanodomain-dynamics-during-auxin-si)
 
-**Analyzed** · Development (Cambridge, England) (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43129998/)
+**Analyzed** · The New phytologist (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43133623/)
 
 ## Complete archive
 
@@ -48,6 +48,8 @@ Every analyzed paper remains available on its own page.
 - [Nitro-fatty acids and protein nitroalkylation in roots across Arabidopsis plant development.](papers/nitro-fatty-acids-and-protein-nitroalkylation-in-roots-across-arabidopsis-plant-developmen)
 
 - [Phosphorylation of HSFA6b by SnRK2.2 and SnRK2.3 promotes ABA-mediated drought tolerance in Arabidopsis.](papers/phosphorylation-of-hsfa6b-by-snrk2-2-and-snrk2-3-promotes-aba-mediated-drought-tolerance-i)
+
+- [RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in Arabidopsis thaliana and Marchantia polymorpha.](papers/rst1-a-conserved-regulator-of-endomembrane-trafficking-modulates-plant-growth-and-developm)
 
 - [The polyglutamine repeat length in PIF7 provides a thermosensory output in Arabidopsis.](papers/the-polyglutamine-repeat-length-in-pif7-provides-a-thermosensory-output-in-arabidopsis)
 
