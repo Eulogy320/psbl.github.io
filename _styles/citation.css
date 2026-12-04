@@ -1,5 +1,7 @@
 .citation-container {
   container-type: inline-size;
+  content-visibility: auto;
+  contain-intrinsic-size: 240px;
 }
 
 .citation {
