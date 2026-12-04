@@ -1,9 +1,13 @@
 # site properties and page defaults
 title: PSBL
 subtitle: Plant System Biology Lab
+url: https://eulogy320.github.io
+baseurl: /psbl.github.io
+lang: en
 show-title: false
 show-subtitle: false
 description: At the Pontificia Universidad Católica de Chile.
+keywords: plant systems biology, Arabidopsis, nitrate signaling, genomics, bioinformatics, Pontificia Universidad Católica de Chile
 header: images/virtualplant-header.png
 footer: images/virtualplant-header.png
 proofer: false

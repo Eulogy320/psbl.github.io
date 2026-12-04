@@ -9,8 +9,18 @@
 {% endif %}
 
 {% assign preview_image = site.data.citation_previews[citation.id] | default: citation.image %}
+{% assign citation_year = citation.date | date: "%Y" %}
+{% assign citation_authors = citation.authors | join: " " %}
+{% capture citation_topics %}{{ citation.title }} {{ citation.tags | join: " " }} {{ citation.description }}{% endcapture %}
 
-<div class="citation-container">
+<div
+  class="citation-container"
+  data-publication-year="{{ citation_year }}"
+  data-publication-authors="{{ citation_authors | downcase | xml_escape }}"
+  data-publication-doi="{{ citation.id | default: "" | downcase | xml_escape }}"
+  data-publication-type="{{ citation.publisher | default: citation.type | downcase | xml_escape }}"
+  data-publication-topic="{{ citation_topics | downcase | strip | xml_escape }}"
+>
   <div class="citation">
     {% if include.style == "rich" %}
       <a
@@ -24,6 +34,7 @@
           src="{{ preview_image | relative_url | uri_escape }}"
           alt="{{ citation.title | default: "citation image" | regex_strip }}"
           loading="lazy"
+          decoding="async"
           {% include fallback.html %}
         >
       </a>

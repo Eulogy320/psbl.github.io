@@ -39,6 +39,9 @@
 {% assign jpg = "images/share.jpg" | file_exists %}
 {% assign png = "images/share.png" | file_exists %}
 {% assign share = jpg | default: png | relative_url %}
+{% assign share = share | default: icon %}
+{% assign absolute_icon = icon | absolute_url %}
+{% assign absolute_share = share | absolute_url %}
 
 {% assign published = page.date | date_to_xmlschema %}
 {% assign updated = page.last_modified_at | date_to_xmlschema %}
@@ -46,26 +49,32 @@
 {% assign feed = "feed.xml" | absolute_url %}
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b171b">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="{{ site.keywords | xml_escape }}">
 
 <title>{{ fulltitle }}</title>
 
 <link rel="icon" href="{{ icon }}">
+<link rel="apple-touch-icon" href="{{ icon }}">
+<link rel="canonical" href="{{ url | strip | absolute_url }}">
 
 <meta name="title" content="{{ title }}">
 <meta name="description" content="{{ description }}">
 
 <meta property="og:title" content="{{ title }}">
-<meta property="og:site_title" content="{{ site.title | xml_escape }}">
+<meta property="og:site_name" content="{{ site.title | xml_escape }}">
 <meta property="og:description" content="{{ description }}">
-<meta property="og:url" content="{{ url }}">
-<meta property="og:image" content="{{ share }}">
+<meta property="og:url" content="{{ url | strip | absolute_url }}">
+<meta property="og:image" content="{{ absolute_share }}">
+<meta property="og:image:alt" content="{{ site.title | xml_escape }} — Plant Systems Biology Lab">
 <meta property="og:locale" content="en_US">
 
-<meta property="twitter:title" content="{{ title }}">
-<meta property="twitter:description" content="{{ description }}">
-<meta property="twitter:url" content="{{ url }}">
-<meta property="twitter:card" content="summary_large_image">
-<meta property="twitter:image" content="{{ share }}">
+<meta name="twitter:title" content="{{ title }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:url" content="{{ url | strip | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ absolute_share }}">
 
 {% if page.author %}
   <meta name="author" content="{{ page.author | xml_escape }}">
@@ -94,7 +103,7 @@
     "headline": "{{ title }}",
     "publisher": {
       "@type": "Organization",
-      "logo": { "@type": "ImageObject", "url": "{{ icon }}" }
+      "logo": { "@type": "ImageObject", "url": "{{ absolute_icon }}" }
     },
     "url": "{{ url }}"
   }

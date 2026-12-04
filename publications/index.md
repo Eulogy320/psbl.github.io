@@ -1,5 +1,6 @@
 ---
 title: Publications
+description: Scientific publications from the Plant Systems Biology Lab at Pontificia Universidad Católica de Chile.
 nav:
   order: 2
   tooltip: Published works
@@ -27,9 +28,62 @@ This archive is based primarily on Rodrigo Gutiérrez's CV (CV RG). Historical V
 
 ## All publications
 
-{% include search-box.html %}
+<section class="publication-filters" aria-labelledby="publication-filter-title">
+  <div class="publication-filters-heading">
+    <div>
+      <p class="eyebrow">Explore the archive</p>
+      <h2 id="publication-filter-title">Find a publication</h2>
+    </div>
+    <span class="publication-filter-icon" aria-hidden="true">{% include icon.html icon="fa-solid fa-filter" %}</span>
+  </div>
 
-{% include search-info.html %}
+  <div class="publication-filter-grid">
+    <label class="publication-filter-field publication-filter-search">
+      <span>Search</span>
+      <input id="publication-search" type="search" placeholder="Title, author, keyword…" autocomplete="off">
+    </label>
+    <label class="publication-filter-field">
+      <span>Year</span>
+      <select id="publication-year"><option value="">All years</option></select>
+    </label>
+    <label class="publication-filter-field">
+      <span>Type</span>
+      <select id="publication-type"><option value="">All types</option></select>
+    </label>
+    <label class="publication-filter-field">
+      <span>Author</span>
+      <input id="publication-author" type="search" placeholder="e.g. Gutiérrez" autocomplete="off">
+    </label>
+    <label class="publication-filter-field">
+      <span>Topic</span>
+      <input id="publication-topic" type="search" placeholder="e.g. nitrate, Arabidopsis" autocomplete="off">
+    </label>
+    <label class="publication-filter-field">
+      <span>DOI</span>
+      <input id="publication-doi" type="search" placeholder="10.…" autocomplete="off" spellcheck="false">
+    </label>
+  </div>
 
+  <div class="publication-topics" aria-label="Browse publications by topic">
+    <span>Browse by topic</span>
+    <div class="publication-topic-chips">
+      <button type="button" class="publication-topic-chip" data-topic-filter="nitrate">Nitrate &amp; nutrient signaling</button>
+      <button type="button" class="publication-topic-chip" data-topic-filter="systems biology">Systems biology</button>
+      <button type="button" class="publication-topic-chip" data-topic-filter="genomic">Genomics &amp; networks</button>
+      <button type="button" class="publication-topic-chip" data-topic-filter="arabidopsis">Arabidopsis &amp; development</button>
+      <button type="button" class="publication-topic-chip" data-topic-filter="plant-microbe">Plant–microbe interactions</button>
+      <button type="button" class="publication-topic-chip" data-topic-filter="ecolog">Ecology &amp; biodiversity</button>
+      <button type="button" class="publication-topic-chip" data-topic-filter="protocol">Protocols &amp; methods</button>
+    </div>
+  </div>
+
+  <div class="publication-filter-footer">
+    <p id="publication-filter-status" role="status" aria-live="polite"></p>
+    <button id="publication-filter-reset" type="button">Clear filters</button>
+  </div>
+</section>
+
+<div class="publications-list">
 {% include list.html data="citations" component="citation" style="rich" %}
+</div>
 
