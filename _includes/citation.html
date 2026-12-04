@@ -15,6 +15,8 @@
 {% capture author_prefix %}^.*?{{ first_author_name }}[^.]*\.\s*{% endcapture %}
 {% assign display_title = citation.title | regex_replace: author_prefix, "" %}
 {% assign display_title = display_title | regex_replace: "\\s*(doi:|https?://doi\\.org/).*$", "" | strip %}
+{% capture publication_suffix %}\.\s+.*\s+{{ citation_year }}.*${% endcapture %}
+{% assign display_title = display_title | regex_replace: publication_suffix, "." | strip %}
 {% capture citation_topics %}{{ citation.title }} {{ citation.tags | join: " " }} {{ citation.description }}{% endcapture %}
 
 <div
@@ -79,7 +81,7 @@
       <div class="citation-details">
         <span class="citation-field citation-source">
           <span class="citation-label">Source</span>
-          <span class="citation-publisher">{{ citation.publisher | default: "[no source info]" }}</span>
+          <span class="citation-publisher">{{ citation.journal | default: citation.publisher | default: "[no source info]" }}</span>
         </span>
         <span class="citation-field citation-date-field">
           <span class="citation-label">Date</span>
