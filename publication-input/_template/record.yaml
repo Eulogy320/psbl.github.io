@@ -1,0 +1,16 @@
+id: doi:10.xxxx/xxxxx
+title: "Full publication title"
+authors:
+  - First Author
+  - Rodrigo A. Gutiérrez
+publisher: Scientific publication
+date: '2026-01-15'
+date_precision: day
+type: paper
+link: https://doi.org/10.xxxx/xxxxx
+tags:
+  - nitrate
+  - arabidopsis
+description: "Optional one-sentence summary."
+preview: preview.png
+pdf_source: https://doi.org/10.xxxx/xxxxx
