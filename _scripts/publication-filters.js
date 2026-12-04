@@ -1,6 +1,8 @@
 {
   const root = document.querySelector(".publications-page");
-  if (!root) return;
+  if (!root) {
+    // This script is shared by the site, but only Publications has these controls.
+  } else {
 
   const list = root.querySelector(".publications-list");
   const cards = [...list.querySelectorAll(".citation-container")];
@@ -121,4 +123,5 @@
     run();
   });
   readUrl();
+  }
 }
