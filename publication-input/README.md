@@ -22,6 +22,7 @@ authors:
   - First Author
   - Rodrigo A. Gutiérrez
 publisher: Scientific publication
+journal: Journal name
 date: '2026-01-15'
 date_precision: day
 type: paper
@@ -35,7 +36,7 @@ preview: preview.png
 pdf_source: https://doi.org/10.xxxx/xxxxx
 ```
 
-Required fields are `id`, `title`, `authors`, `publisher`, `date`, `date_precision`, `type`, and `preview`.
+Required fields are `id`, `title`, `authors`, `publisher`, `date`, `date_precision`, `type`, and `preview`. Add `journal` when the source is a journal article.
 
 - `date_precision` can be `day`, `month`, or `year`.
 - `type` can be `paper`, `book`, or `chapter`.
