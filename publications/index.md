@@ -10,6 +10,8 @@ nav:
 
 This archive is based primarily on Rodrigo Gutiérrez's CV (CV RG). Historical VirtualPlant records are used only to add unique publications that are missing from the CV, with duplicates removed.
 
+<div class="publications-page">
+
 {% assign publication_count = site.data.citations | size %}
 <div class="publication-count" aria-label="{{ publication_count }} publications in Publications">
   <span class="publication-count-number">{{ publication_count }}</span>
@@ -85,5 +87,7 @@ This archive is based primarily on Rodrigo Gutiérrez's CV (CV RG). Historical V
 
 <div class="publications-list">
 {% include list.html data="citations" component="citation" style="rich" %}
+</div>
+
 </div>
 
