@@ -3,15 +3,10 @@
 
 .profile-easter-egg {
   clear: both;
-  margin: 34px 0 0;
-  color: var(--gray);
-  font-size: .68rem;
-  letter-spacing: .04em;
-  opacity: .62;
+  margin: 22px 0 0;
+  color: color-mix(in srgb, var(--gray) 55%, transparent);
+  font-size: .52rem;
+  letter-spacing: .08em;
+  opacity: .42;
   text-align: center;
-}
-
-.profile-easter-egg span {
-  color: var(--primary);
-  font-size: .9rem;
 }
