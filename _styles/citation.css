@@ -48,6 +48,15 @@
   width: 100%;
 }
 
+.citation-details {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  color: var(--gray);
+  font-size: 0.86rem;
+}
+
 .citation-title {
   font-weight: var(--semi-bold);
 }
