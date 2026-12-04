@@ -55,13 +55,43 @@ $wrap: 800px;
   width: 100%;
 }
 
+.citation-field {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.citation-label {
+  color: var(--gray);
+  font-size: .68rem;
+  font-weight: var(--semi-bold);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.citation-publication {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.citation-authors {
+  color: var(--text);
+  font-size: .92rem;
+}
+
 .citation-details {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 7px;
+  gap: 10px 18px;
   color: var(--gray);
   font-size: .86rem;
+}
+
+.citation-doi a {
+  overflow-wrap: anywhere;
 }
 
 .citation-title {

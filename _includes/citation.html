@@ -11,6 +11,10 @@
 {% assign preview_image = site.data.citation_previews[citation.id] | default: citation.image %}
 {% assign citation_year = citation.date | date: "%Y" %}
 {% assign citation_authors = citation.authors | join: " " %}
+{% assign first_author_name = citation.authors | first | split: " " | last %}
+{% capture author_prefix %}^.*?{{ first_author_name }}[^.]*\.\s*{% endcapture %}
+{% assign display_title = citation.title | regex_replace: author_prefix, "" %}
+{% assign display_title = display_title | regex_replace: "\\s*(doi:|https?://doi\\.org/).*$", "" | strip %}
 {% capture citation_topics %}{{ citation.title }} {{ citation.tags | join: " " }} {{ citation.description }}{% endcapture %}
 
 <div
@@ -44,21 +48,42 @@
       {% assign type = site.data.types[citation.type] %}
       {% include icon.html icon=type.icon %}
 
-      <a
-        {% if citation.link %}
-          href="{{ citation.link | relative_url | xml_escape }}"
-        {% endif %}
-        class="citation-title"
-      >
-        {{ citation.title | default: "[no title info]" }}
-      </a>
+      <div class="citation-field citation-publication">
+        <span class="citation-label">Publication</span>
+        <a
+          {% if citation.link %}
+            href="{{ citation.link | relative_url | xml_escape }}"
+          {% endif %}
+          class="citation-title"
+        >
+          {{ display_title | default: citation.title | default: "[no title info]" }}
+        </a>
+      </div>
+
+      <div class="citation-field citation-authors">
+        <span class="citation-label">Authors</span>
+        <span>
+          {{
+            citation.authors
+            | join: ","
+            | split: ","
+            | array_carve: 5
+            | join: ", "
+            | markdownify
+            | remove: "<p>" | remove: "</p>"
+            | default: "[no author info]"
+          }}
+        </span>
+      </div>
 
       <div class="citation-details">
-        <span class="citation-publisher">
-          {{- citation.publisher | default: "[no publisher info]" -}}
+        <span class="citation-field citation-source">
+          <span class="citation-label">Source</span>
+          <span class="citation-publisher">{{ citation.publisher | default: "[no source info]" }}</span>
         </span>
-        &nbsp;·&nbsp;
-        <span class="citation-date">
+        <span class="citation-field citation-date-field">
+          <span class="citation-label">Date</span>
+          <span class="citation-date">
           {% assign date_precision = citation.date_precision | default: "day" %}
           {% if date_precision == "year" %}
             {{- citation.date | default: "[no date info]" | date: "%Y" -}}
@@ -67,7 +92,14 @@
           {% else %}
             {{- citation.date | default: "[no date info]" | date: "%d %b %Y" -}}
           {% endif %}
+          </span>
         </span>
+        {% if citation.id %}
+          <span class="citation-field citation-doi">
+            <span class="citation-label">DOI</span>
+            <a href="{{ citation.link | default: citation.id | relative_url | xml_escape }}" rel="noopener">{{ citation.id | remove: "doi:" }}</a>
+          </span>
+        {% endif %}
       </div>
 
       {% if include.style == "rich" %}
