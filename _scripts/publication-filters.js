@@ -19,9 +19,11 @@
   const tokens = (value) => normalize(value).split(/\s+/).filter(Boolean);
 
   const addOptions = (select, values, descending = false) => {
+    const existing = new Set([...select.options].map((option) => option.value));
     [...new Set(values.filter(Boolean))]
       .sort((a, b) => descending ? b.localeCompare(a) : a.localeCompare(b))
       .forEach((value) => {
+        if (existing.has(value)) return;
         const option = document.createElement("option");
         option.value = value;
         option.textContent = value.replace(/\b\w/g, (letter) => letter.toUpperCase());

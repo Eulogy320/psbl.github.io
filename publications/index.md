@@ -13,6 +13,8 @@ This archive is based primarily on Rodrigo Gutiérrez's CV (CV RG). Historical V
 <div class="publications-page">
 
 {% assign publication_count = site.data.citations | size %}
+{% assign publication_years = site.data.citations | group_by_exp: "citation", "citation.date | date: '%Y'" | sort: "name" | reverse %}
+{% assign publication_types = site.data.citations | group_by: "publisher" | sort: "name" %}
 <div class="publication-count" aria-label="{{ publication_count }} publications in Publications">
   <span class="publication-count-number">{{ publication_count }}</span>
   <span class="publication-count-label">publications</span>
@@ -46,11 +48,23 @@ This archive is based primarily on Rodrigo Gutiérrez's CV (CV RG). Historical V
     </label>
     <label class="publication-filter-field">
       <span>Year</span>
-      <select id="publication-year"><option value="">All years</option></select>
+      <select id="publication-year">
+        <option value="">All years</option>
+        {% for year in publication_years %}
+          <option value="{{ year.name }}">{{ year.name }}</option>
+        {% endfor %}
+      </select>
     </label>
     <label class="publication-filter-field">
       <span>Type</span>
-      <select id="publication-type"><option value="">All types</option></select>
+      <select id="publication-type">
+        <option value="">All types</option>
+        {% for type in publication_types %}
+          {% if type.name and type.name != "" %}
+            <option value="{{ type.name | downcase | xml_escape }}">{{ type.name }}</option>
+          {% endif %}
+        {% endfor %}
+      </select>
     </label>
     <label class="publication-filter-field">
       <span>Author</span>
