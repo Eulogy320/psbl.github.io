@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-05 · **Archive:** 19 papers · **Analyzed:** 19 · **Pending:** 0
+**Last updated:** 2026-12-05 · **Archive:** 20 papers · **Analyzed:** 20 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Thermodynamically programmed nanodelivery system enables temperature-encoded microRNA gene regulation in plants.](papers/thermodynamically-programmed-nanodelivery-system-enables-temperature-encoded-microrna-gene)
+### [Phytosulfokine-PSKR1 module directly phosphorylates SLAC1 and enhances its channel activity to promote stomatal closure and drought tolerance in Arabidopsis.](papers/phytosulfokine-pskr1-module-directly-phosphorylates-slac1-and-enhances-its-channel-activit)
 
-**Analyzed** · Nature plants (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43086396/)
+**Analyzed** · Plant communications (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43140277/)
 
 ## Complete archive
 
@@ -56,6 +56,8 @@ Every analyzed paper remains available on its own page.
 - [The polyglutamine repeat length in PIF7 provides a thermosensory output in Arabidopsis.](papers/the-polyglutamine-repeat-length-in-pif7-provides-a-thermosensory-output-in-arabidopsis)
 
 - [The S-acyltransferase PAT7 regulates ROP6 activity and nanodomain dynamics during auxin signaling.](papers/the-s-acyltransferase-pat7-regulates-rop6-activity-and-nanodomain-dynamics-during-auxin-si)
+
+- [Thermodynamically programmed nanodelivery system enables temperature-encoded microRNA gene regulation in plants.](papers/thermodynamically-programmed-nanodelivery-system-enables-temperature-encoded-microrna-gene)
 
 - [Transcriptome data of alkaline bicarbonate stress-treated Arabidopsis showing altered expression of nitrate, phosphate and sulphate transporter genes.](papers/transcriptome-data-of-alkaline-bicarbonate-stress-treated-arabidopsis-showing-altered-expr)
 
