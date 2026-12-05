@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-05 · **Archive:** 20 papers · **Analyzed:** 20 · **Pending:** 0
+**Last updated:** 2026-12-05 · **Archive:** 21 papers · **Analyzed:** 21 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Phytosulfokine-PSKR1 module directly phosphorylates SLAC1 and enhances its channel activity to promote stomatal closure and drought tolerance in Arabidopsis.](papers/phytosulfokine-pskr1-module-directly-phosphorylates-slac1-and-enhances-its-channel-activit)
+### [Colletotrichum sp. H8-derived volatile organic compounds reshape Arabidopsis root system architecture associated with auxin-related responses.](papers/colletotrichum-sp-h8-derived-volatile-organic-compounds-reshape-arabidopsis-root-system-ar)
 
-**Analyzed** · Plant communications (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43140277/)
+**Analyzed** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43080630/)
 
 ## Complete archive
 
@@ -50,6 +50,8 @@ Every analyzed paper remains available on its own page.
 - [Nitro-fatty acids and protein nitroalkylation in roots across Arabidopsis plant development.](papers/nitro-fatty-acids-and-protein-nitroalkylation-in-roots-across-arabidopsis-plant-developmen)
 
 - [Phosphorylation of HSFA6b by SnRK2.2 and SnRK2.3 promotes ABA-mediated drought tolerance in Arabidopsis.](papers/phosphorylation-of-hsfa6b-by-snrk2-2-and-snrk2-3-promotes-aba-mediated-drought-tolerance-i)
+
+- [Phytosulfokine-PSKR1 module directly phosphorylates SLAC1 and enhances its channel activity to promote stomatal closure and drought tolerance in Arabidopsis.](papers/phytosulfokine-pskr1-module-directly-phosphorylates-slac1-and-enhances-its-channel-activit)
 
 - [RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in Arabidopsis thaliana and Marchantia polymorpha.](papers/rst1-a-conserved-regulator-of-endomembrane-trafficking-modulates-plant-growth-and-developm)
 
