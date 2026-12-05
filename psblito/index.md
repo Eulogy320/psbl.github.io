@@ -11,17 +11,19 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-04 · **Archive:** 18 papers · **Analyzed:** 18 · **Pending:** 0
+**Last updated:** 2026-12-05 · **Archive:** 19 papers · **Analyzed:** 19 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Abscisic acid signaling is associated with nitrate accumulation and low nitrate responses in grapevine.](papers/abscisic-acid-signaling-is-associated-with-nitrate-accumulation-and-low-nitrate-responses-)
+### [Thermodynamically programmed nanodelivery system enables temperature-encoded microRNA gene regulation in plants.](papers/thermodynamically-programmed-nanodelivery-system-enables-temperature-encoded-microrna-gene)
 
-**Analyzed** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43128347/)
+**Analyzed** · Nature plants (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43086396/)
 
 ## Complete archive
 
 Every analyzed paper remains available on its own page.
+
+- [Abscisic acid signaling is associated with nitrate accumulation and low nitrate responses in grapevine.](papers/abscisic-acid-signaling-is-associated-with-nitrate-accumulation-and-low-nitrate-responses-)
 
 - [An auxin receptor CmaTIR1/AFB5 underlying a major fruit number QTL interacts with CmaNPF3.1 in Cucurbita maxima.](papers/an-auxin-receptor-cmatir1-afb5-underlying-a-major-fruit-number-qtl-interacts-with-cmanpf3-)
 
