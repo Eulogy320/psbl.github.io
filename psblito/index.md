@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-06 · **Archive:** 23 papers · **Analyzed:** 23 · **Pending:** 0
+**Last updated:** 2026-12-06 · **Archive:** 24 papers · **Analyzed:** 24 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Nitrate Regulates Anchor Root Development.](papers/nitrate-regulates-anchor-root-development)
+### [System-wide identification and regulatory network analysis of m⁶A-APA associated genes in Arabidopsis Thaliana.](papers/system-wide-identification-and-regulatory-network-analysis-of-m-a-apa-associated-genes-in-)
 
-**Analyzed** · Plant, cell & environment (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43076212/)
+**Analyzed** · BMC plant biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43073730/)
 
 ## Complete archive
 
@@ -48,6 +48,8 @@ Every analyzed paper remains available on its own page.
 - [Light-regulated CES associates with the FLC promoter and delays flowering in Arabidopsis.](papers/light-regulated-ces-associates-with-the-flc-promoter-and-delays-flowering-in-arabidopsis)
 
 - [Mechanistic insights into auxin and nitrogen acquisition in Arabidopsis, rice and soybean for sustainable agriculture.](papers/mechanistic-insights-into-auxin-and-nitrogen-acquisition-in-arabidopsis-rice-and-soybean-f)
+
+- [Nitrate Regulates Anchor Root Development.](papers/nitrate-regulates-anchor-root-development)
 
 - [Nitro-fatty acids and protein nitroalkylation in roots across Arabidopsis plant development.](papers/nitro-fatty-acids-and-protein-nitroalkylation-in-roots-across-arabidopsis-plant-developmen)
 
