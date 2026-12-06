@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-05 · **Archive:** 21 papers · **Analyzed:** 21 · **Pending:** 0
+**Last updated:** 2026-12-06 · **Archive:** 22 papers · **Analyzed:** 22 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Colletotrichum sp. H8-derived volatile organic compounds reshape Arabidopsis root system architecture associated with auxin-related responses.](papers/colletotrichum-sp-h8-derived-volatile-organic-compounds-reshape-arabidopsis-root-system-ar)
+### [Ultrashort-chain per- and polyfluoroalkyl substance (PFAS) trifluoroacetic acid triggers phytotoxicity via disrupting nitrogen and phosphorus homeostasis and reprogramming phenylpropanoid metabolism.](papers/ultrashort-chain-per-and-polyfluoroalkyl-substance-pfas-trifluoroacetic-acid-triggers-phyt)
 
-**Analyzed** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43080630/)
+**Analyzed** · Journal of hazardous materials (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43142876/)
 
 ## Complete archive
 
@@ -30,6 +30,8 @@ Every analyzed paper remains available on its own page.
 - [ATP and ethylene correlate with reduced pollen bioenergetics and accelerated stigma senescence under phosphorus starvation.](papers/atp-and-ethylene-correlate-with-reduced-pollen-bioenergetics-and-accelerated-stigma-senesc)
 
 - [Biochar Enhances Drought Tolerance of Arabidopsis: Potential Links to Plant Water Status and Jasmonic Acid-Related Transcriptional Modulation.](papers/biochar-enhances-drought-tolerance-of-arabidopsis-potential-links-to-plant-water-status-an)
+
+- [Colletotrichum sp. H8-derived volatile organic compounds reshape Arabidopsis root system architecture associated with auxin-related responses.](papers/colletotrichum-sp-h8-derived-volatile-organic-compounds-reshape-arabidopsis-root-system-ar)
 
 - [Comprehensive analysis of WUSCHEL-related homeobox family in Chosenia arbutifolia (Pall.) A. Skv.: characterization, structure, evolutionary insights, and expression profiles.](papers/comprehensive-analysis-of-wuschel-related-homeobox-family-in-chosenia-arbutifolia-pall-a-s)
 
