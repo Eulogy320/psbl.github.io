@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-06 · **Archive:** 22 papers · **Analyzed:** 22 · **Pending:** 0
+**Last updated:** 2026-12-06 · **Archive:** 23 papers · **Analyzed:** 23 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Ultrashort-chain per- and polyfluoroalkyl substance (PFAS) trifluoroacetic acid triggers phytotoxicity via disrupting nitrogen and phosphorus homeostasis and reprogramming phenylpropanoid metabolism.](papers/ultrashort-chain-per-and-polyfluoroalkyl-substance-pfas-trifluoroacetic-acid-triggers-phyt)
+### [Nitrate Regulates Anchor Root Development.](papers/nitrate-regulates-anchor-root-development)
 
-**Analyzed** · Journal of hazardous materials (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43142876/)
+**Analyzed** · Plant, cell & environment (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43076212/)
 
 ## Complete archive
 
@@ -64,5 +64,7 @@ Every analyzed paper remains available on its own page.
 - [Thermodynamically programmed nanodelivery system enables temperature-encoded microRNA gene regulation in plants.](papers/thermodynamically-programmed-nanodelivery-system-enables-temperature-encoded-microrna-gene)
 
 - [Transcriptome data of alkaline bicarbonate stress-treated Arabidopsis showing altered expression of nitrate, phosphate and sulphate transporter genes.](papers/transcriptome-data-of-alkaline-bicarbonate-stress-treated-arabidopsis-showing-altered-expr)
+
+- [Ultrashort-chain per- and polyfluoroalkyl substance (PFAS) trifluoroacetic acid triggers phytotoxicity via disrupting nitrogen and phosphorus homeostasis and reprogramming phenylpropanoid metabolism.](papers/ultrashort-chain-per-and-polyfluoroalkyl-substance-pfas-trifluoroacetic-acid-triggers-phyt)
 
 {% include button.html link="research" text="Back to research" icon="fa-solid fa-arrow-left" style="bare" %}
