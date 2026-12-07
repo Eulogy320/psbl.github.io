@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-07 · **Archive:** 26 papers · **Analyzed:** 26 · **Pending:** 0
+**Last updated:** 2026-12-07 · **Archive:** 27 papers · **Analyzed:** 27 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Liquid-Liquid Phase Separation in Plant Flowering: From Transcriptional Condensates to Environmental Responses.](papers/liquid-liquid-phase-separation-in-plant-flowering-from-transcriptional-condensates-to-envi)
+### [The Transcription Factor GhMYB4 Plays a Positive Regulatory Role in the Gossypium hirsutum Drought Stress Response by Interacting With the GhMYB6, GhWRKY44 and GhLBD42 Proteins and Regulating the Downstream Gene GhERF109.](papers/the-transcription-factor-ghmyb4-plays-a-positive-regulatory-role-in-the-gossypium-hirsutum)
 
-**Analyzed** · Plant, cell & environment (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43146410/)
+**Analyzed** · Plant, cell & environment (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43146627/)
 
 ## Complete archive
 
@@ -48,6 +48,8 @@ Every analyzed paper remains available on its own page.
 - [Iron-Sulfur Nanonutrition by FeS2 Nanoparticles Alleviates Iron Deficiency in Plants.](papers/iron-sulfur-nanonutrition-by-fes2-nanoparticles-alleviates-iron-deficiency-in-plants)
 
 - [Light-regulated CES associates with the FLC promoter and delays flowering in Arabidopsis.](papers/light-regulated-ces-associates-with-the-flc-promoter-and-delays-flowering-in-arabidopsis)
+
+- [Liquid-Liquid Phase Separation in Plant Flowering: From Transcriptional Condensates to Environmental Responses.](papers/liquid-liquid-phase-separation-in-plant-flowering-from-transcriptional-condensates-to-envi)
 
 - [Mechanistic insights into auxin and nitrogen acquisition in Arabidopsis, rice and soybean for sustainable agriculture.](papers/mechanistic-insights-into-auxin-and-nitrogen-acquisition-in-arabidopsis-rice-and-soybean-f)
 
