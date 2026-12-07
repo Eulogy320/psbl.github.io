@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-07 · **Archive:** 25 papers · **Analyzed:** 25 · **Pending:** 0
+**Last updated:** 2026-12-07 · **Archive:** 26 papers · **Analyzed:** 26 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Discovery of Functional Phosphotriesterase-like AHL Lactonases in Neobacillus Reveals a Novel Quorum-quenching Mechanism in the Bacillus Lineage.](papers/discovery-of-functional-phosphotriesterase-like-ahl-lactonases-in-neobacillus-reveals-a-no)
+### [Liquid-Liquid Phase Separation in Plant Flowering: From Transcriptional Condensates to Environmental Responses.](papers/liquid-liquid-phase-separation-in-plant-flowering-from-transcriptional-condensates-to-envi)
 
-**Analyzed** · Microbes and environments (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43144939/)
+**Analyzed** · Plant, cell & environment (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43146410/)
 
 ## Complete archive
 
@@ -34,6 +34,8 @@ Every analyzed paper remains available on its own page.
 - [Colletotrichum sp. H8-derived volatile organic compounds reshape Arabidopsis root system architecture associated with auxin-related responses.](papers/colletotrichum-sp-h8-derived-volatile-organic-compounds-reshape-arabidopsis-root-system-ar)
 
 - [Comprehensive analysis of WUSCHEL-related homeobox family in Chosenia arbutifolia (Pall.) A. Skv.: characterization, structure, evolutionary insights, and expression profiles.](papers/comprehensive-analysis-of-wuschel-related-homeobox-family-in-chosenia-arbutifolia-pall-a-s)
+
+- [Discovery of Functional Phosphotriesterase-like AHL Lactonases in Neobacillus Reveals a Novel Quorum-quenching Mechanism in the Bacillus Lineage.](papers/discovery-of-functional-phosphotriesterase-like-ahl-lactonases-in-neobacillus-reveals-a-no)
 
 - [Functional Characterization of Auxin-Responsive Genes MhSAUR1 and MhSAUR5 in Promoting Plant Growth.](papers/functional-characterization-of-auxin-responsive-genes-mhsaur1-and-mhsaur5-in-promoting-pla)
 
