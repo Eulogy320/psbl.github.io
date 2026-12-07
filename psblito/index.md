@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-06 · **Archive:** 24 papers · **Analyzed:** 24 · **Pending:** 0
+**Last updated:** 2026-12-07 · **Archive:** 25 papers · **Analyzed:** 25 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [System-wide identification and regulatory network analysis of m⁶A-APA associated genes in Arabidopsis Thaliana.](papers/system-wide-identification-and-regulatory-network-analysis-of-m-a-apa-associated-genes-in-)
+### [Discovery of Functional Phosphotriesterase-like AHL Lactonases in Neobacillus Reveals a Novel Quorum-quenching Mechanism in the Bacillus Lineage.](papers/discovery-of-functional-phosphotriesterase-like-ahl-lactonases-in-neobacillus-reveals-a-no)
 
-**Analyzed** · BMC plant biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43073730/)
+**Analyzed** · Microbes and environments (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43144939/)
 
 ## Complete archive
 
@@ -58,6 +58,8 @@ Every analyzed paper remains available on its own page.
 - [Phytosulfokine-PSKR1 module directly phosphorylates SLAC1 and enhances its channel activity to promote stomatal closure and drought tolerance in Arabidopsis.](papers/phytosulfokine-pskr1-module-directly-phosphorylates-slac1-and-enhances-its-channel-activit)
 
 - [RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in Arabidopsis thaliana and Marchantia polymorpha.](papers/rst1-a-conserved-regulator-of-endomembrane-trafficking-modulates-plant-growth-and-developm)
+
+- [System-wide identification and regulatory network analysis of m⁶A-APA associated genes in Arabidopsis Thaliana.](papers/system-wide-identification-and-regulatory-network-analysis-of-m-a-apa-associated-genes-in-)
 
 - [The polyglutamine repeat length in PIF7 provides a thermosensory output in Arabidopsis.](papers/the-polyglutamine-repeat-length-in-pif7-provides-a-thermosensory-output-in-arabidopsis)
 
