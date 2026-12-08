@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-07 · **Archive:** 27 papers · **Analyzed:** 27 · **Pending:** 0
+**Last updated:** 2026-12-08 · **Archive:** 28 papers · **Analyzed:** 28 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [The Transcription Factor GhMYB4 Plays a Positive Regulatory Role in the Gossypium hirsutum Drought Stress Response by Interacting With the GhMYB6, GhWRKY44 and GhLBD42 Proteins and Regulating the Downstream Gene GhERF109.](papers/the-transcription-factor-ghmyb4-plays-a-positive-regulatory-role-in-the-gossypium-hirsutum)
+### [Integrative characterization of two novel Methylobacterium species from Argentina expands the diversity of plant-associated methylotrophs.](papers/integrative-characterization-of-two-novel-methylobacterium-species-from-argentina-expands-)
 
-**Analyzed** · Plant, cell & environment (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43146627/)
+**Analyzed** · Plant physiology and biochemistry : PPB (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43067302/)
 
 ## Complete archive
 
@@ -68,6 +68,8 @@ Every analyzed paper remains available on its own page.
 - [The polyglutamine repeat length in PIF7 provides a thermosensory output in Arabidopsis.](papers/the-polyglutamine-repeat-length-in-pif7-provides-a-thermosensory-output-in-arabidopsis)
 
 - [The S-acyltransferase PAT7 regulates ROP6 activity and nanodomain dynamics during auxin signaling.](papers/the-s-acyltransferase-pat7-regulates-rop6-activity-and-nanodomain-dynamics-during-auxin-si)
+
+- [The Transcription Factor GhMYB4 Plays a Positive Regulatory Role in the Gossypium hirsutum Drought Stress Response by Interacting With the GhMYB6, GhWRKY44 and GhLBD42 Proteins and Regulating the Downstream Gene GhERF109.](papers/the-transcription-factor-ghmyb4-plays-a-positive-regulatory-role-in-the-gossypium-hirsutum)
 
 - [Thermodynamically programmed nanodelivery system enables temperature-encoded microRNA gene regulation in plants.](papers/thermodynamically-programmed-nanodelivery-system-enables-temperature-encoded-microrna-gene)
 
