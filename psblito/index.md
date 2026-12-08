@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-08 · **Archive:** 28 papers · **Analyzed:** 28 · **Pending:** 0
+**Last updated:** 2026-12-08 · **Archive:** 29 papers · **Analyzed:** 29 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Integrative characterization of two novel Methylobacterium species from Argentina expands the diversity of plant-associated methylotrophs.](papers/integrative-characterization-of-two-novel-methylobacterium-species-from-argentina-expands-)
+### [Overexpression of Camellia oleifera CoRVE1 enhances drought tolerance in transgenic Arabidopsis thaliana.](papers/overexpression-of-camellia-oleifera-corve1-enhances-drought-tolerance-in-transgenic-arabid)
 
-**Analyzed** · Plant physiology and biochemistry : PPB (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43067302/)
+**Analyzed** · BMC plant biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43150014/)
 
 ## Complete archive
 
@@ -44,6 +44,8 @@ Every analyzed paper remains available on its own page.
 - [Genome-wide identification of BAM gene family in soybean and functional analysis of GmBAM3 under low-temperature stress.](papers/genome-wide-identification-of-bam-gene-family-in-soybean-and-functional-analysis-of-gmbam3)
 
 - [Genome-wide identification of the B3 superfamily in peach and functional analysis of PpREM72 involvement in petal size regulation.](papers/genome-wide-identification-of-the-b3-superfamily-in-peach-and-functional-analysis-of-pprem)
+
+- [Integrative characterization of two novel Methylobacterium species from Argentina expands the diversity of plant-associated methylotrophs.](papers/integrative-characterization-of-two-novel-methylobacterium-species-from-argentina-expands-)
 
 - [Iron-Sulfur Nanonutrition by FeS2 Nanoparticles Alleviates Iron Deficiency in Plants.](papers/iron-sulfur-nanonutrition-by-fes2-nanoparticles-alleviates-iron-deficiency-in-plants)
 
