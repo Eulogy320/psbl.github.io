@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-08 · **Archive:** 30 papers · **Analyzed:** 30 · **Pending:** 0
+**Last updated:** 2026-12-09 · **Archive:** 31 papers · **Analyzed:** 31 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [MuMYB116 confers salt tolerance in mulberry through a hormone-Ca2+ regulatory network.](papers/mumyb116-confers-salt-tolerance-in-mulberry-through-a-hormone-ca2-regulatory-network)
+### [Antagonism between sugar-dependent O-fucosylation and BIN2-mediated phosphorylation regulates metabolism and growth in Arabidopsis.](papers/antagonism-between-sugar-dependent-o-fucosylation-and-bin2-mediated-phosphorylation-regula)
 
-**Analyzed** · Forestry research (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43061138/)
+**Analyzed** · bioRxiv : the preprint server for biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43059773/)
 
 ## Complete archive
 
@@ -54,6 +54,8 @@ Every analyzed paper remains available on its own page.
 - [Liquid-Liquid Phase Separation in Plant Flowering: From Transcriptional Condensates to Environmental Responses.](papers/liquid-liquid-phase-separation-in-plant-flowering-from-transcriptional-condensates-to-envi)
 
 - [Mechanistic insights into auxin and nitrogen acquisition in Arabidopsis, rice and soybean for sustainable agriculture.](papers/mechanistic-insights-into-auxin-and-nitrogen-acquisition-in-arabidopsis-rice-and-soybean-f)
+
+- [MuMYB116 confers salt tolerance in mulberry through a hormone-Ca2+ regulatory network.](papers/mumyb116-confers-salt-tolerance-in-mulberry-through-a-hormone-ca2-regulatory-network)
 
 - [Nitrate Regulates Anchor Root Development.](papers/nitrate-regulates-anchor-root-development)
 
