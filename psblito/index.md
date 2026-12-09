@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-09 · **Archive:** 31 papers · **Analyzed:** 31 · **Pending:** 0
+**Last updated:** 2026-12-09 · **Archive:** 32 papers · **Analyzed:** 32 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Antagonism between sugar-dependent O-fucosylation and BIN2-mediated phosphorylation regulates metabolism and growth in Arabidopsis.](papers/antagonism-between-sugar-dependent-o-fucosylation-and-bin2-mediated-phosphorylation-regula)
+### [Induction of betacyanin biosynthesis in roots enhances aluminum tolerance in Arabidopsis and rice.](papers/induction-of-betacyanin-biosynthesis-in-roots-enhances-aluminum-tolerance-in-arabidopsis-a)
 
-**Analyzed** · bioRxiv : the preprint server for biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43059773/)
+**Analyzed** · Gene (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43154410/)
 
 ## Complete archive
 
@@ -26,6 +26,8 @@ Every analyzed paper remains available on its own page.
 - [Abscisic acid signaling is associated with nitrate accumulation and low nitrate responses in grapevine.](papers/abscisic-acid-signaling-is-associated-with-nitrate-accumulation-and-low-nitrate-responses-)
 
 - [An auxin receptor CmaTIR1/AFB5 underlying a major fruit number QTL interacts with CmaNPF3.1 in Cucurbita maxima.](papers/an-auxin-receptor-cmatir1-afb5-underlying-a-major-fruit-number-qtl-interacts-with-cmanpf3-)
+
+- [Antagonism between sugar-dependent O-fucosylation and BIN2-mediated phosphorylation regulates metabolism and growth in Arabidopsis.](papers/antagonism-between-sugar-dependent-o-fucosylation-and-bin2-mediated-phosphorylation-regula)
 
 - [ATP and ethylene correlate with reduced pollen bioenergetics and accelerated stigma senescence under phosphorus starvation.](papers/atp-and-ethylene-correlate-with-reduced-pollen-bioenergetics-and-accelerated-stigma-senesc)
 
