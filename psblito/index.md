@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-09 · **Archive:** 32 papers · **Analyzed:** 32 · **Pending:** 0
+**Last updated:** 2026-12-09 · **Archive:** 33 papers · **Analyzed:** 33 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Induction of betacyanin biosynthesis in roots enhances aluminum tolerance in Arabidopsis and rice.](papers/induction-of-betacyanin-biosynthesis-in-roots-enhances-aluminum-tolerance-in-arabidopsis-a)
+### [The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module.](papers/the-g-subunit-agg1-modulates-phosphate-starvation-responses-through-the-spx4-phr1-module)
 
-**Analyzed** · Gene (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43154410/)
+**Analyzed** · Proceedings of the National Academy of Sciences of the United States of America (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43159272/)
 
 ## Complete archive
 
@@ -46,6 +46,8 @@ Every analyzed paper remains available on its own page.
 - [Genome-wide identification of BAM gene family in soybean and functional analysis of GmBAM3 under low-temperature stress.](papers/genome-wide-identification-of-bam-gene-family-in-soybean-and-functional-analysis-of-gmbam3)
 
 - [Genome-wide identification of the B3 superfamily in peach and functional analysis of PpREM72 involvement in petal size regulation.](papers/genome-wide-identification-of-the-b3-superfamily-in-peach-and-functional-analysis-of-pprem)
+
+- [Induction of betacyanin biosynthesis in roots enhances aluminum tolerance in Arabidopsis and rice.](papers/induction-of-betacyanin-biosynthesis-in-roots-enhances-aluminum-tolerance-in-arabidopsis-a)
 
 - [Integrative characterization of two novel Methylobacterium species from Argentina expands the diversity of plant-associated methylotrophs.](papers/integrative-characterization-of-two-novel-methylobacterium-species-from-argentina-expands-)
 
