@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-10 · **Archive:** 35 papers · **Analyzed:** 35 · **Pending:** 0
+**Last updated:** 2026-12-10 · **Archive:** 36 papers · **Analyzed:** 36 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Landscape dynamic network biomarker analysis pinpoints nitrogen-induced transition states in the transcriptome of Arabidopsis thaliana.](papers/landscape-dynamic-network-biomarker-analysis-pinpoints-nitrogen-induced-transition-states-)
+### [Trehalose 6-phosphate-sensing proteins couple sucrose availability to plant growth.](papers/trehalose-6-phosphate-sensing-proteins-couple-sucrose-availability-to-plant-growth)
 
-**Analyzed** · Plant molecular biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43058322/)
+**Analyzed** · Science (New York, N.Y.) (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43165624/)
 
 ## Complete archive
 
@@ -54,6 +54,8 @@ Every analyzed paper remains available on its own page.
 - [Integrative characterization of two novel Methylobacterium species from Argentina expands the diversity of plant-associated methylotrophs.](papers/integrative-characterization-of-two-novel-methylobacterium-species-from-argentina-expands-)
 
 - [Iron-Sulfur Nanonutrition by FeS2 Nanoparticles Alleviates Iron Deficiency in Plants.](papers/iron-sulfur-nanonutrition-by-fes2-nanoparticles-alleviates-iron-deficiency-in-plants)
+
+- [Landscape dynamic network biomarker analysis pinpoints nitrogen-induced transition states in the transcriptome of Arabidopsis thaliana.](papers/landscape-dynamic-network-biomarker-analysis-pinpoints-nitrogen-induced-transition-states-)
 
 - [Light-regulated CES associates with the FLC promoter and delays flowering in Arabidopsis.](papers/light-regulated-ces-associates-with-the-flc-promoter-and-delays-flowering-in-arabidopsis)
 
