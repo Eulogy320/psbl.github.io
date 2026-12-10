@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-09 · **Archive:** 33 papers · **Analyzed:** 33 · **Pending:** 0
+**Last updated:** 2026-12-10 · **Archive:** 34 papers · **Analyzed:** 34 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module.](papers/the-g-subunit-agg1-modulates-phosphate-starvation-responses-through-the-spx4-phr1-module)
+### [A three-tier screening pipeline for identifying plant immune inducers and growth promoters from marine microbial metabolite libraries.](papers/a-three-tier-screening-pipeline-for-identifying-plant-immune-inducers-and-growth-promoters)
 
-**Analyzed** · Proceedings of the National Academy of Sciences of the United States of America (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43159272/)
+**Analyzed** · Pest management science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43059191/)
 
 ## Complete archive
 
@@ -74,6 +74,8 @@ Every analyzed paper remains available on its own page.
 - [RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in Arabidopsis thaliana and Marchantia polymorpha.](papers/rst1-a-conserved-regulator-of-endomembrane-trafficking-modulates-plant-growth-and-developm)
 
 - [System-wide identification and regulatory network analysis of m⁶A-APA associated genes in Arabidopsis Thaliana.](papers/system-wide-identification-and-regulatory-network-analysis-of-m-a-apa-associated-genes-in-)
+
+- [The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module.](papers/the-g-subunit-agg1-modulates-phosphate-starvation-responses-through-the-spx4-phr1-module)
 
 - [The polyglutamine repeat length in PIF7 provides a thermosensory output in Arabidopsis.](papers/the-polyglutamine-repeat-length-in-pif7-provides-a-thermosensory-output-in-arabidopsis)
 
