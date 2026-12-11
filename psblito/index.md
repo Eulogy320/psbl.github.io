@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-11 · **Archive:** 38 papers · **Analyzed:** 38 · **Pending:** 0
+**Last updated:** 2026-12-11 · **Archive:** 39 papers · **Analyzed:** 39 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Shade limits nitrate uptake through ERF4-dependent repression of NRT1.1 in Arabidopsis and maize.](papers/shade-limits-nitrate-uptake-through-erf4-dependent-repression-of-nrt1-1-in-arabidopsis-and)
+### [Identification of the BRD gene family in Fragaria × ananassa and functional characterization of FaGTE1 under drought stress.](papers/identification-of-the-brd-gene-family-in-fragaria-ananassa-and-functional-characterization)
 
-**Analyzed** · Molecular plant (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43168153/)
+**Analyzed** · Plant cell reports (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43170983/)
 
 ## Complete archive
 
@@ -76,6 +76,8 @@ Every analyzed paper remains available on its own page.
 - [Phytosulfokine-PSKR1 module directly phosphorylates SLAC1 and enhances its channel activity to promote stomatal closure and drought tolerance in Arabidopsis.](papers/phytosulfokine-pskr1-module-directly-phosphorylates-slac1-and-enhances-its-channel-activit)
 
 - [RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in Arabidopsis thaliana and Marchantia polymorpha.](papers/rst1-a-conserved-regulator-of-endomembrane-trafficking-modulates-plant-growth-and-developm)
+
+- [Shade limits nitrate uptake through ERF4-dependent repression of NRT1.1 in Arabidopsis and maize.](papers/shade-limits-nitrate-uptake-through-erf4-dependent-repression-of-nrt1-1-in-arabidopsis-and)
 
 - [System-wide identification and regulatory network analysis of m⁶A-APA associated genes in Arabidopsis Thaliana.](papers/system-wide-identification-and-regulatory-network-analysis-of-m-a-apa-associated-genes-in-)
 
