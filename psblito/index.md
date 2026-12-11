@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-10 · **Archive:** 36 papers · **Analyzed:** 36 · **Pending:** 0
+**Last updated:** 2026-12-11 · **Archive:** 37 papers · **Analyzed:** 37 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Trehalose 6-phosphate-sensing proteins couple sucrose availability to plant growth.](papers/trehalose-6-phosphate-sensing-proteins-couple-sucrose-availability-to-plant-growth)
+### [The proteotoxicity of azetidine-2-carboxylic acid is associated with reactive oxygen species accumulation.](papers/the-proteotoxicity-of-azetidine-2-carboxylic-acid-is-associated-with-reactive-oxygen-speci)
 
-**Analyzed** · Science (New York, N.Y.) (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43165624/)
+**Analyzed** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43163309/)
 
 ## Complete archive
 
@@ -90,6 +90,8 @@ Every analyzed paper remains available on its own page.
 - [Thermodynamically programmed nanodelivery system enables temperature-encoded microRNA gene regulation in plants.](papers/thermodynamically-programmed-nanodelivery-system-enables-temperature-encoded-microrna-gene)
 
 - [Transcriptome data of alkaline bicarbonate stress-treated Arabidopsis showing altered expression of nitrate, phosphate and sulphate transporter genes.](papers/transcriptome-data-of-alkaline-bicarbonate-stress-treated-arabidopsis-showing-altered-expr)
+
+- [Trehalose 6-phosphate-sensing proteins couple sucrose availability to plant growth.](papers/trehalose-6-phosphate-sensing-proteins-couple-sucrose-availability-to-plant-growth)
 
 - [Ultrashort-chain per- and polyfluoroalkyl substance (PFAS) trifluoroacetic acid triggers phytotoxicity via disrupting nitrogen and phosphorus homeostasis and reprogramming phenylpropanoid metabolism.](papers/ultrashort-chain-per-and-polyfluoroalkyl-substance-pfas-trifluoroacetic-acid-triggers-phyt)
 
