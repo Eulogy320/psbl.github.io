@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-11 · **Archive:** 37 papers · **Analyzed:** 37 · **Pending:** 0
+**Last updated:** 2026-12-11 · **Archive:** 38 papers · **Analyzed:** 38 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [The proteotoxicity of azetidine-2-carboxylic acid is associated with reactive oxygen species accumulation.](papers/the-proteotoxicity-of-azetidine-2-carboxylic-acid-is-associated-with-reactive-oxygen-speci)
+### [Shade limits nitrate uptake through ERF4-dependent repression of NRT1.1 in Arabidopsis and maize.](papers/shade-limits-nitrate-uptake-through-erf4-dependent-repression-of-nrt1-1-in-arabidopsis-and)
 
-**Analyzed** · Frontiers in plant science (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43163309/)
+**Analyzed** · Molecular plant (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43168153/)
 
 ## Complete archive
 
@@ -82,6 +82,8 @@ Every analyzed paper remains available on its own page.
 - [The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module.](papers/the-g-subunit-agg1-modulates-phosphate-starvation-responses-through-the-spx4-phr1-module)
 
 - [The polyglutamine repeat length in PIF7 provides a thermosensory output in Arabidopsis.](papers/the-polyglutamine-repeat-length-in-pif7-provides-a-thermosensory-output-in-arabidopsis)
+
+- [The proteotoxicity of azetidine-2-carboxylic acid is associated with reactive oxygen species accumulation.](papers/the-proteotoxicity-of-azetidine-2-carboxylic-acid-is-associated-with-reactive-oxygen-speci)
 
 - [The S-acyltransferase PAT7 regulates ROP6 activity and nanodomain dynamics during auxin signaling.](papers/the-s-acyltransferase-pat7-regulates-rop6-activity-and-nanodomain-dynamics-during-auxin-si)
 
