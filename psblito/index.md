@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-11 · **Archive:** 39 papers · **Analyzed:** 39 · **Pending:** 0
+**Last updated:** 2026-12-12 · **Archive:** 40 papers · **Analyzed:** 40 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Identification of the BRD gene family in Fragaria × ananassa and functional characterization of FaGTE1 under drought stress.](papers/identification-of-the-brd-gene-family-in-fragaria-ananassa-and-functional-characterization)
+### [Cracking vacuolar fumarate and malate transport shows its function in Arabidopsis metabolism and growth.](papers/cracking-vacuolar-fumarate-and-malate-transport-shows-its-function-in-arabidopsis-metaboli)
 
-**Analyzed** · Plant cell reports (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43170983/)
+**Analyzed** · The New phytologist (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43058041/)
 
 ## Complete archive
 
@@ -48,6 +48,8 @@ Every analyzed paper remains available on its own page.
 - [Genome-wide identification of BAM gene family in soybean and functional analysis of GmBAM3 under low-temperature stress.](papers/genome-wide-identification-of-bam-gene-family-in-soybean-and-functional-analysis-of-gmbam3)
 
 - [Genome-wide identification of the B3 superfamily in peach and functional analysis of PpREM72 involvement in petal size regulation.](papers/genome-wide-identification-of-the-b3-superfamily-in-peach-and-functional-analysis-of-pprem)
+
+- [Identification of the BRD gene family in Fragaria × ananassa and functional characterization of FaGTE1 under drought stress.](papers/identification-of-the-brd-gene-family-in-fragaria-ananassa-and-functional-characterization)
 
 - [Induction of betacyanin biosynthesis in roots enhances aluminum tolerance in Arabidopsis and rice.](papers/induction-of-betacyanin-biosynthesis-in-roots-enhances-aluminum-tolerance-in-arabidopsis-a)
 
