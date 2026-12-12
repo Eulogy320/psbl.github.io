@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-12 · **Archive:** 40 papers · **Analyzed:** 40 · **Pending:** 0
+**Last updated:** 2026-12-12 · **Archive:** 41 papers · **Analyzed:** 41 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Cracking vacuolar fumarate and malate transport shows its function in Arabidopsis metabolism and growth.](papers/cracking-vacuolar-fumarate-and-malate-transport-shows-its-function-in-arabidopsis-metaboli)
+### [Protein O-Glucosylation in Plants: Identification of AtPoGluT1 and Chemoproteomic Profiling Its O-Glucoproteins in Arabidopsis.](papers/protein-o-glucosylation-in-plants-identification-of-atpoglut1-and-chemoproteomic-profiling)
 
-**Analyzed** · The New phytologist (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43058041/)
+**Analyzed** · The Plant cell (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43177791/)
 
 ## Complete archive
 
@@ -38,6 +38,8 @@ Every analyzed paper remains available on its own page.
 - [Colletotrichum sp. H8-derived volatile organic compounds reshape Arabidopsis root system architecture associated with auxin-related responses.](papers/colletotrichum-sp-h8-derived-volatile-organic-compounds-reshape-arabidopsis-root-system-ar)
 
 - [Comprehensive analysis of WUSCHEL-related homeobox family in Chosenia arbutifolia (Pall.) A. Skv.: characterization, structure, evolutionary insights, and expression profiles.](papers/comprehensive-analysis-of-wuschel-related-homeobox-family-in-chosenia-arbutifolia-pall-a-s)
+
+- [Cracking vacuolar fumarate and malate transport shows its function in Arabidopsis metabolism and growth.](papers/cracking-vacuolar-fumarate-and-malate-transport-shows-its-function-in-arabidopsis-metaboli)
 
 - [Discovery of Functional Phosphotriesterase-like AHL Lactonases in Neobacillus Reveals a Novel Quorum-quenching Mechanism in the Bacillus Lineage.](papers/discovery-of-functional-phosphotriesterase-like-ahl-lactonases-in-neobacillus-reveals-a-no)
 
