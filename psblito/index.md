@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-13 · **Archive:** 43 papers · **Analyzed:** 43 · **Pending:** 0
+**Last updated:** 2026-12-13 · **Archive:** 44 papers · **Analyzed:** 44 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Multiwalled Carbon Nanotubes Promote Adventitious Root Formation Through RBOH-Dependent Hydrogen Peroxide Signaling.](papers/multiwalled-carbon-nanotubes-promote-adventitious-root-formation-through-rboh-dependent-hy)
+### [Activation of YUC7-mediated auxin biosynthesis by PIF3 positively regulates hypocotyl elongation in Arabidopsis.](papers/activation-of-yuc7-mediated-auxin-biosynthesis-by-pif3-positively-regulates-hypocotyl-elon)
 
-**Analyzed** · Plants (Basel, Switzerland) (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43174123/)
+**Analyzed** · Plant cell reports (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43179306/)
 
 ## Complete archive
 
@@ -68,6 +68,8 @@ Every analyzed paper remains available on its own page.
 - [Liquid-Liquid Phase Separation in Plant Flowering: From Transcriptional Condensates to Environmental Responses.](papers/liquid-liquid-phase-separation-in-plant-flowering-from-transcriptional-condensates-to-envi)
 
 - [Mechanistic insights into auxin and nitrogen acquisition in Arabidopsis, rice and soybean for sustainable agriculture.](papers/mechanistic-insights-into-auxin-and-nitrogen-acquisition-in-arabidopsis-rice-and-soybean-f)
+
+- [Multiwalled Carbon Nanotubes Promote Adventitious Root Formation Through RBOH-Dependent Hydrogen Peroxide Signaling.](papers/multiwalled-carbon-nanotubes-promote-adventitious-root-formation-through-rboh-dependent-hy)
 
 - [MuMYB116 confers salt tolerance in mulberry through a hormone-Ca2+ regulatory network.](papers/mumyb116-confers-salt-tolerance-in-mulberry-through-a-hormone-ca2-regulatory-network)
 
