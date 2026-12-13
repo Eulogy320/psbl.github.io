@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-13 · **Archive:** 44 papers · **Analyzed:** 44 · **Pending:** 0
+**Last updated:** 2026-12-13 · **Archive:** 45 papers · **Analyzed:** 45 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Activation of YUC7-mediated auxin biosynthesis by PIF3 positively regulates hypocotyl elongation in Arabidopsis.](papers/activation-of-yuc7-mediated-auxin-biosynthesis-by-pif3-positively-regulates-hypocotyl-elon)
+### [Molecular and Immunological Labeling of the Cell Wall in Marchantia polymorpha.](papers/molecular-and-immunological-labeling-of-the-cell-wall-in-marchantia-polymorpha)
 
-**Analyzed** · Plant cell reports (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43179306/)
+**Analyzed** · Cold Spring Harbor protocols (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43057887/)
 
 ## Complete archive
 
@@ -26,6 +26,8 @@ Every analyzed paper remains available on its own page.
 - [A three-tier screening pipeline for identifying plant immune inducers and growth promoters from marine microbial metabolite libraries.](papers/a-three-tier-screening-pipeline-for-identifying-plant-immune-inducers-and-growth-promoters)
 
 - [Abscisic acid signaling is associated with nitrate accumulation and low nitrate responses in grapevine.](papers/abscisic-acid-signaling-is-associated-with-nitrate-accumulation-and-low-nitrate-responses-)
+
+- [Activation of YUC7-mediated auxin biosynthesis by PIF3 positively regulates hypocotyl elongation in Arabidopsis.](papers/activation-of-yuc7-mediated-auxin-biosynthesis-by-pif3-positively-regulates-hypocotyl-elon)
 
 - [An auxin receptor CmaTIR1/AFB5 underlying a major fruit number QTL interacts with CmaNPF3.1 in Cucurbita maxima.](papers/an-auxin-receptor-cmatir1-afb5-underlying-a-major-fruit-number-qtl-interacts-with-cmanpf3-)
 
