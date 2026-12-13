@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-12 · **Archive:** 42 papers · **Analyzed:** 42 · **Pending:** 0
+**Last updated:** 2026-12-13 · **Archive:** 43 papers · **Analyzed:** 43 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [ERF109 coordinates chilling-induced root meristem cell death and post-stress recovery.](papers/erf109-coordinates-chilling-induced-root-meristem-cell-death-and-post-stress-recovery)
+### [Multiwalled Carbon Nanotubes Promote Adventitious Root Formation Through RBOH-Dependent Hydrogen Peroxide Signaling.](papers/multiwalled-carbon-nanotubes-promote-adventitious-root-formation-through-rboh-dependent-hy)
 
-**Analyzed** · The Plant cell (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43177782/)
+**Analyzed** · Plants (Basel, Switzerland) (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43174123/)
 
 ## Complete archive
 
@@ -42,6 +42,8 @@ Every analyzed paper remains available on its own page.
 - [Cracking vacuolar fumarate and malate transport shows its function in Arabidopsis metabolism and growth.](papers/cracking-vacuolar-fumarate-and-malate-transport-shows-its-function-in-arabidopsis-metaboli)
 
 - [Discovery of Functional Phosphotriesterase-like AHL Lactonases in Neobacillus Reveals a Novel Quorum-quenching Mechanism in the Bacillus Lineage.](papers/discovery-of-functional-phosphotriesterase-like-ahl-lactonases-in-neobacillus-reveals-a-no)
+
+- [ERF109 coordinates chilling-induced root meristem cell death and post-stress recovery.](papers/erf109-coordinates-chilling-induced-root-meristem-cell-death-and-post-stress-recovery)
 
 - [Functional Characterization of Auxin-Responsive Genes MhSAUR1 and MhSAUR5 in Promoting Plant Growth.](papers/functional-characterization-of-auxin-responsive-genes-mhsaur1-and-mhsaur5-in-promoting-pla)
 
