@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-14 · **Archive:** 46 papers · **Analyzed:** 46 · **Pending:** 0
+**Last updated:** 2026-12-14 · **Archive:** 47 papers · **Analyzed:** 47 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [CsZF-HD13, a Camellia sinensis ZF-HD family member, acts as a positive regulator to improve thermotolerance in heterologous transgenic Arabidopsis.](papers/cszf-hd13-a-camellia-sinensis-zf-hd-family-member-acts-as-a-positive-regulator-to-improve-)
+### [The miR164-NAC module differentially regulates drought and salt tolerance in creeping bentgrass.](papers/the-mir164-nac-module-differentially-regulates-drought-and-salt-tolerance-in-creeping-bent)
 
-**Analyzed** · Engineering in life sciences (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43053969/)
+**Analyzed** · Plant physiology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43053685/)
 
 ## Complete archive
 
@@ -42,6 +42,8 @@ Every analyzed paper remains available on its own page.
 - [Comprehensive analysis of WUSCHEL-related homeobox family in Chosenia arbutifolia (Pall.) A. Skv.: characterization, structure, evolutionary insights, and expression profiles.](papers/comprehensive-analysis-of-wuschel-related-homeobox-family-in-chosenia-arbutifolia-pall-a-s)
 
 - [Cracking vacuolar fumarate and malate transport shows its function in Arabidopsis metabolism and growth.](papers/cracking-vacuolar-fumarate-and-malate-transport-shows-its-function-in-arabidopsis-metaboli)
+
+- [CsZF-HD13, a Camellia sinensis ZF-HD family member, acts as a positive regulator to improve thermotolerance in heterologous transgenic Arabidopsis.](papers/cszf-hd13-a-camellia-sinensis-zf-hd-family-member-acts-as-a-positive-regulator-to-improve-)
 
 - [Discovery of Functional Phosphotriesterase-like AHL Lactonases in Neobacillus Reveals a Novel Quorum-quenching Mechanism in the Bacillus Lineage.](papers/discovery-of-functional-phosphotriesterase-like-ahl-lactonases-in-neobacillus-reveals-a-no)
 
