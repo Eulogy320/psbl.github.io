@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-13 · **Archive:** 45 papers · **Analyzed:** 45 · **Pending:** 0
+**Last updated:** 2026-12-14 · **Archive:** 46 papers · **Analyzed:** 46 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Molecular and Immunological Labeling of the Cell Wall in Marchantia polymorpha.](papers/molecular-and-immunological-labeling-of-the-cell-wall-in-marchantia-polymorpha)
+### [CsZF-HD13, a Camellia sinensis ZF-HD family member, acts as a positive regulator to improve thermotolerance in heterologous transgenic Arabidopsis.](papers/cszf-hd13-a-camellia-sinensis-zf-hd-family-member-acts-as-a-positive-regulator-to-improve-)
 
-**Analyzed** · Cold Spring Harbor protocols (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43057887/)
+**Analyzed** · Engineering in life sciences (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43053969/)
 
 ## Complete archive
 
@@ -70,6 +70,8 @@ Every analyzed paper remains available on its own page.
 - [Liquid-Liquid Phase Separation in Plant Flowering: From Transcriptional Condensates to Environmental Responses.](papers/liquid-liquid-phase-separation-in-plant-flowering-from-transcriptional-condensates-to-envi)
 
 - [Mechanistic insights into auxin and nitrogen acquisition in Arabidopsis, rice and soybean for sustainable agriculture.](papers/mechanistic-insights-into-auxin-and-nitrogen-acquisition-in-arabidopsis-rice-and-soybean-f)
+
+- [Molecular and Immunological Labeling of the Cell Wall in Marchantia polymorpha.](papers/molecular-and-immunological-labeling-of-the-cell-wall-in-marchantia-polymorpha)
 
 - [Multiwalled Carbon Nanotubes Promote Adventitious Root Formation Through RBOH-Dependent Hydrogen Peroxide Signaling.](papers/multiwalled-carbon-nanotubes-promote-adventitious-root-formation-through-rboh-dependent-hy)
 
