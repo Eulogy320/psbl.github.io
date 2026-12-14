@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-14 · **Archive:** 47 papers · **Analyzed:** 47 · **Pending:** 0
+**Last updated:** 2026-12-14 · **Archive:** 48 papers · **Analyzed:** 48 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [The miR164-NAC module differentially regulates drought and salt tolerance in creeping bentgrass.](papers/the-mir164-nac-module-differentially-regulates-drought-and-salt-tolerance-in-creeping-bent)
+### [CORNICHON HOMOLOG 5-dependent ER export of membrane cargoes in phosphate-starved Arabidopsis root as revealed by membrane proteomic analysis.](papers/cornichon-homolog-5-dependent-er-export-of-membrane-cargoes-in-phosphate-starved-arabidops)
 
-**Analyzed** · Plant physiology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43053685/)
+**Analyzed** · Plant physiology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43185880/)
 
 ## Complete archive
 
@@ -98,6 +98,8 @@ Every analyzed paper remains available on its own page.
 - [System-wide identification and regulatory network analysis of m⁶A-APA associated genes in Arabidopsis Thaliana.](papers/system-wide-identification-and-regulatory-network-analysis-of-m-a-apa-associated-genes-in-)
 
 - [The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module.](papers/the-g-subunit-agg1-modulates-phosphate-starvation-responses-through-the-spx4-phr1-module)
+
+- [The miR164-NAC module differentially regulates drought and salt tolerance in creeping bentgrass.](papers/the-mir164-nac-module-differentially-regulates-drought-and-salt-tolerance-in-creeping-bent)
 
 - [The polyglutamine repeat length in PIF7 provides a thermosensory output in Arabidopsis.](papers/the-polyglutamine-repeat-length-in-pif7-provides-a-thermosensory-output-in-arabidopsis)
 
