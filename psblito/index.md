@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-15 · **Archive:** 49 papers · **Analyzed:** 49 · **Pending:** 0
+**Last updated:** 2026-12-15 · **Archive:** 50 papers · **Analyzed:** 50 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Cooperative roles of three CrRLK1L family members in regulating plant growth and salt tolerance in Arabidopsis.](papers/cooperative-roles-of-three-crrlk1l-family-members-in-regulating-plant-growth-and-salt-tole)
+### [Species-specific adaptations to cadmium or zinc stress in the pseudometallophytes Arabidopsis halleri and Arabidopsis arenosa.](papers/species-specific-adaptations-to-cadmium-or-zinc-stress-in-the-pseudometallophytes-arabidop)
 
-**Analyzed** · Plant communications (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43053584/)
+**Analyzed** · Journal of hazardous materials (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43044557/)
 
 ## Complete archive
 
@@ -40,6 +40,8 @@ Every analyzed paper remains available on its own page.
 - [Colletotrichum sp. H8-derived volatile organic compounds reshape Arabidopsis root system architecture associated with auxin-related responses.](papers/colletotrichum-sp-h8-derived-volatile-organic-compounds-reshape-arabidopsis-root-system-ar)
 
 - [Comprehensive analysis of WUSCHEL-related homeobox family in Chosenia arbutifolia (Pall.) A. Skv.: characterization, structure, evolutionary insights, and expression profiles.](papers/comprehensive-analysis-of-wuschel-related-homeobox-family-in-chosenia-arbutifolia-pall-a-s)
+
+- [Cooperative roles of three CrRLK1L family members in regulating plant growth and salt tolerance in Arabidopsis.](papers/cooperative-roles-of-three-crrlk1l-family-members-in-regulating-plant-growth-and-salt-tole)
 
 - [CORNICHON HOMOLOG 5-dependent ER export of membrane cargoes in phosphate-starved Arabidopsis root as revealed by membrane proteomic analysis.](papers/cornichon-homolog-5-dependent-er-export-of-membrane-cargoes-in-phosphate-starved-arabidops)
 
