@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-17 · **Archive:** 52 papers · **Analyzed:** 52 · **Pending:** 0
+**Last updated:** 2026-12-17 · **Archive:** 53 papers · **Analyzed:** 53 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Promotion of chlorophagy at ER-chloroplast membrane contact sites by outer envelope protein OEP7.](papers/promotion-of-chlorophagy-at-er-chloroplast-membrane-contact-sites-by-outer-envelope-protei)
+### [HSFA1-LncRNA-WDR5a module promotes protein translation to enhance plant thermotolerance.](papers/hsfa1-lncrna-wdr5a-module-promotes-protein-translation-to-enhance-plant-thermotolerance)
 
-**Analyzed** · Current biology : CB (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43198522/)
+**Analyzed** · Science advances (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43197866/)
 
 ## Complete archive
 
@@ -92,6 +92,8 @@ Every analyzed paper remains available on its own page.
 - [Phosphorylation of HSFA6b by SnRK2.2 and SnRK2.3 promotes ABA-mediated drought tolerance in Arabidopsis.](papers/phosphorylation-of-hsfa6b-by-snrk2-2-and-snrk2-3-promotes-aba-mediated-drought-tolerance-i)
 
 - [Phytosulfokine-PSKR1 module directly phosphorylates SLAC1 and enhances its channel activity to promote stomatal closure and drought tolerance in Arabidopsis.](papers/phytosulfokine-pskr1-module-directly-phosphorylates-slac1-and-enhances-its-channel-activit)
+
+- [Promotion of chlorophagy at ER-chloroplast membrane contact sites by outer envelope protein OEP7.](papers/promotion-of-chlorophagy-at-er-chloroplast-membrane-contact-sites-by-outer-envelope-protei)
 
 - [Protein O-Glucosylation in Plants: Identification of AtPoGluT1 and Chemoproteomic Profiling Its O-Glucoproteins in Arabidopsis.](papers/protein-o-glucosylation-in-plants-identification-of-atpoglut1-and-chemoproteomic-profiling)
 
