@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-17 · **Archive:** 53 papers · **Analyzed:** 53 · **Pending:** 0
+**Last updated:** 2026-12-17 · **Archive:** 54 papers · **Analyzed:** 54 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [HSFA1-LncRNA-WDR5a module promotes protein translation to enhance plant thermotolerance.](papers/hsfa1-lncrna-wdr5a-module-promotes-protein-translation-to-enhance-plant-thermotolerance)
+### [PbrTIFY10A enhances cold tolerance in pear through modulation of antioxidant responses and CBF-related signaling.](papers/pbrtify10a-enhances-cold-tolerance-in-pear-through-modulation-of-antioxidant-responses-and)
 
-**Analyzed** · Science advances (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43197866/)
+**Analyzed** · Physiology and molecular biology of plants : an international journal of functional plant biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43201206/)
 
 ## Complete archive
 
@@ -60,6 +60,8 @@ Every analyzed paper remains available on its own page.
 - [Genome-wide identification of BAM gene family in soybean and functional analysis of GmBAM3 under low-temperature stress.](papers/genome-wide-identification-of-bam-gene-family-in-soybean-and-functional-analysis-of-gmbam3)
 
 - [Genome-wide identification of the B3 superfamily in peach and functional analysis of PpREM72 involvement in petal size regulation.](papers/genome-wide-identification-of-the-b3-superfamily-in-peach-and-functional-analysis-of-pprem)
+
+- [HSFA1-LncRNA-WDR5a module promotes protein translation to enhance plant thermotolerance.](papers/hsfa1-lncrna-wdr5a-module-promotes-protein-translation-to-enhance-plant-thermotolerance)
 
 - [Identification of the BRD gene family in Fragaria × ananassa and functional characterization of FaGTE1 under drought stress.](papers/identification-of-the-brd-gene-family-in-fragaria-ananassa-and-functional-characterization)
 
