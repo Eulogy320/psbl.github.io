@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-15 · **Archive:** 51 papers · **Analyzed:** 51 · **Pending:** 0
+**Last updated:** 2026-12-17 · **Archive:** 52 papers · **Analyzed:** 52 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [TaCBF2-TaERF13 regulates fatty acid and flavonoid metabolism to mediate cold tolerance in Thlaspi arvense.](papers/tacbf2-taerf13-regulates-fatty-acid-and-flavonoid-metabolism-to-mediate-cold-tolerance-in-)
+### [Promotion of chlorophagy at ER-chloroplast membrane contact sites by outer envelope protein OEP7.](papers/promotion-of-chlorophagy-at-er-chloroplast-membrane-contact-sites-by-outer-envelope-protei)
 
-**Analyzed** · Planta (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43190800/)
+**Analyzed** · Current biology : CB (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43198522/)
 
 ## Complete archive
 
@@ -102,6 +102,8 @@ Every analyzed paper remains available on its own page.
 - [Species-specific adaptations to cadmium or zinc stress in the pseudometallophytes Arabidopsis halleri and Arabidopsis arenosa.](papers/species-specific-adaptations-to-cadmium-or-zinc-stress-in-the-pseudometallophytes-arabidop)
 
 - [System-wide identification and regulatory network analysis of m⁶A-APA associated genes in Arabidopsis Thaliana.](papers/system-wide-identification-and-regulatory-network-analysis-of-m-a-apa-associated-genes-in-)
+
+- [TaCBF2-TaERF13 regulates fatty acid and flavonoid metabolism to mediate cold tolerance in Thlaspi arvense.](papers/tacbf2-taerf13-regulates-fatty-acid-and-flavonoid-metabolism-to-mediate-cold-tolerance-in-)
 
 - [The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module.](papers/the-g-subunit-agg1-modulates-phosphate-starvation-responses-through-the-spx4-phr1-module)
 
