@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-18 · **Archive:** 56 papers · **Analyzed:** 56 · **Pending:** 0
+**Last updated:** 2026-12-18 · **Archive:** 57 papers · **Analyzed:** 57 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [AtZSP1 promotes lignin biosynthesis via the MSBP complex.](papers/atzsp1-promotes-lignin-biosynthesis-via-the-msbp-complex)
+### [Bioassay for Exploring Plant-Bacteria Communication Mediated by Microbial Volatile Compounds.](papers/bioassay-for-exploring-plant-bacteria-communication-mediated-by-microbial-volatile-compoun)
 
-**Analyzed** · The Plant journal : for cell and molecular biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43197570/)
+**Analyzed** · Methods in molecular biology (Clifton, N.J.) (2027) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43210297/)
 
 ## Complete archive
 
@@ -36,6 +36,8 @@ Every analyzed paper remains available on its own page.
 - [Antagonism between sugar-dependent O-fucosylation and BIN2-mediated phosphorylation regulates metabolism and growth in Arabidopsis.](papers/antagonism-between-sugar-dependent-o-fucosylation-and-bin2-mediated-phosphorylation-regula)
 
 - [ATP and ethylene correlate with reduced pollen bioenergetics and accelerated stigma senescence under phosphorus starvation.](papers/atp-and-ethylene-correlate-with-reduced-pollen-bioenergetics-and-accelerated-stigma-senesc)
+
+- [AtZSP1 promotes lignin biosynthesis via the MSBP complex.](papers/atzsp1-promotes-lignin-biosynthesis-via-the-msbp-complex)
 
 - [Biochar Enhances Drought Tolerance of Arabidopsis: Potential Links to Plant Water Status and Jasmonic Acid-Related Transcriptional Modulation.](papers/biochar-enhances-drought-tolerance-of-arabidopsis-potential-links-to-plant-water-status-an)
 
