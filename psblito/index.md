@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-17 · **Archive:** 54 papers · **Analyzed:** 54 · **Pending:** 0
+**Last updated:** 2026-12-18 · **Archive:** 55 papers · **Analyzed:** 55 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [PbrTIFY10A enhances cold tolerance in pear through modulation of antioxidant responses and CBF-related signaling.](papers/pbrtify10a-enhances-cold-tolerance-in-pear-through-modulation-of-antioxidant-responses-and)
+### [A CRA2-CEPD shoot module promotes root nodulation competence in elevated CO2.](papers/a-cra2-cepd-shoot-module-promotes-root-nodulation-competence-in-elevated-co2)
 
-**Analyzed** · Physiology and molecular biology of plants : an international journal of functional plant biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43201206/)
+**Analyzed** · The New phytologist (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43206313/)
 
 ## Complete archive
 
@@ -90,6 +90,8 @@ Every analyzed paper remains available on its own page.
 - [Nitro-fatty acids and protein nitroalkylation in roots across Arabidopsis plant development.](papers/nitro-fatty-acids-and-protein-nitroalkylation-in-roots-across-arabidopsis-plant-developmen)
 
 - [Overexpression of Camellia oleifera CoRVE1 enhances drought tolerance in transgenic Arabidopsis thaliana.](papers/overexpression-of-camellia-oleifera-corve1-enhances-drought-tolerance-in-transgenic-arabid)
+
+- [PbrTIFY10A enhances cold tolerance in pear through modulation of antioxidant responses and CBF-related signaling.](papers/pbrtify10a-enhances-cold-tolerance-in-pear-through-modulation-of-antioxidant-responses-and)
 
 - [Phosphorylation of HSFA6b by SnRK2.2 and SnRK2.3 promotes ABA-mediated drought tolerance in Arabidopsis.](papers/phosphorylation-of-hsfa6b-by-snrk2-2-and-snrk2-3-promotes-aba-mediated-drought-tolerance-i)
 
