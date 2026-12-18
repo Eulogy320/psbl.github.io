@@ -11,17 +11,19 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-18 · **Archive:** 55 papers · **Analyzed:** 55 · **Pending:** 0
+**Last updated:** 2026-12-18 · **Archive:** 56 papers · **Analyzed:** 56 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [A CRA2-CEPD shoot module promotes root nodulation competence in elevated CO2.](papers/a-cra2-cepd-shoot-module-promotes-root-nodulation-competence-in-elevated-co2)
+### [AtZSP1 promotes lignin biosynthesis via the MSBP complex.](papers/atzsp1-promotes-lignin-biosynthesis-via-the-msbp-complex)
 
-**Analyzed** · The New phytologist (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43206313/)
+**Analyzed** · The Plant journal : for cell and molecular biology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43197570/)
 
 ## Complete archive
 
 Every analyzed paper remains available on its own page.
+
+- [A CRA2-CEPD shoot module promotes root nodulation competence in elevated CO2.](papers/a-cra2-cepd-shoot-module-promotes-root-nodulation-competence-in-elevated-co2)
 
 - [A three-tier screening pipeline for identifying plant immune inducers and growth promoters from marine microbial metabolite libraries.](papers/a-three-tier-screening-pipeline-for-identifying-plant-immune-inducers-and-growth-promoters)
 
