@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-18 · **Archive:** 57 papers · **Analyzed:** 57 · **Pending:** 0
+**Last updated:** 2026-12-19 · **Archive:** 58 papers · **Analyzed:** 58 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Bioassay for Exploring Plant-Bacteria Communication Mediated by Microbial Volatile Compounds.](papers/bioassay-for-exploring-plant-bacteria-communication-mediated-by-microbial-volatile-compoun)
+### [Functional characterization of the cotton R2R3-MYB transcription factor GhMYB114 in salt and osmotic stress responses.](papers/functional-characterization-of-the-cotton-r2r3-myb-transcription-factor-ghmyb114-in-salt-a)
 
-**Analyzed** · Methods in molecular biology (Clifton, N.J.) (2027) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43210297/)
+**Analyzed** · Plant physiology and biochemistry : PPB (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43211389/)
 
 ## Complete archive
 
@@ -38,6 +38,8 @@ Every analyzed paper remains available on its own page.
 - [ATP and ethylene correlate with reduced pollen bioenergetics and accelerated stigma senescence under phosphorus starvation.](papers/atp-and-ethylene-correlate-with-reduced-pollen-bioenergetics-and-accelerated-stigma-senesc)
 
 - [AtZSP1 promotes lignin biosynthesis via the MSBP complex.](papers/atzsp1-promotes-lignin-biosynthesis-via-the-msbp-complex)
+
+- [Bioassay for Exploring Plant-Bacteria Communication Mediated by Microbial Volatile Compounds.](papers/bioassay-for-exploring-plant-bacteria-communication-mediated-by-microbial-volatile-compoun)
 
 - [Biochar Enhances Drought Tolerance of Arabidopsis: Potential Links to Plant Water Status and Jasmonic Acid-Related Transcriptional Modulation.](papers/biochar-enhances-drought-tolerance-of-arabidopsis-potential-links-to-plant-water-status-an)
 
