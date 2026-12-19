@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-19 · **Archive:** 58 papers · **Analyzed:** 58 · **Pending:** 0
+**Last updated:** 2026-12-19 · **Archive:** 59 papers · **Analyzed:** 59 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Functional characterization of the cotton R2R3-MYB transcription factor GhMYB114 in salt and osmotic stress responses.](papers/functional-characterization-of-the-cotton-r2r3-myb-transcription-factor-ghmyb114-in-salt-a)
+### [Integrating SNP-trait association and functional assays implicates ClOFP6 in Chinese fir leaf morphology.](papers/integrating-snp-trait-association-and-functional-assays-implicates-clofp6-in-chinese-fir-l)
 
-**Analyzed** · Plant physiology and biochemistry : PPB (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43211389/)
+**Analyzed** · Planta (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43197090/)
 
 ## Complete archive
 
@@ -60,6 +60,8 @@ Every analyzed paper remains available on its own page.
 - [ERF109 coordinates chilling-induced root meristem cell death and post-stress recovery.](papers/erf109-coordinates-chilling-induced-root-meristem-cell-death-and-post-stress-recovery)
 
 - [Functional Characterization of Auxin-Responsive Genes MhSAUR1 and MhSAUR5 in Promoting Plant Growth.](papers/functional-characterization-of-auxin-responsive-genes-mhsaur1-and-mhsaur5-in-promoting-pla)
+
+- [Functional characterization of the cotton R2R3-MYB transcription factor GhMYB114 in salt and osmotic stress responses.](papers/functional-characterization-of-the-cotton-r2r3-myb-transcription-factor-ghmyb114-in-salt-a)
 
 - [Fungal-bacterial cooperation secures plant growth under nitrogen limitation.](papers/fungal-bacterial-cooperation-secures-plant-growth-under-nitrogen-limitation)
 
