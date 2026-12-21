@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-19 · **Archive:** 59 papers · **Analyzed:** 59 · **Pending:** 0
+**Last updated:** 2026-12-21 · **Archive:** 60 papers · **Analyzed:** 60 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Integrating SNP-trait association and functional assays implicates ClOFP6 in Chinese fir leaf morphology.](papers/integrating-snp-trait-association-and-functional-assays-implicates-clofp6-in-chinese-fir-l)
+### [Phos-Tag-Based Analysis of Protein Phosphorylation State Linked with Nucleocytoplasmic Distribution in Arabidopsis Plants.](papers/phos-tag-based-analysis-of-protein-phosphorylation-state-linked-with-nucleocytoplasmic-dis)
 
-**Analyzed** · Planta (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43197090/)
+**Analyzed** · Methods in molecular biology (Clifton, N.J.) (2027) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43218723/)
 
 ## Complete archive
 
@@ -74,6 +74,8 @@ Every analyzed paper remains available on its own page.
 - [Identification of the BRD gene family in Fragaria × ananassa and functional characterization of FaGTE1 under drought stress.](papers/identification-of-the-brd-gene-family-in-fragaria-ananassa-and-functional-characterization)
 
 - [Induction of betacyanin biosynthesis in roots enhances aluminum tolerance in Arabidopsis and rice.](papers/induction-of-betacyanin-biosynthesis-in-roots-enhances-aluminum-tolerance-in-arabidopsis-a)
+
+- [Integrating SNP-trait association and functional assays implicates ClOFP6 in Chinese fir leaf morphology.](papers/integrating-snp-trait-association-and-functional-assays-implicates-clofp6-in-chinese-fir-l)
 
 - [Integrative characterization of two novel Methylobacterium species from Argentina expands the diversity of plant-associated methylotrophs.](papers/integrative-characterization-of-two-novel-methylobacterium-species-from-argentina-expands-)
 
