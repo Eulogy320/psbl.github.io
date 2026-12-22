@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-21 · **Archive:** 60 papers · **Analyzed:** 60 · **Pending:** 0
+**Last updated:** 2026-12-22 · **Archive:** 61 papers · **Analyzed:** 61 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Phos-Tag-Based Analysis of Protein Phosphorylation State Linked with Nucleocytoplasmic Distribution in Arabidopsis Plants.](papers/phos-tag-based-analysis-of-protein-phosphorylation-state-linked-with-nucleocytoplasmic-dis)
+### [Genome-wide association analysis of drought resistance and yield-related traits in maize inbred lines in Northwest China.](papers/genome-wide-association-analysis-of-drought-resistance-and-yield-related-traits-in-maize-i)
 
-**Analyzed** · Methods in molecular biology (Clifton, N.J.) (2027) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43218723/)
+**Analyzed** · BMC genomics (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43224177/)
 
 ## Complete archive
 
@@ -102,6 +102,8 @@ Every analyzed paper remains available on its own page.
 - [Overexpression of Camellia oleifera CoRVE1 enhances drought tolerance in transgenic Arabidopsis thaliana.](papers/overexpression-of-camellia-oleifera-corve1-enhances-drought-tolerance-in-transgenic-arabid)
 
 - [PbrTIFY10A enhances cold tolerance in pear through modulation of antioxidant responses and CBF-related signaling.](papers/pbrtify10a-enhances-cold-tolerance-in-pear-through-modulation-of-antioxidant-responses-and)
+
+- [Phos-Tag-Based Analysis of Protein Phosphorylation State Linked with Nucleocytoplasmic Distribution in Arabidopsis Plants.](papers/phos-tag-based-analysis-of-protein-phosphorylation-state-linked-with-nucleocytoplasmic-dis)
 
 - [Phosphorylation of HSFA6b by SnRK2.2 and SnRK2.3 promotes ABA-mediated drought tolerance in Arabidopsis.](papers/phosphorylation-of-hsfa6b-by-snrk2-2-and-snrk2-3-promotes-aba-mediated-drought-tolerance-i)
 
