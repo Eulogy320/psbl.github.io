@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-22 · **Archive:** 61 papers · **Analyzed:** 61 · **Pending:** 0
+**Last updated:** 2026-12-23 · **Archive:** 62 papers · **Analyzed:** 62 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Genome-wide association analysis of drought resistance and yield-related traits in maize inbred lines in Northwest China.](papers/genome-wide-association-analysis-of-drought-resistance-and-yield-related-traits-in-maize-i)
+### [The Arabidopsis transcription factor MYB30 activates the Fe transporter IRT1 and protects the Fe regulator FIT to optimize iron acquisition.](papers/the-arabidopsis-transcription-factor-myb30-activates-the-fe-transporter-irt1-and-protects-)
 
-**Analyzed** · BMC genomics (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43224177/)
+**Analyzed** · Journal of experimental botany (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43230539/)
 
 ## Complete archive
 
@@ -64,6 +64,8 @@ Every analyzed paper remains available on its own page.
 - [Functional characterization of the cotton R2R3-MYB transcription factor GhMYB114 in salt and osmotic stress responses.](papers/functional-characterization-of-the-cotton-r2r3-myb-transcription-factor-ghmyb114-in-salt-a)
 
 - [Fungal-bacterial cooperation secures plant growth under nitrogen limitation.](papers/fungal-bacterial-cooperation-secures-plant-growth-under-nitrogen-limitation)
+
+- [Genome-wide association analysis of drought resistance and yield-related traits in maize inbred lines in Northwest China.](papers/genome-wide-association-analysis-of-drought-resistance-and-yield-related-traits-in-maize-i)
 
 - [Genome-wide identification of BAM gene family in soybean and functional analysis of GmBAM3 under low-temperature stress.](papers/genome-wide-identification-of-bam-gene-family-in-soybean-and-functional-analysis-of-gmbam3)
 
