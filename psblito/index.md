@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-23 · **Archive:** 62 papers · **Analyzed:** 62 · **Pending:** 0
+**Last updated:** 2026-12-24 · **Archive:** 63 papers · **Analyzed:** 63 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [The Arabidopsis transcription factor MYB30 activates the Fe transporter IRT1 and protects the Fe regulator FIT to optimize iron acquisition.](papers/the-arabidopsis-transcription-factor-myb30-activates-the-fe-transporter-irt1-and-protects-)
+### [An integrated microfluidic platform with controllable static magnetic fields for studying Arabidopsis primary root growth.](papers/an-integrated-microfluidic-platform-with-controllable-static-magnetic-fields-for-studying-)
 
-**Analyzed** · Journal of experimental botany (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43230539/)
+**Analyzed** · Lab on a chip (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43237200/)
 
 ## Complete archive
 
@@ -124,6 +124,8 @@ Every analyzed paper remains available on its own page.
 - [System-wide identification and regulatory network analysis of m⁶A-APA associated genes in Arabidopsis Thaliana.](papers/system-wide-identification-and-regulatory-network-analysis-of-m-a-apa-associated-genes-in-)
 
 - [TaCBF2-TaERF13 regulates fatty acid and flavonoid metabolism to mediate cold tolerance in Thlaspi arvense.](papers/tacbf2-taerf13-regulates-fatty-acid-and-flavonoid-metabolism-to-mediate-cold-tolerance-in-)
+
+- [The Arabidopsis transcription factor MYB30 activates the Fe transporter IRT1 and protects the Fe regulator FIT to optimize iron acquisition.](papers/the-arabidopsis-transcription-factor-myb30-activates-the-fe-transporter-irt1-and-protects-)
 
 - [The Gγ subunit AGG1 modulates phosphate starvation responses through the SPX4-PHR1 module.](papers/the-g-subunit-agg1-modulates-phosphate-starvation-responses-through-the-spx4-phr1-module)
 
