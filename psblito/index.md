@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-24 · **Archive:** 63 papers · **Analyzed:** 63 · **Pending:** 0
+**Last updated:** 2026-12-28 · **Archive:** 64 papers · **Analyzed:** 64 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [An integrated microfluidic platform with controllable static magnetic fields for studying Arabidopsis primary root growth.](papers/an-integrated-microfluidic-platform-with-controllable-static-magnetic-fields-for-studying-)
+### [Nitrate-derived arginine turnover sustains early seedling establishment.](papers/nitrate-derived-arginine-turnover-sustains-early-seedling-establishment)
 
-**Analyzed** · Lab on a chip (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43237200/)
+**Analyzed** · Proceedings of the National Academy of Sciences of the United States of America (2027) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43250187/)
 
 ## Complete archive
 
@@ -32,6 +32,8 @@ Every analyzed paper remains available on its own page.
 - [Activation of YUC7-mediated auxin biosynthesis by PIF3 positively regulates hypocotyl elongation in Arabidopsis.](papers/activation-of-yuc7-mediated-auxin-biosynthesis-by-pif3-positively-regulates-hypocotyl-elon)
 
 - [An auxin receptor CmaTIR1/AFB5 underlying a major fruit number QTL interacts with CmaNPF3.1 in Cucurbita maxima.](papers/an-auxin-receptor-cmatir1-afb5-underlying-a-major-fruit-number-qtl-interacts-with-cmanpf3-)
+
+- [An integrated microfluidic platform with controllable static magnetic fields for studying Arabidopsis primary root growth.](papers/an-integrated-microfluidic-platform-with-controllable-static-magnetic-fields-for-studying-)
 
 - [Antagonism between sugar-dependent O-fucosylation and BIN2-mediated phosphorylation regulates metabolism and growth in Arabidopsis.](papers/antagonism-between-sugar-dependent-o-fucosylation-and-bin2-mediated-phosphorylation-regula)
 
