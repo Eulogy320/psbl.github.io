@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-28 · **Archive:** 64 papers · **Analyzed:** 64 · **Pending:** 0
+**Last updated:** 2026-12-29 · **Archive:** 65 papers · **Analyzed:** 65 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Nitrate-derived arginine turnover sustains early seedling establishment.](papers/nitrate-derived-arginine-turnover-sustains-early-seedling-establishment)
+### [Iron homeostasis in Arabidopsis: molecular mechanisms and environmental crosstalk.](papers/iron-homeostasis-in-arabidopsis-molecular-mechanisms-and-environmental-crosstalk)
 
-**Analyzed** · Proceedings of the National Academy of Sciences of the United States of America (2027) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43250187/)
+**Analyzed** · Plant communications (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43251707/)
 
 ## Complete archive
 
@@ -98,6 +98,8 @@ Every analyzed paper remains available on its own page.
 - [Multiwalled Carbon Nanotubes Promote Adventitious Root Formation Through RBOH-Dependent Hydrogen Peroxide Signaling.](papers/multiwalled-carbon-nanotubes-promote-adventitious-root-formation-through-rboh-dependent-hy)
 
 - [MuMYB116 confers salt tolerance in mulberry through a hormone-Ca2+ regulatory network.](papers/mumyb116-confers-salt-tolerance-in-mulberry-through-a-hormone-ca2-regulatory-network)
+
+- [Nitrate-derived arginine turnover sustains early seedling establishment.](papers/nitrate-derived-arginine-turnover-sustains-early-seedling-establishment)
 
 - [Nitrate Regulates Anchor Root Development.](papers/nitrate-regulates-anchor-root-development)
 
