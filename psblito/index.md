@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-30 · **Archive:** 67 papers · **Analyzed:** 67 · **Pending:** 0
+**Last updated:** 2026-12-30 · **Archive:** 68 papers · **Analyzed:** 68 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [ARR1/ARR12-mediated cytokinin signaling and HY5-mediated light signaling coordinately promote photoprotection in Arabidopsis.](papers/arr1-arr12-mediated-cytokinin-signaling-and-hy5-mediated-light-signaling-coordinately-prom)
+### [A Gnotobiotic System Dissecting Plant-Bacterium Interactions Under Phosphorus Limitation in Arabidopsis.](papers/a-gnotobiotic-system-dissecting-plant-bacterium-interactions-under-phosphorus-limitation-i)
 
-**Analyzed** · Plant communications (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43254959/)
+**Analyzed** · Journal of visualized experiments : JoVE (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43257461/)
 
 ## Complete archive
 
@@ -38,6 +38,8 @@ Every analyzed paper remains available on its own page.
 - [An integrated microfluidic platform with controllable static magnetic fields for studying Arabidopsis primary root growth.](papers/an-integrated-microfluidic-platform-with-controllable-static-magnetic-fields-for-studying-)
 
 - [Antagonism between sugar-dependent O-fucosylation and BIN2-mediated phosphorylation regulates metabolism and growth in Arabidopsis.](papers/antagonism-between-sugar-dependent-o-fucosylation-and-bin2-mediated-phosphorylation-regula)
+
+- [ARR1/ARR12-mediated cytokinin signaling and HY5-mediated light signaling coordinately promote photoprotection in Arabidopsis.](papers/arr1-arr12-mediated-cytokinin-signaling-and-hy5-mediated-light-signaling-coordinately-prom)
 
 - [ATP and ethylene correlate with reduced pollen bioenergetics and accelerated stigma senescence under phosphorus starvation.](papers/atp-and-ethylene-correlate-with-reduced-pollen-bioenergetics-and-accelerated-stigma-senesc)
 
