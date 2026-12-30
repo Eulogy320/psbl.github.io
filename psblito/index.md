@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-29 · **Archive:** 65 papers · **Analyzed:** 65 · **Pending:** 0
+**Last updated:** 2026-12-30 · **Archive:** 66 papers · **Analyzed:** 66 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Iron homeostasis in Arabidopsis: molecular mechanisms and environmental crosstalk.](papers/iron-homeostasis-in-arabidopsis-molecular-mechanisms-and-environmental-crosstalk)
+### [A Bacterial Natural Product Reshapes Phyllosphere Microbiome Composition by Blocking Carotenoid Biosynthesis.](papers/a-bacterial-natural-product-reshapes-phyllosphere-microbiome-composition-by-blocking-carot)
 
-**Analyzed** · Plant communications (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43251707/)
+**Analyzed** · Journal of the American Chemical Society (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43253140/)
 
 ## Complete archive
 
@@ -82,6 +82,8 @@ Every analyzed paper remains available on its own page.
 - [Integrating SNP-trait association and functional assays implicates ClOFP6 in Chinese fir leaf morphology.](papers/integrating-snp-trait-association-and-functional-assays-implicates-clofp6-in-chinese-fir-l)
 
 - [Integrative characterization of two novel Methylobacterium species from Argentina expands the diversity of plant-associated methylotrophs.](papers/integrative-characterization-of-two-novel-methylobacterium-species-from-argentina-expands-)
+
+- [Iron homeostasis in Arabidopsis: molecular mechanisms and environmental crosstalk.](papers/iron-homeostasis-in-arabidopsis-molecular-mechanisms-and-environmental-crosstalk)
 
 - [Iron-Sulfur Nanonutrition by FeS2 Nanoparticles Alleviates Iron Deficiency in Plants.](papers/iron-sulfur-nanonutrition-by-fes2-nanoparticles-alleviates-iron-deficiency-in-plants)
 
