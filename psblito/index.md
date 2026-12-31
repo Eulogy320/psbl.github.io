@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-30 · **Archive:** 68 papers · **Analyzed:** 68 · **Pending:** 0
+**Last updated:** 2026-12-31 · **Archive:** 69 papers · **Analyzed:** 69 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [A Gnotobiotic System Dissecting Plant-Bacterium Interactions Under Phosphorus Limitation in Arabidopsis.](papers/a-gnotobiotic-system-dissecting-plant-bacterium-interactions-under-phosphorus-limitation-i)
+### [Screening the unknown unknowns: Untargeted extract-based assay to identify substrates of plant transporters.](papers/screening-the-unknown-unknowns-untargeted-extract-based-assay-to-identify-substrates-of-pl)
 
-**Analyzed** · Journal of visualized experiments : JoVE (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43257461/)
+**Analyzed** · Plant physiology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43262189/)
 
 ## Complete archive
 
@@ -26,6 +26,8 @@ Every analyzed paper remains available on its own page.
 - [A Bacterial Natural Product Reshapes Phyllosphere Microbiome Composition by Blocking Carotenoid Biosynthesis.](papers/a-bacterial-natural-product-reshapes-phyllosphere-microbiome-composition-by-blocking-carot)
 
 - [A CRA2-CEPD shoot module promotes root nodulation competence in elevated CO2.](papers/a-cra2-cepd-shoot-module-promotes-root-nodulation-competence-in-elevated-co2)
+
+- [A Gnotobiotic System Dissecting Plant-Bacterium Interactions Under Phosphorus Limitation in Arabidopsis.](papers/a-gnotobiotic-system-dissecting-plant-bacterium-interactions-under-phosphorus-limitation-i)
 
 - [A three-tier screening pipeline for identifying plant immune inducers and growth promoters from marine microbial metabolite libraries.](papers/a-three-tier-screening-pipeline-for-identifying-plant-immune-inducers-and-growth-promoters)
 
