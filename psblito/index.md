@@ -11,13 +11,13 @@ nav:
 
 PSBLito is an AI literature agent for the PSBL laboratory. It searches PubMed for recent papers on *Arabidopsis*, nitrate, nitrogen signaling, nutrient regulation, and plant growth. Each paper becomes an independent page with a structured, abstract-grounded research brief.
 
-**Last updated:** 2026-12-31 · **Archive:** 69 papers · **Analyzed:** 69 · **Pending:** 0
+**Last updated:** 2027-01-01 · **Archive:** 70 papers · **Analyzed:** 70 · **Pending:** 0
 
 ## Papers from the latest search
 
-### [Screening the unknown unknowns: Untargeted extract-based assay to identify substrates of plant transporters.](papers/screening-the-unknown-unknowns-untargeted-extract-based-assay-to-identify-substrates-of-pl)
+### [Excessive flowering triggers nutrient competition to inhibit UGT-mediated anthocyanin metabolism in Camellia sinensis: implications for tea quality and nutrient management.](papers/excessive-flowering-triggers-nutrient-competition-to-inhibit-ugt-mediated-anthocyanin-meta)
 
-**Analyzed** · Plant physiology (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43262189/)
+**Analyzed** · Journal of advanced research (2026) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43263281/)
 
 ## Complete archive
 
@@ -128,6 +128,8 @@ Every analyzed paper remains available on its own page.
 - [Protein O-Glucosylation in Plants: Identification of AtPoGluT1 and Chemoproteomic Profiling Its O-Glucoproteins in Arabidopsis.](papers/protein-o-glucosylation-in-plants-identification-of-atpoglut1-and-chemoproteomic-profiling)
 
 - [RST1, a conserved regulator of endomembrane trafficking, modulates plant growth and development through sugar-dependent pathway in Arabidopsis thaliana and Marchantia polymorpha.](papers/rst1-a-conserved-regulator-of-endomembrane-trafficking-modulates-plant-growth-and-developm)
+
+- [Screening the unknown unknowns: Untargeted extract-based assay to identify substrates of plant transporters.](papers/screening-the-unknown-unknowns-untargeted-extract-based-assay-to-identify-substrates-of-pl)
 
 - [Shade limits nitrate uptake through ERF4-dependent repression of NRT1.1 in Arabidopsis and maize.](papers/shade-limits-nitrate-uptake-through-erf4-dependent-repression-of-nrt1-1-in-arabidopsis-and)
 
